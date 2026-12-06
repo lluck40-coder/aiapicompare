@@ -16,7 +16,8 @@ window.SITE_CONFIG = {
     deepinfra:    "https://deepinfra.com",
     novita:       "https://novita.ai",
     cometapi:     "https://www.cometapi.com",
-    kyma:         "https://kymaapi.com"
+    kyma:         "https://kymaapi.com",
+    martllm:      "https://martllm.com"
   },
 
   // Besucherstatistik mit Umami Cloud (ohne Cookies). Das Skript wird NUR

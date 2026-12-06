@@ -366,5 +366,49 @@
     "https://kymaapi.com/pricing"
    ]
   }
+ },
+ "martllm": {
+  "firma": "MartLLM, Inc.",
+  "sitz": {
+   "de": "Delaware, USA (Wilmington)",
+   "en": "Delaware, USA (Wilmington)",
+   "zh": "美国特拉华州（威尔明顿）",
+   "ru": "Делавэр, США (Уилмингтон)"
+  },
+  "zahlung": [
+   "Card",
+   "PayPal"
+  ],
+  "zahlung_hinweis": {
+   "de": "Karte oder PayPal (laut Anbieter); Zahlungsdienste Stripe, PayPal, Whop",
+   "en": "Card or PayPal (per provider); payment processors Stripe, PayPal, Whop",
+   "zh": "银行卡或 PayPal（据提供商称）；支付服务商 Stripe、PayPal、Whop",
+   "ru": "Карта или PayPal (по данным поставщика); платёжные сервисы Stripe, PayPal, Whop"
+  },
+  "minimum": {
+   "de": "Prepaid ab 5 $ (laut Anbieter), kein Abo",
+   "en": "Prepaid from $5 (per provider), no subscription",
+   "zh": "预付费 5 美元起（据提供商称），无需订阅",
+   "ru": "Предоплата от $5 (по данным поставщика), без подписки"
+  },
+  "gebuehr": {
+   "de": "Kartengebühr 5,5 % + 0,50 $ je Aufladung; kein Aufschlag auf Anfragen",
+   "en": "Card fee 5.5% + $0.50 per top-up; no markup on requests",
+   "zh": "每次充值收取 5.5% + 0.50 美元银行卡手续费；请求不加价",
+   "ru": "Комиссия карты 5,5 % + 0,50 $ за пополнение; без наценки на запросы"
+  },
+  "speichert": "optin",
+  "training": "nein",
+  "daten": {
+   "de": "Neue API-Schlüssel speichern Prompts und Antworten standardmäßig nicht; bei aktivierter Speicherung 90 Tage. Bild-/Video-Prompts und hochgeladene Dateien 90 Tage bzw. 24 Stunden. Kein Training laut Anbieter. Anfragen gehen an Drittanbieter der Modelle; Ort der Verarbeitung nicht angegeben.",
+   "en": "New API keys do not store prompts and responses by default; 90 days if storage is enabled. Image/video prompts and uploaded files are kept 90 days and 24 hours respectively. No training, per provider. Requests go to third-party model providers; processing location not stated.",
+   "zh": "新 API 密钥默认不保存提示词和回答；开启保存后保留 90 天。图像/视频提示词保留 90 天，上传文件保留 24 小时。据提供商称不用于训练。请求会发送给第三方模型提供商；未说明处理地点。",
+   "ru": "Новые API-ключи по умолчанию не сохраняют промпты и ответы; при включённом сохранении — 90 дней. Промпты для изображений/видео — 90 дней, загруженные файлы — 24 часа. По данным поставщика, без обучения. Запросы уходят сторонним поставщикам моделей; место обработки не указано."
+  },
+  "quellen": [
+   "https://martllm.com/de/terms",
+   "https://martllm.com/de/privacy",
+   "https://martllm.com/de/llm-api-pricing"
+  ]
  }
 }

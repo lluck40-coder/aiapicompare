@@ -62,6 +62,7 @@ ANBIETER = {   # Name, Farbe, OpenAI-kompatible Base-URL, Umgebungsvariable
     "novita":       ("Novita AI",    "#2dd4bf", "https://api.novita.ai/openai/v1", "NOVITA_API_KEY"),
     "cometapi":     ("CometAPI",     "#fb923c", "https://api.cometapi.com/v1", "COMETAPI_KEY"),
     "kyma":         ("Kyma API",     "#c084fc", "https://kymaapi.com/v1", "KYMA_API_KEY"),
+    "martllm":      ("MartLLM",      "#4ade80", "https://api.martllm.com/v1", "MARTLLM_API_KEY"),
 }
 
 FAEH = {
@@ -1076,7 +1077,7 @@ def llms_txt():
 # ------------------------------------------------------------------ Anbieter-Seiten, Widget, 404
 STARTSEITE = {"openrouter": "https://openrouter.ai", "uplinkswitch": "https://uplinkswitch.ai", "anymodel": "https://anymodel.org",
               "nanogpt": "https://nano-gpt.com", "chutes": "https://chutes.ai", "deepinfra": "https://deepinfra.com",
-              "novita": "https://novita.ai", "cometapi": "https://www.cometapi.com", "kyma": "https://kymaapi.com"}
+              "novita": "https://novita.ai", "cometapi": "https://www.cometapi.com", "kyma": "https://kymaapi.com", "martllm": "https://martllm.com"}
 PV = {
 "en": dict(titel="{p} API prices: {n} AI models compared | aiapicompare", desc="{p}: prices for {n} AI models via API, cheapest models, free models, Arena top models and setup (base URL). Updated daily.",
   h1="{p}: API prices & models", lead="{p} offers {n} models in our daily price check{arten}. Below: the cheapest models, the best-rated models in the Arena leaderboard and how to connect {p}.",

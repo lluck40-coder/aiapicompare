@@ -657,6 +657,36 @@ try:
 except Exception as e:
     print(f"  FEHLER Kyma: {e}", flush=True)
 
+print("=== MartLLM ===", flush=True)
+ml_prices = {}
+try:
+    ml = json.loads(get("https://api.martllm.com/v1/models", timeout=60))   # öffentlicher Preis-Feed
+    for m in ml.get("data", []):
+        if m.get("available") is False or m.get("nsfw"):
+            continue
+        pid = m.get("id", "")
+        pr = m.get("pricing") or {}
+        try:
+            inp = pr.get("input_usd")
+            out = pr.get("output_usd")
+            inp = float(inp) if inp is not None else float(pr.get("prompt") or 0) * 1e6
+            out = float(out) if out is not None else float(pr.get("completion") or 0) * 1e6
+        except (TypeError, ValueError):
+            continue
+        if inp <= 0 and out <= 0:
+            continue
+        ml_prices[kanon(pid)] = {
+            "anbieter": "MartLLM", "roh_id": pid, "name": m.get("display_name") or pid,
+            "entwickler": ENTW_MAP.get(str(m.get("owned_by") or pid.split("/")[0]).lower(), m.get("owned_by") or ""),
+            "context": m.get("context_length") or 0,
+            "in": round(inp, 4) if inp > 0 else None, "out": round(out, 4) if out > 0 else None,
+            "typ": ["text"],
+            "url": "https://martllm.com/de/llm-api-pricing",
+        }
+    print(f"  {len(ml_prices)} Modelle mit Preis", flush=True)
+except Exception as e:
+    print(f"  FEHLER MartLLM: {e}", flush=True)
+
 # ---------------- Zusammenbau ----------------
 meta = {
     "erstellt": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()),
@@ -671,12 +701,13 @@ meta = {
         "Novita AI": {"anbieter": "Novita AI", "typ": "Infrastruktur", "auto": True},
         "CometAPI": {"anbieter": "CometAPI", "typ": "Aggregator", "auto": True},
         "Kyma API": {"anbieter": "Kyma API", "typ": "Aggregator", "auto": True},
+        "MartLLM": {"anbieter": "MartLLM", "typ": "Reseller", "auto": True},
     },
     "hinweis": "Preise sind $/1M Token, Stand je Anbieter. Runde/Rate-Limits/Zahlungsarten koennen abweichen. Preise aendern sich laufend.",
 }
 payload = {"meta": meta, "openrouter": or_prices, "uplinkswitch": up_prices, "anymodel": am_prices,
            "nanogpt": ng_prices, "chutes": ch_prices, "deepinfra": di_prices,
-           "novita": nv_prices, "cometapi": cm_prices, "kyma": ky_prices}
+           "novita": nv_prices, "cometapi": cm_prices, "kyma": ky_prices, "martllm": ml_prices}
 
 out_js = OUT / "data.js"
 

@@ -307,9 +307,14 @@ const ANBIETER = {
     keys:null, docs:"https://kymaapi.com",
     info:{de:"Gateway mit automatischem Failover und Prompt-Caching; zusätzlich ein Anthropic-kompatibler Endpunkt und ein MCP-Server.",
           en:"Gateway with automatic failover and prompt caching; also an Anthropic-compatible endpoint and an MCP server.",
-          zh:"具备自动故障转移和提示缓存的网关；另提供 Anthropic 兼容端点和 MCP 服务器。"}}
+          zh:"具备自动故障转移和提示缓存的网关；另提供 Anthropic 兼容端点和 MCP 服务器。"}},
+  martllm: {name:"MartLLM", farbe:"#4ade80", url:"https://api.martllm.com/v1", env:"MARTLLM_API_KEY", key:"sk-…",
+    keys:null, docs:"https://martllm.com",
+    info:{de:"Reseller mit OpenAI- und Anthropic-kompatiblem Schlüssel für Text-, Bild-, Video-, Musik- und Sprachmodelle. Prepaid, kein Abo.",
+          en:"Reseller with an OpenAI- and Anthropic-compatible key for text, image, video, music and voice models. Prepaid, no subscription.",
+          zh:"转售商，提供兼容 OpenAI 和 Anthropic 的密钥，涵盖文本、图像、视频、音乐和语音模型。预付费，无需订阅。"}}
 };
-const REIHENFOLGE = ["openrouter","nanogpt","deepinfra","novita","chutes","cometapi","uplinkswitch","kyma","anymodel"];
+const REIHENFOLGE = ["openrouter","nanogpt","deepinfra","novita","chutes","cometapi","uplinkswitch","kyma","martllm","anymodel"];
 
 /* ================= Zustand ================= */
 function lsGet(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }
