@@ -1,7 +1,7 @@
 // Auto-generiert von build_data.py — nicht manuell bearbeiten.
 window.API_DATEN = {
   "meta": {
-    "erstellt": "2026-12-14 04:58 UTC",
+    "erstellt": "2026-12-15 04:46 UTC",
     "quellen": {
       "OpenRouter": {
         "anbieter": "OpenRouter",
@@ -59,6 +59,18 @@ window.API_DATEN = {
     "veraltet": {}
   },
   "openrouter": {
+    "deepseek-v4-1-flash-1214": {
+      "anbieter": "OpenRouter",
+      "roh_id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "context": 1048576,
+      "in": 0.08,
+      "out": 0.1,
+      "typ": [
+        "text"
+      ],
+      "seit": "2026-12-15"
+    },
     "gpt-6-3-astra": {
       "anbieter": "OpenRouter",
       "roh_id": "openai/gpt-6.3-astra",
@@ -271,13 +283,13 @@ window.API_DATEN = {
       "roh_id": "~moonshotai/kimi-pro-latest",
       "name": "MoonshotAI: Kimi Pro Latest",
       "context": 1048576,
-      "in": 0.23,
+      "in": 0.21,
       "out": 8.1,
       "typ": [
         "text"
       ],
       "seit": "2026-12-01",
-      "vorher": 0.2403
+      "vorher": 0.23
     },
     "step-5": {
       "anbieter": "OpenRouter",
@@ -883,12 +895,12 @@ window.API_DATEN = {
       "roh_id": "moonshotai/kimi-k3.1-pro",
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "context": 1048576,
-      "in": 0.23,
+      "in": 0.21,
       "out": 8.1,
       "typ": [
         "text"
       ],
-      "vorher": 0.253
+      "vorher": 0.23
     },
     "kimi-k3-1-pro:batch": {
       "anbieter": "OpenRouter",
@@ -918,12 +930,12 @@ window.API_DATEN = {
       "roh_id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "context": 1048576,
-      "in": 0.15,
-      "out": 0.6,
+      "in": 0.036,
+      "out": 0.5,
       "typ": [
         "text"
       ],
-      "vorher": 0.045
+      "vorher": 0.15
     },
     "deepseek-v4-1-flash-1017:batch": {
       "anbieter": "OpenRouter",
@@ -964,12 +976,12 @@ window.API_DATEN = {
       "roh_id": "reflection/beam-1.0-501b-a23b",
       "name": "Reflection: Beam 1.0 501B A23B",
       "context": 1048576,
-      "in": 0.25,
+      "in": 0.3,
       "out": 1.0,
       "typ": [
         "text"
       ],
-      "vorher": 0.3
+      "vorher": 0.25
     },
     "ternary-bonsai-2-9b": {
       "anbieter": "OpenRouter",
@@ -1516,12 +1528,12 @@ window.API_DATEN = {
       "roh_id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "context": 1048576,
-      "in": 0.026,
-      "out": 0.26,
+      "in": 0.08,
+      "out": 0.1,
       "typ": [
         "text"
       ],
-      "vorher": 0.02
+      "vorher": 0.026
     },
     "deepseek-flash-latest:tee": {
       "anbieter": "OpenRouter",
@@ -1809,12 +1821,12 @@ window.API_DATEN = {
       "roh_id": "~z-ai/glm-flash-latest",
       "name": "Z.ai: GLM Flash Latest",
       "context": 1048576,
-      "in": 0.0356,
-      "out": 0.0815,
+      "in": 0.042,
+      "out": 0.184,
       "typ": [
         "text"
       ],
-      "vorher": 0.0399
+      "vorher": 0.0356
     },
     "glm-flash-latest:tee": {
       "anbieter": "OpenRouter",
@@ -1845,12 +1857,12 @@ window.API_DATEN = {
       "roh_id": "z-ai/glm-5.3-flash",
       "name": "Z.ai: GLM 5.3 Flash",
       "context": 1048576,
-      "in": 0.074,
-      "out": 0.24,
+      "in": 0.042,
+      "out": 0.184,
       "typ": [
         "text"
       ],
-      "vorher": 0.105
+      "vorher": 0.074
     },
     "glm-5-3-flash:batch": {
       "anbieter": "OpenRouter",
@@ -1925,12 +1937,25 @@ window.API_DATEN = {
       "roh_id": "~z-ai/glm-latest",
       "name": "Z.ai: GLM Latest",
       "context": 1048576,
-      "in": 1.2,
-      "out": 4.0,
+      "in": 1.4,
+      "out": 4.4,
       "typ": [
         "text"
       ],
-      "vorher": 0.0698
+      "vorher": 1.2
+    },
+    "glm-latest:free": {
+      "anbieter": "OpenRouter",
+      "roh_id": "~z-ai/glm-latest:free",
+      "name": "Z.ai: GLM Latest (free)",
+      "context": 1048576,
+      "in": 0.0,
+      "out": 0.0,
+      "typ": [
+        "text"
+      ],
+      "gratis": true,
+      "seit": "2026-12-15"
     },
     "hy-mt2-7b": {
       "anbieter": "OpenRouter",
@@ -1966,17 +1991,30 @@ window.API_DATEN = {
         "text"
       ]
     },
+    "glm-5-3:free": {
+      "anbieter": "OpenRouter",
+      "roh_id": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "context": 1048576,
+      "in": 0.0,
+      "out": 0.0,
+      "typ": [
+        "text"
+      ],
+      "gratis": true,
+      "seit": "2026-12-15"
+    },
     "qwen3-8-27b": {
       "anbieter": "OpenRouter",
       "roh_id": "qwen/qwen3.8-27b",
       "name": "Qwen: Qwen3.8 27B",
       "context": 1024000,
-      "in": 0.45,
-      "out": 3.0,
+      "in": 0.035,
+      "out": 1.5,
       "typ": [
         "text"
       ],
-      "vorher": 0.06
+      "vorher": 0.45
     },
     "qwen3-8-27b:batch": {
       "anbieter": "OpenRouter",
@@ -2089,12 +2127,12 @@ window.API_DATEN = {
       "roh_id": "nvidia/nemotron-3.5-lightning",
       "name": "NVIDIA: Nemotron 3.5 Lightning",
       "context": 1048576,
-      "in": 0.02,
-      "out": 0.09,
+      "in": 0.03,
+      "out": 0.15,
       "typ": [
         "text"
       ],
-      "vorher": 0.05
+      "vorher": 0.02
     },
     "nemotron-3-5-lightning:free": {
       "anbieter": "OpenRouter",
@@ -2170,12 +2208,12 @@ window.API_DATEN = {
       "roh_id": "~deepseek/deepseek-v4-flash-latest",
       "name": "DeepSeek: DeepSeek V4 Flash Latest",
       "context": 1048576,
-      "in": 0.0458,
-      "out": 0.27,
+      "in": 0.06,
+      "out": 0.18,
       "typ": [
         "text"
       ],
-      "vorher": 0.0456
+      "vorher": 0.0458
     },
     "deepseek-v4-flash-0731": {
       "anbieter": "OpenRouter",
@@ -2336,12 +2374,12 @@ window.API_DATEN = {
       "roh_id": "moonshotai/kimi-k3",
       "name": "MoonshotAI: Kimi K3",
       "context": 1048576,
-      "in": 1.5,
-      "out": 7.5,
+      "in": 0.192,
+      "out": 15.9,
       "typ": [
         "text"
       ],
-      "vorher": 0.192
+      "vorher": 1.5
     },
     "kimi-k3:batch": {
       "anbieter": "OpenRouter",
@@ -2482,12 +2520,12 @@ window.API_DATEN = {
       "roh_id": "openai/gpt-5.6-sol",
       "name": "OpenAI: GPT-5.6 Sol",
       "context": 1050000,
-      "in": 5.5,
-      "out": 33.0,
+      "in": 5.0,
+      "out": 30.0,
       "typ": [
         "text"
       ],
-      "vorher": 5.0
+      "vorher": 5.5
     },
     "gpt-5-6-sol:batch": {
       "anbieter": "OpenRouter",
@@ -2715,12 +2753,12 @@ window.API_DATEN = {
       "roh_id": "qwen/qwen3.7-plus",
       "name": "Qwen: Qwen3.7 Plus",
       "context": 1000000,
-      "in": 0.2208,
-      "out": 0.8808,
+      "in": 0.32,
+      "out": 1.28,
       "typ": [
         "text"
       ],
-      "vorher": 0.32
+      "vorher": 0.2208
     },
     "qwen3-7-plus:batch": {
       "anbieter": "OpenRouter",
@@ -3108,12 +3146,12 @@ window.API_DATEN = {
       "roh_id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "context": 1048576,
-      "in": 0.8882,
-      "out": 1.5069,
+      "in": 0.6373,
+      "out": 1.591,
       "typ": [
         "text"
       ],
-      "vorher": 0.89
+      "vorher": 0.8882
     },
     "deepseek-v4-flash": {
       "anbieter": "OpenRouter",
@@ -3214,12 +3252,12 @@ window.API_DATEN = {
       "roh_id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "context": 262144,
-      "in": 0.0675,
-      "out": 0.2025,
+      "in": 0.0765,
+      "out": 0.2295,
       "typ": [
         "text"
       ],
-      "vorher": 0.0329
+      "vorher": 0.0675
     },
     "gemma-4-26b-a4b-it:free": {
       "anbieter": "OpenRouter",
@@ -3324,32 +3362,6 @@ window.API_DATEN = {
       "typ": [
         "text"
       ]
-    },
-    "lyria-3-pro-preview": {
-      "anbieter": "OpenRouter",
-      "roh_id": "google/lyria-3-pro-preview",
-      "name": "Google: Lyria 3 Pro Preview",
-      "context": 1048576,
-      "in": 0.0,
-      "out": 0.0,
-      "typ": [
-        "text",
-        "audio"
-      ],
-      "gratis": true
-    },
-    "lyria-3-clip-preview": {
-      "anbieter": "OpenRouter",
-      "roh_id": "google/lyria-3-clip-preview",
-      "name": "Google: Lyria 3 Clip Preview",
-      "context": 1048576,
-      "in": 0.0,
-      "out": 0.0,
-      "typ": [
-        "text",
-        "audio"
-      ],
-      "gratis": true
     },
     "reka-edge": {
       "anbieter": "OpenRouter",
@@ -5546,12 +5558,12 @@ window.API_DATEN = {
       "name": "Claude Haiku 5.5",
       "entwickler": "Anthropic",
       "context": 1000000,
-      "in": 0.06,
-      "out": 0.15,
+      "in": 0.0582,
+      "out": 0.1455,
       "typ": [
         "text"
       ],
-      "vorher": 0.0582
+      "vorher": 0.06
     },
     "claude-haiku-5-5-uncensored": {
       "anbieter": "UplinkSwitch",
@@ -9589,12 +9601,12 @@ window.API_DATEN = {
       "name": "Kimi K3.1 Pro Uncensored",
       "entwickler": "Moonshot AI",
       "context": 1048576,
-      "in": 1.2804,
-      "out": 6.402,
+      "in": 1.2408,
+      "out": 6.204,
       "typ": [
         "text"
       ],
-      "vorher": 1.32
+      "vorher": 1.2804
     },
     "kimi-latest": {
       "anbieter": "UplinkSwitch",
@@ -17607,9 +17619,22 @@ window.API_DATEN = {
     },
     "grok-4-5": {
       "anbieter": "AnyModel",
-      "roh_id": "xai/grok-4.5",
+      "roh_id": "gcli/grok-4.5",
       "slug": null,
       "name": "grok-4.5",
+      "context": 500000,
+      "price": 0.1,
+      "url": "https://anymodel.org/en/pricing",
+      "einzeln": true,
+      "typ": [
+        "text"
+      ]
+    },
+    "grok-4-7-build-fast": {
+      "anbieter": "AnyModel",
+      "roh_id": "gcli/grok-4.7-build-fast",
+      "slug": null,
+      "name": "grok-4.7-build-fast",
       "context": 500000,
       "price": 0.1,
       "url": "https://anymodel.org/en/pricing",
@@ -18458,34 +18483,6 @@ window.API_DATEN = {
       "url": "https://nano-gpt.com/api-pricing",
       "seit": "2026-12-06",
       "vorher": 0.2
-    },
-    "clover-2": {
-      "anbieter": "NanoGPT",
-      "roh_id": "kitani/clover-2",
-      "name": "Clover 2",
-      "entwickler": "kitani",
-      "context": 200000,
-      "in": 0.75,
-      "out": 1.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing",
-      "seit": "2026-11-25"
-    },
-    "clover-2:thinking": {
-      "anbieter": "NanoGPT",
-      "roh_id": "kitani/clover-2:thinking",
-      "name": "Clover 2 Thinking",
-      "entwickler": "kitani",
-      "context": 200000,
-      "in": 0.75,
-      "out": 1.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing",
-      "seit": "2026-11-25"
     },
     "assistant-pepe-32b": {
       "anbieter": "NanoGPT",
@@ -19444,45 +19441,6 @@ window.API_DATEN = {
       ],
       "url": "https://nano-gpt.com/api-pricing"
     },
-    "ornith-1-5-122b": {
-      "anbieter": "NanoGPT",
-      "roh_id": "ornith-ai/ornith-1.5-122b",
-      "name": "Ornith 1.5 122B",
-      "entwickler": "ornith-ai",
-      "context": 262144,
-      "in": 0.26,
-      "out": 2.08,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing"
-    },
-    "ornith-1-5-35b-a3b": {
-      "anbieter": "NanoGPT",
-      "roh_id": "ornith-ai/ornith-1.5-35b-a3b",
-      "name": "Ornith 1.5 35B",
-      "entwickler": "ornith-ai",
-      "context": 262144,
-      "in": 0.1,
-      "out": 0.4,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing"
-    },
-    "ornith-1-5-35b-a3b:thinking": {
-      "anbieter": "NanoGPT",
-      "roh_id": "ornith-ai/ornith-1.5-35b-a3b:thinking",
-      "name": "Ornith 1.5 35B Thinking",
-      "entwickler": "ornith-ai",
-      "context": 262144,
-      "in": 0.1,
-      "out": 0.4,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing"
-    },
     "qwen3-8-27b": {
       "anbieter": "NanoGPT",
       "roh_id": "TEE/qwen3.8-27b",
@@ -19502,13 +19460,13 @@ window.API_DATEN = {
       "name": "Qwen3.8 27B Thinking",
       "entwickler": "Qwen",
       "context": 1048576,
-      "in": 0.2,
-      "out": 1.4,
+      "in": 0.15,
+      "out": 0.7,
       "typ": [
         "text"
       ],
       "url": "https://nano-gpt.com/api-pricing",
-      "vorher": 0.15
+      "vorher": 0.2
     },
     "gemma-4-12b-it": {
       "anbieter": "NanoGPT",
@@ -19658,6 +19616,20 @@ window.API_DATEN = {
       ],
       "url": "https://nano-gpt.com/api-pricing",
       "seit": "2026-12-11"
+    },
+    "orcacyber-flash-1214": {
+      "anbieter": "NanoGPT",
+      "roh_id": "orca/orcacyber-flash-1214",
+      "name": "OrcaCyber Flash 1214",
+      "entwickler": "orca",
+      "context": 1048064,
+      "in": 1.6,
+      "out": 3.2,
+      "typ": [
+        "text"
+      ],
+      "url": "https://nano-gpt.com/api-pricing",
+      "seit": "2026-12-15"
     },
     "orcacyber-zero-1-5": {
       "anbieter": "NanoGPT",
@@ -19893,6 +19865,20 @@ window.API_DATEN = {
         "text"
       ],
       "url": "https://nano-gpt.com/api-pricing"
+    },
+    "qwen4-35b-a3b-unc-fast": {
+      "anbieter": "NanoGPT",
+      "roh_id": "heabsy/qwen4-35b-a3b-unc-fast",
+      "name": "Qwen4 35B A3B Uncensored Fast by Heabsy",
+      "entwickler": "heabsy",
+      "context": 1048576,
+      "in": 0.181,
+      "out": 1.0952,
+      "typ": [
+        "text"
+      ],
+      "url": "https://nano-gpt.com/api-pricing",
+      "seit": "2026-12-15"
     },
     "mimo-v2-6-flash-uncensored": {
       "anbieter": "NanoGPT",
@@ -21859,13 +21845,13 @@ window.API_DATEN = {
       "name": "Kimi K2.6",
       "entwickler": "Moonshot AI",
       "context": 256000,
-      "in": 0.662,
-      "out": 2.786,
+      "in": 0.8,
+      "out": 3.7,
       "typ": [
         "text"
       ],
       "url": "https://nano-gpt.com/api-pricing",
-      "vorher": 0.39
+      "vorher": 0.662
     },
     "kimi-latest": {
       "anbieter": "NanoGPT",
@@ -21912,13 +21898,13 @@ window.API_DATEN = {
       "name": "Kimi K2.6 Thinking",
       "entwickler": "Moonshot AI",
       "context": 256000,
-      "in": 0.662,
-      "out": 2.786,
+      "in": 0.8,
+      "out": 3.7,
       "typ": [
         "text"
       ],
       "url": "https://nano-gpt.com/api-pricing",
-      "vorher": 0.5
+      "vorher": 0.662
     },
     "ministral-14b-instruct-2512": {
       "anbieter": "NanoGPT",
@@ -22097,19 +22083,6 @@ window.API_DATEN = {
       "context": 128000,
       "in": 0.29,
       "out": 1.16,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing"
-    },
-    "minimax-01": {
-      "anbieter": "NanoGPT",
-      "roh_id": "minimax/minimax-01",
-      "name": "MiniMax 01",
-      "entwickler": "MiniMax",
-      "context": 1000192,
-      "in": 0.1394,
-      "out": 1.122,
       "typ": [
         "text"
       ],
@@ -22380,6 +22353,20 @@ window.API_DATEN = {
       "url": "https://nano-gpt.com/api-pricing",
       "seit": "2026-12-05"
     },
+    "minimax-m4-highspeed": {
+      "anbieter": "NanoGPT",
+      "roh_id": "minimax/minimax-m4-highspeed",
+      "name": "MiniMax M4 Highspeed",
+      "entwickler": "MiniMax",
+      "context": 1000000,
+      "in": 1.6,
+      "out": 6.2,
+      "typ": [
+        "text"
+      ],
+      "url": "https://nano-gpt.com/api-pricing",
+      "seit": "2026-12-15"
+    },
     "minimax-m3": {
       "anbieter": "NanoGPT",
       "roh_id": "minimax/minimax-m3",
@@ -22427,32 +22414,6 @@ window.API_DATEN = {
       "context": 512000,
       "in": 0.3,
       "out": 1.2,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing"
-    },
-    "mimo-v2-5": {
-      "anbieter": "NanoGPT",
-      "roh_id": "xiaomi/mimo-v2.5",
-      "name": "MiMo V2.5",
-      "entwickler": "Xiaomi",
-      "context": 1048576,
-      "in": 0.422,
-      "out": 2.11,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing"
-    },
-    "mimo-v2-5:thinking": {
-      "anbieter": "NanoGPT",
-      "roh_id": "xiaomi/mimo-v2.5:thinking",
-      "name": "MiMo V2.5 Thinking",
-      "entwickler": "Xiaomi",
-      "context": 1048576,
-      "in": 0.422,
-      "out": 2.11,
       "typ": [
         "text"
       ],
@@ -22866,19 +22827,6 @@ window.API_DATEN = {
       ],
       "url": "https://nano-gpt.com/api-pricing"
     },
-    "grayline-qwen3-8b": {
-      "anbieter": "NanoGPT",
-      "roh_id": "soob3123/GrayLine-Qwen3-8B",
-      "name": "Grayline Qwen3 8B",
-      "entwickler": "soob3123",
-      "context": 32768,
-      "in": 0.3,
-      "out": 0.3,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing"
-    },
     "claude-haiku-5-5": {
       "anbieter": "NanoGPT",
       "roh_id": "anthropic/claude-haiku-5.5",
@@ -22954,19 +22902,6 @@ window.API_DATEN = {
       "context": 300000,
       "in": 0.799,
       "out": 3.196,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing"
-    },
-    "qwen-turbo": {
-      "anbieter": "NanoGPT",
-      "roh_id": "qwen/qwen-turbo",
-      "name": "Qwen Turbo",
-      "entwickler": "Qwen",
-      "context": 1000000,
-      "in": 0.05,
-      "out": 0.2006,
       "typ": [
         "text"
       ],
@@ -23490,19 +23425,47 @@ window.API_DATEN = {
       ],
       "url": "https://nano-gpt.com/api-pricing"
     },
-    "deepseek-v4-1-flash-1017": {
+    "deepseek-v4-1-flash-1214": {
       "anbieter": "NanoGPT",
-      "roh_id": "TEE/deepseek-v4.1-flash-1017",
-      "name": "DeepSeek V4.1 Flash 1017 TEE (Chutes)",
-      "entwickler": "tee",
+      "roh_id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "entwickler": "DeepSeek",
       "context": 1048576,
-      "in": 0.25,
-      "out": 1.07,
+      "in": 0.15,
+      "out": 0.6,
       "typ": [
         "text"
       ],
       "url": "https://nano-gpt.com/api-pricing",
-      "vorher": 0.1
+      "seit": "2026-12-15"
+    },
+    "deepseek-v4-1-flash-1214:thinking": {
+      "anbieter": "NanoGPT",
+      "roh_id": "deepseek/deepseek-v4.1-flash-1214:thinking",
+      "name": "DeepSeek V4.1 Flash 1214 (Thinking)",
+      "entwickler": "DeepSeek",
+      "context": 1048576,
+      "in": 0.15,
+      "out": 0.6,
+      "typ": [
+        "text"
+      ],
+      "url": "https://nano-gpt.com/api-pricing",
+      "seit": "2026-12-15"
+    },
+    "deepseek-v4-1-flash-1017": {
+      "anbieter": "NanoGPT",
+      "roh_id": "deepseek/deepseek-v4.1-flash-1017",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "entwickler": "DeepSeek",
+      "context": 1048576,
+      "in": 0.1,
+      "out": 0.6,
+      "typ": [
+        "text"
+      ],
+      "url": "https://nano-gpt.com/api-pricing",
+      "vorher": 0.25
     },
     "deepseek-v4-1-flash-1017:thinking": {
       "anbieter": "NanoGPT",
@@ -23808,63 +23771,11 @@ window.API_DATEN = {
       ],
       "url": "https://nano-gpt.com/api-pricing"
     },
-    "eva-llama-3-33-70b-v0-0": {
-      "anbieter": "NanoGPT",
-      "roh_id": "EVA-UNIT-01/EVA-LLaMA-3.33-70B-v0.0",
-      "name": "EVA Llama 3.33 70B",
-      "entwickler": "eva-unit-01",
-      "context": 32768,
-      "in": 2.006,
-      "out": 2.006,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing"
-    },
-    "l3-3-ms-nevoria-70b": {
-      "anbieter": "NanoGPT",
-      "roh_id": "Steelskull/L3.3-MS-Nevoria-70b",
-      "name": "Steelskull Nevoria 70b",
-      "entwickler": "steelskull",
-      "context": 32768,
-      "in": 0.493,
-      "out": 0.493,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing"
-    },
     "l3-3-nevoria-r1-70b": {
       "anbieter": "NanoGPT",
       "roh_id": "Steelskull/L3.3-Nevoria-R1-70b",
       "name": "Steelskull Nevoria R1 70b",
       "entwickler": "steelskull",
-      "context": 32768,
-      "in": 0.493,
-      "out": 0.493,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing"
-    },
-    "l3-3-electra-r1-70b": {
-      "anbieter": "NanoGPT",
-      "roh_id": "Steelskull/L3.3-Electra-R1-70b",
-      "name": "Steelskull Electra R1 70b",
-      "entwickler": "steelskull",
-      "context": 32768,
-      "in": 0.6999,
-      "out": 0.6999,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing"
-    },
-    "dracarys-72b-instruct": {
-      "anbieter": "NanoGPT",
-      "roh_id": "abacusai/Dracarys-72B-Instruct",
-      "name": "Qwen2 72B Dracarys",
-      "entwickler": "abacusai",
       "context": 32768,
       "in": 0.493,
       "out": 0.493,
@@ -24400,19 +24311,6 @@ window.API_DATEN = {
       ],
       "url": "https://nano-gpt.com/api-pricing"
     },
-    "qwerky-72b": {
-      "anbieter": "NanoGPT",
-      "roh_id": "featherless-ai/Qwerky-72B",
-      "name": "Qwerky 72B",
-      "entwickler": "featherless-ai",
-      "context": 32000,
-      "in": 0.5,
-      "out": 0.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing"
-    },
     "llama-3-2-3b-instruct": {
       "anbieter": "NanoGPT",
       "roh_id": "meta-llama/llama-3.2-3b-instruct",
@@ -24445,19 +24343,6 @@ window.API_DATEN = {
       "name": "Llama 3.3 70B Euryale",
       "entwickler": "sao10k",
       "context": 20480,
-      "in": 0.493,
-      "out": 0.493,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing"
-    },
-    "l3-3-cu-mai-r1-70b": {
-      "anbieter": "NanoGPT",
-      "roh_id": "Steelskull/L3.3-Cu-Mai-R1-70b",
-      "name": "Llama 3.3 70B Cu Mai",
-      "entwickler": "steelskull",
-      "context": 32768,
       "in": 0.493,
       "out": 0.493,
       "typ": [
@@ -24803,20 +24688,6 @@ window.API_DATEN = {
       ],
       "url": "https://nano-gpt.com/api-pricing"
     },
-    "claude-opus-4-1": {
-      "anbieter": "NanoGPT",
-      "roh_id": "anthropic/claude-opus-4.1",
-      "name": "Claude 4.1 Opus",
-      "entwickler": "Anthropic",
-      "context": 200000,
-      "in": 15.0,
-      "out": 75.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing",
-      "seit": "2026-12-02"
-    },
     "gemma-3-27b-it": {
       "anbieter": "NanoGPT",
       "roh_id": "unsloth/gemma-3-27b-it",
@@ -24955,32 +24826,6 @@ window.API_DATEN = {
       "context": 32768,
       "in": 0.5,
       "out": 0.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing"
-    },
-    "qwen3-5-27b-claude-4-6-opus-reasoning-distilled-derestricted": {
-      "anbieter": "NanoGPT",
-      "roh_id": "Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted",
-      "name": "Qwen3.5 27B Claude 4.6 Opus Reasoning Distilled Derestricted",
-      "entwickler": "",
-      "context": 262144,
-      "in": 0.306,
-      "out": 0.306,
-      "typ": [
-        "text"
-      ],
-      "url": "https://nano-gpt.com/api-pricing"
-    },
-    "qwen3-5-27b-claude-4-6-opus-reasoning-distilled-derestricted-lite": {
-      "anbieter": "NanoGPT",
-      "roh_id": "Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted-Lite",
-      "name": "Qwen3.5 27B Claude 4.6 Opus Reasoning Distilled Derestricted Lite",
-      "entwickler": "",
-      "context": 262144,
-      "in": 0.306,
-      "out": 0.306,
       "typ": [
         "text"
       ],
@@ -25291,13 +25136,13 @@ window.API_DATEN = {
       "name": "Gemma 4 26B A4B Thinking",
       "entwickler": "Google",
       "context": 262144,
-      "in": 0.0675,
-      "out": 0.2025,
+      "in": 0.0765,
+      "out": 0.2295,
       "typ": [
         "text"
       ],
       "url": "https://nano-gpt.com/api-pricing",
-      "vorher": 0.0765
+      "vorher": 0.0675
     },
     "hy3": {
       "anbieter": "NanoGPT",
@@ -25910,6 +25755,20 @@ window.API_DATEN = {
       "url": "https://nano-gpt.com/api-pricing",
       "seit": "2026-12-11"
     },
+    "deepseek-v4-1-flash-1214-abliterated": {
+      "anbieter": "NanoGPT",
+      "roh_id": "deepseek/deepseek-v4.1-flash-1214-abliterated",
+      "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "entwickler": "DeepSeek",
+      "context": 1048576,
+      "in": 0.3,
+      "out": 1.25,
+      "typ": [
+        "text"
+      ],
+      "url": "https://nano-gpt.com/api-pricing",
+      "seit": "2026-12-15"
+    },
     "kimi-k3-1-pro-uncensored": {
       "anbieter": "NanoGPT",
       "roh_id": "astorias/kimi-k3.1-pro-uncensored",
@@ -26119,20 +25978,20 @@ window.API_DATEN = {
       "url": "https://chutes.ai/models",
       "vorher": 0.034
     },
-    "deepseek-v4-1-flash-1017-uncensored-tee": {
+    "ergo-tee": {
       "anbieter": "Chutes",
-      "roh_id": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE",
-      "name": "DeepSeek V4.1 Flash 1017 UNCENSORED TEE",
-      "entwickler": "dealignai",
+      "roh_id": "Amazon-FMR/Ergo-TEE",
+      "name": "Ergo TEE",
+      "entwickler": "amazon-fmr",
       "context": 1048576,
-      "in": 0.35,
-      "out": 1.4,
+      "in": 0.85,
+      "out": 2.65,
       "typ": [
         "text"
       ],
       "url": "https://chutes.ai/models",
-      "seit": "2026-11-30",
-      "vorher": 0.25
+      "seit": "2026-12-02",
+      "vorher": 0.95
     },
     "glm-5-1-tee": {
       "anbieter": "Chutes",
@@ -26148,6 +26007,21 @@ window.API_DATEN = {
       "url": "https://chutes.ai/models",
       "vorher": 0.85
     },
+    "deepseek-v4-1-flash-1017-uncensored-tee": {
+      "anbieter": "Chutes",
+      "roh_id": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE",
+      "name": "DeepSeek V4.1 Flash 1017 UNCENSORED TEE",
+      "entwickler": "dealignai",
+      "context": 1048576,
+      "in": 0.35,
+      "out": 1.4,
+      "typ": [
+        "text"
+      ],
+      "url": "https://chutes.ai/models",
+      "seit": "2026-11-30",
+      "vorher": 0.25
+    },
     "glm-5-3-flash-uncensored-tee": {
       "anbieter": "Chutes",
       "roh_id": "dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
@@ -26162,6 +26036,35 @@ window.API_DATEN = {
       "url": "https://chutes.ai/models",
       "seit": "2026-11-30",
       "vorher": 0.12
+    },
+    "qwen3-5-27b-tee": {
+      "anbieter": "Chutes",
+      "roh_id": "Qwen/Qwen3.5-27B-TEE",
+      "name": "Qwen3.5 27B TEE",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.18,
+      "out": 1.5,
+      "typ": [
+        "text"
+      ],
+      "url": "https://chutes.ai/models",
+      "vorher": 0.2
+    },
+    "inkling-2-mini-tee": {
+      "anbieter": "Chutes",
+      "roh_id": "thinkingmachines/Inkling-2-Mini-TEE",
+      "name": "Inkling 2 Mini TEE",
+      "entwickler": "thinkingmachines",
+      "context": 262144,
+      "in": 0.0241,
+      "out": 0.0965,
+      "typ": [
+        "text"
+      ],
+      "url": "https://chutes.ai/models",
+      "seit": "2026-12-06",
+      "vorher": 0.025
     },
     "deepseek-v4-1-flash-1017": {
       "anbieter": "Chutes",
@@ -26190,50 +26093,6 @@ window.API_DATEN = {
       ],
       "url": "https://chutes.ai/models",
       "vorher": 0.25
-    },
-    "qwen3-5-27b-tee": {
-      "anbieter": "Chutes",
-      "roh_id": "Qwen/Qwen3.5-27B-TEE",
-      "name": "Qwen3.5 27B TEE",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.18,
-      "out": 1.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://chutes.ai/models",
-      "vorher": 0.2
-    },
-    "ergo-tee": {
-      "anbieter": "Chutes",
-      "roh_id": "Amazon-FMR/Ergo-TEE",
-      "name": "Ergo TEE",
-      "entwickler": "amazon-fmr",
-      "context": 1048576,
-      "in": 0.85,
-      "out": 2.65,
-      "typ": [
-        "text"
-      ],
-      "url": "https://chutes.ai/models",
-      "seit": "2026-12-02",
-      "vorher": 0.95
-    },
-    "inkling-2-mini-tee": {
-      "anbieter": "Chutes",
-      "roh_id": "thinkingmachines/Inkling-2-Mini-TEE",
-      "name": "Inkling 2 Mini TEE",
-      "entwickler": "thinkingmachines",
-      "context": 262144,
-      "in": 0.0241,
-      "out": 0.0965,
-      "typ": [
-        "text"
-      ],
-      "url": "https://chutes.ai/models",
-      "seit": "2026-12-06",
-      "vorher": 0.025
     },
     "kimi-k3-tee": {
       "anbieter": "Chutes",
@@ -26301,6 +26160,20 @@ window.API_DATEN = {
         "text"
       ],
       "url": "https://chutes.ai/models"
+    },
+    "deepseek-v4-1-flash-1214-tee": {
+      "anbieter": "Chutes",
+      "roh_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE",
+      "name": "DeepSeek V4.1 Flash 1214 TEE",
+      "entwickler": "DeepSeek",
+      "context": 1048576,
+      "in": 0.35,
+      "out": 1.4,
+      "typ": [
+        "text"
+      ],
+      "url": "https://chutes.ai/models",
+      "seit": "2026-12-15"
     },
     "glm-5-3": {
       "anbieter": "Chutes",
@@ -26385,642 +26258,18 @@ window.API_DATEN = {
     }
   },
   "deepinfra": {
-    "qwen2-7b-instruct": {
+    "gemma-4-31b-it": {
       "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen2-7B-Instruct",
-      "name": "Qwen2 7B Instruct",
-      "entwickler": "Qwen",
-      "context": 32768,
-      "in": 0.055,
-      "out": 0.055,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen2-7B-Instruct"
-    },
-    "minimax-m2-7-turbo": {
-      "anbieter": "DeepInfra",
-      "roh_id": "MiniMaxAI/MiniMax-M2.7-Turbo",
-      "name": "MiniMax M2.7 Turbo",
-      "entwickler": "minimaxai",
-      "context": 196608,
-      "in": 0.38,
-      "out": 1.7,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/MiniMaxAI/MiniMax-M2.7-Turbo"
-    },
-    "phi-4": {
-      "anbieter": "DeepInfra",
-      "roh_id": "microsoft/phi-4",
-      "name": "phi 4",
-      "entwickler": "Microsoft",
-      "context": 16384,
-      "in": 0.07,
-      "out": 0.14,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/microsoft/phi-4"
-    },
-    "hermes-3-llama-3-1-405b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "NousResearch/Hermes-3-Llama-3.1-405B",
-      "name": "Hermes 3 Llama 3.1 405B",
-      "entwickler": "nousresearch",
-      "context": 131072,
-      "in": 1.0,
-      "out": 1.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/NousResearch/Hermes-3-Llama-3.1-405B"
-    },
-    "deepseek-v3-1-terminus": {
-      "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-V3.1-Terminus",
-      "name": "DeepSeek V3.1 Terminus",
-      "entwickler": "DeepSeek",
-      "context": 163840,
-      "in": 0.27,
-      "out": 0.95,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V3.1-Terminus"
-    },
-    "mixtral-8x22b-instruct-v0-1": {
-      "anbieter": "DeepInfra",
-      "roh_id": "mistralai/Mixtral-8x22B-Instruct-v0.1",
-      "name": "Mixtral 8x22B Instruct v0.1",
-      "entwickler": "Mistral",
-      "context": 65536,
-      "in": 0.65,
-      "out": 0.65,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/mistralai/Mixtral-8x22B-Instruct-v0.1"
-    },
-    "gemma-4-e4b-it": {
-      "anbieter": "DeepInfra",
-      "roh_id": "google/gemma-4-E4B-it",
-      "name": "gemma 4 E4B it",
+      "roh_id": "google/gemma-4-31B-it",
+      "name": "gemma 4 31B it",
       "entwickler": "Google",
-      "context": 131072,
-      "in": 0.02,
-      "out": 0.1,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/google/gemma-4-E4B-it"
-    },
-    "meta-llama-3-1-8b-instruct-turbo": {
-      "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
-      "name": "Meta Llama 3.1 8B Instruct Turbo",
-      "entwickler": "Meta",
-      "context": 131072,
-      "in": 0.02,
-      "out": 0.04,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
-    },
-    "daisyrose-27b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "RadixArk/DaisyRose-27B",
-      "name": "DaisyRose 27B",
-      "entwickler": "radixark",
       "context": 262144,
       "in": 0.2,
-      "out": 2.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/RadixArk/DaisyRose-27B"
-    },
-    "devstral-small-2507": {
-      "anbieter": "DeepInfra",
-      "roh_id": "mistralai/Devstral-Small-2507",
-      "name": "Devstral Small 2507",
-      "entwickler": "Mistral",
-      "context": 128000,
-      "in": 0.07,
-      "out": 0.28,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/mistralai/Devstral-Small-2507"
-    },
-    "llama-4-maverick-17b-128e-instruct-fp8": {
-      "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
-      "name": "Llama 4 Maverick 17B 128E Instruct FP8",
-      "entwickler": "Meta",
-      "context": 1048576,
-      "in": 0.2,
-      "out": 0.8,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8"
-    },
-    "codegemma-7b-it": {
-      "anbieter": "DeepInfra",
-      "roh_id": "google/codegemma-7b-it",
-      "name": "codegemma 7b it",
-      "entwickler": "Google",
-      "context": 8192,
-      "in": 0.07,
-      "out": 0.07,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/google/codegemma-7b-it"
-    },
-    "airoboros-70b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "deepinfra/airoboros-70b",
-      "name": "airoboros 70b",
-      "entwickler": "deepinfra",
-      "context": 4096,
-      "in": 0.7,
-      "out": 0.9,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/deepinfra/airoboros-70b"
-    },
-    "llama-3-3-nemotron-super-49b-v1-5": {
-      "anbieter": "DeepInfra",
-      "roh_id": "nvidia/Llama-3.3-Nemotron-Super-49B-v1.5",
-      "name": "Llama 3.3 Nemotron Super 49B v1.5",
-      "entwickler": "NVIDIA",
-      "context": 131072,
-      "in": 0.4,
       "out": 0.4,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/nvidia/Llama-3.3-Nemotron-Super-49B-v1.5"
-    },
-    "kimi-k2-5-turbo": {
-      "anbieter": "DeepInfra",
-      "roh_id": "moonshotai/Kimi-K2.5-Turbo",
-      "name": "Kimi K2.5 Turbo",
-      "entwickler": "Moonshot AI",
-      "context": 262144,
-      "in": 0.6,
-      "out": 3.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/moonshotai/Kimi-K2.5-Turbo"
-    },
-    "qwen3-5-9b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3.5-9B",
-      "name": "Qwen3.5 9B",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.1,
-      "out": 0.15,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3.5-9B"
-    },
-    "gemma-4-31b-it-ultra": {
-      "anbieter": "DeepInfra",
-      "roh_id": "google/gemma-4-31B-it-Ultra",
-      "name": "gemma 4 31B it Ultra",
-      "entwickler": "Google",
-      "context": 131072,
-      "in": 0.27,
-      "out": 0.76,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/google/gemma-4-31B-it-Ultra"
-    },
-    "olmocr-7b-1025": {
-      "anbieter": "DeepInfra",
-      "roh_id": "allenai/olmOCR-7B-1025",
-      "name": "olmOCR 7B 1025",
-      "entwickler": "allenai",
-      "context": 16384,
-      "in": 0.14,
-      "out": 0.8,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/allenai/olmOCR-7B-1025"
-    },
-    "mimo-v2-6-pro": {
-      "anbieter": "DeepInfra",
-      "roh_id": "XiaomiMiMo/MiMo-V2.6-Pro",
-      "name": "MiMo V2.6 Pro",
-      "entwickler": "xiaomimimo",
-      "context": 1048576,
-      "in": 0.43,
-      "out": 0.87,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/XiaomiMiMo/MiMo-V2.6-Pro"
-    },
-    "ling-3-0-flash-fin": {
-      "anbieter": "DeepInfra",
-      "roh_id": "inclusionAI/Ling-3.0-flash-Fin",
-      "name": "Ling 3.0 flash Fin",
-      "entwickler": "inclusionAI",
-      "context": 262144,
-      "in": 0.06,
-      "out": 0.18,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/inclusionAI/Ling-3.0-flash-Fin"
-    },
-    "qwen2-72b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen2-72B-Instruct",
-      "name": "Qwen2 72B Instruct",
-      "entwickler": "Qwen",
-      "context": 32768,
-      "in": 0.35,
-      "out": 0.4,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen2-72B-Instruct"
-    },
-    "claude-opus-5-5": {
-      "anbieter": "DeepInfra",
-      "roh_id": "anthropic/claude-opus-5-5",
-      "name": "claude opus 5 5",
-      "entwickler": "Anthropic",
-      "context": 1000000,
-      "in": 4.0,
-      "out": 20.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/anthropic/claude-opus-5-5"
-    },
-    "meta-llama-3-1-70b-instruct-turbo": {
-      "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
-      "name": "Meta Llama 3.1 70B Instruct Turbo",
-      "entwickler": "Meta",
-      "context": 131072,
-      "in": 0.4,
-      "out": 0.4,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo"
-    },
-    "qwen3-vl-30b-a3b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-VL-30B-A3B-Instruct",
-      "name": "Qwen3 VL 30B A3B Instruct",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.15,
-      "out": 0.6,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-VL-30B-A3B-Instruct"
-    },
-    "gemma-2-27b-it": {
-      "anbieter": "DeepInfra",
-      "roh_id": "google/gemma-2-27b-it",
-      "name": "gemma 2 27b it",
-      "entwickler": "Google",
-      "context": 8192,
-      "in": 0.27,
-      "out": 0.27,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/google/gemma-2-27b-it"
-    },
-    "llama-3-1-nemotron-70b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "nvidia/Llama-3.1-Nemotron-70B-Instruct",
-      "name": "Llama 3.1 Nemotron 70B Instruct",
-      "entwickler": "NVIDIA",
-      "context": 131072,
-      "in": 1.2,
-      "out": 1.2,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/nvidia/Llama-3.1-Nemotron-70B-Instruct"
-    },
-    "qwen3-6-35b-a3b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3.6-35B-A3B",
-      "name": "Qwen3.6 35B A3B",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.1,
-      "out": 0.95,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3.6-35B-A3B"
-    },
-    "gpt-oss-120b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "openai/gpt-oss-120b",
-      "name": "gpt oss 120b",
-      "entwickler": "OpenAI",
-      "context": 131072,
-      "in": 0.037,
-      "out": 0.17,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/openai/gpt-oss-120b"
-    },
-    "meta-llama-3-1-70b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Meta-Llama-3.1-70B-Instruct",
-      "name": "Meta Llama 3.1 70B Instruct",
-      "entwickler": "Meta",
-      "context": 131072,
-      "in": 0.4,
-      "out": 0.4,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/meta-llama/Meta-Llama-3.1-70B-Instruct"
-    },
-    "nvidia-nemotron-3-ultra-550b-a55b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
-      "name": "NVIDIA Nemotron 3 Ultra 550B A55B",
-      "entwickler": "NVIDIA",
-      "context": 262144,
-      "in": 0.5,
-      "out": 2.2,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B"
-    },
-    "dolphin-2-9-1-llama-3-70b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "cognitivecomputations/dolphin-2.9.1-llama-3-70b",
-      "name": "dolphin 2.9.1 llama 3 70b",
-      "entwickler": "cognitivecomputations",
-      "context": 8192,
-      "in": 0.35,
-      "out": 0.4,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/cognitivecomputations/dolphin-2.9.1-llama-3-70b"
-    },
-    "mythomax-l2-13b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Gryphe/MythoMax-L2-13b",
-      "name": "MythoMax L2 13b",
-      "entwickler": "gryphe",
-      "context": 4096,
-      "in": 0.4,
-      "out": 0.4,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Gryphe/MythoMax-L2-13b"
-    },
-    "qwen3-vl-8b-thinking": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-VL-8B-Thinking",
-      "name": "Qwen3 VL 8B Thinking",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.18,
-      "out": 2.09,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-VL-8B-Thinking"
-    },
-    "deepseek-v4-pro": {
-      "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-V4-Pro",
-      "name": "DeepSeek V4 Pro",
-      "entwickler": "DeepSeek",
-      "context": 1048576,
-      "in": 1.3,
-      "out": 2.6,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V4-Pro"
-    },
-    "mistral-small-3-1-24b-instruct-2503": {
-      "anbieter": "DeepInfra",
-      "roh_id": "mistralai/Mistral-Small-3.1-24B-Instruct-2503",
-      "name": "Mistral Small 3.1 24B Instruct 2503",
-      "entwickler": "Mistral",
-      "context": 128000,
-      "in": 0.05,
-      "out": 0.1,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/mistralai/Mistral-Small-3.1-24B-Instruct-2503"
-    },
-    "gemma-2-9b-it": {
-      "anbieter": "DeepInfra",
-      "roh_id": "google/gemma-2-9b-it",
-      "name": "gemma 2 9b it",
-      "entwickler": "Google",
-      "context": 8192,
-      "in": 0.03,
-      "out": 0.06,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/google/gemma-2-9b-it"
-    },
-    "llama-guard-4-12b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Llama-Guard-4-12B",
-      "name": "Llama Guard 4 12B",
-      "entwickler": "Meta",
-      "context": 163840,
-      "in": 0.18,
-      "out": 0.18,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/meta-llama/Llama-Guard-4-12B"
-    },
-    "paddleocr-vl-0-9b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "PaddlePaddle/PaddleOCR-VL-0.9B",
-      "name": "PaddleOCR VL 0.9B",
-      "entwickler": "paddlepaddle",
-      "context": 16384,
-      "in": 0.14,
-      "out": 0.8,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/PaddlePaddle/PaddleOCR-VL-0.9B"
-    },
-    "qwen3-8-2-4t-a95b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3.8-2.4T-A95B",
-      "name": "Qwen3.8 2.4T A95B",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 2.0,
-      "out": 6.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3.8-2.4T-A95B"
-    },
-    "llama-2-13b-chat-hf": {
-      "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Llama-2-13b-chat-hf",
-      "name": "Llama 2 13b chat hf",
-      "entwickler": "Meta",
-      "context": 4096,
-      "in": 0.13,
-      "out": 0.13,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/meta-llama/Llama-2-13b-chat-hf"
-    },
-    "qwen3-6-27b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3.6-27B",
-      "name": "Qwen3.6 27B",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.32,
-      "out": 3.2,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3.6-27B"
-    },
-    "llama-3-2-90b-vision-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Llama-3.2-90B-Vision-Instruct",
-      "name": "Llama 3.2 90B Vision Instruct",
-      "entwickler": "Meta",
-      "context": 32768,
-      "in": 0.35,
-      "out": 0.4,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/meta-llama/Llama-3.2-90B-Vision-Instruct"
-    },
-    "deepseek-v3": {
-      "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-V3",
-      "name": "DeepSeek V3",
-      "entwickler": "DeepSeek",
-      "context": 163840,
-      "in": 0.32,
-      "out": 0.89,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V3"
-    },
-    "meta-llama-3-1-405b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Meta-Llama-3.1-405B-Instruct",
-      "name": "Meta Llama 3.1 405B Instruct",
-      "entwickler": "Meta",
-      "context": 32768,
-      "in": 0.8,
-      "out": 0.8,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/meta-llama/Meta-Llama-3.1-405B-Instruct"
-    },
-    "qwq-32b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/QwQ-32B",
-      "name": "QwQ 32B",
-      "entwickler": "Qwen",
-      "context": 131072,
-      "in": 0.15,
-      "out": 0.4,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/QwQ-32B"
-    },
-    "ling-3-0-flash": {
-      "anbieter": "DeepInfra",
-      "roh_id": "inclusionAI/Ling-3.0-flash",
-      "name": "Ling 3.0 flash",
-      "entwickler": "inclusionAI",
-      "context": 131072,
-      "in": 0.06,
-      "out": 0.18,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/inclusionAI/Ling-3.0-flash"
-    },
-    "qwen3-coder-30b-a3b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
-      "name": "Qwen3 Coder 30B A3B Instruct",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.07,
-      "out": 0.26,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-Coder-30B-A3B-Instruct"
-    },
-    "qwen3-coder-480b-a35b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
-      "name": "Qwen3 Coder 480B A35B Instruct",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.4,
-      "out": 1.6,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-Coder-480B-A35B-Instruct"
-    },
-    "qwen3-32b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-32B",
-      "name": "Qwen3 32B",
-      "entwickler": "Qwen",
-      "context": 40960,
-      "in": 0.08,
-      "out": 0.28,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-32B"
+      "url": "https://deepinfra.com/google/gemma-4-31B-it"
     },
     "nemotron-4-340b-instruct": {
       "anbieter": "DeepInfra",
@@ -27035,629 +26284,31 @@ window.API_DATEN = {
       ],
       "url": "https://deepinfra.com/nvidia/Nemotron-4-340B-Instruct"
     },
-    "claude-4-opus": {
+    "qwen3-vl-30b-a3b-instruct": {
       "anbieter": "DeepInfra",
-      "roh_id": "anthropic/claude-4-opus",
-      "name": "claude 4 opus",
-      "entwickler": "Anthropic",
-      "context": 200000,
-      "in": 16.5,
-      "out": 82.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/anthropic/claude-4-opus"
-    },
-    "qwen3-vl-4b-thinking": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-VL-4B-Thinking",
-      "name": "Qwen3 VL 4B Thinking",
+      "roh_id": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+      "name": "Qwen3 VL 30B A3B Instruct",
       "entwickler": "Qwen",
       "context": 262144,
-      "in": 0.1,
-      "out": 1.0,
+      "in": 0.15,
+      "out": 0.6,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-VL-4B-Thinking"
+      "url": "https://deepinfra.com/Qwen/Qwen3-VL-30B-A3B-Instruct"
     },
-    "qwen4-max": {
+    "meta-llama-3-70b-instruct": {
       "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen4-Max",
-      "name": "Qwen4 Max",
-      "entwickler": "Qwen",
-      "context": 1000000,
-      "in": 1.413,
-      "out": 4.24,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen4-Max"
-    },
-    "qwen3-235b-a22b-thinking-2507": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-235B-A22B-Thinking-2507",
-      "name": "Qwen3 235B A22B Thinking 2507",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.23,
-      "out": 2.3,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-235B-A22B-Thinking-2507"
-    },
-    "llama-4-scout-17b-16e-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
-      "name": "Llama 4 Scout 17B 16E Instruct",
+      "roh_id": "meta-llama/Meta-Llama-3-70B-Instruct",
+      "name": "Meta Llama 3 70B Instruct",
       "entwickler": "Meta",
-      "context": 327680,
-      "in": 0.1,
-      "out": 0.3,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/meta-llama/Llama-4-Scout-17B-16E-Instruct"
-    },
-    "wizardlm-2-7b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "microsoft/WizardLM-2-7B",
-      "name": "WizardLM 2 7B",
-      "entwickler": "Microsoft",
-      "context": 32768,
-      "in": 0.055,
-      "out": 0.055,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/microsoft/WizardLM-2-7B"
-    },
-    "glm-5": {
-      "anbieter": "DeepInfra",
-      "roh_id": "zai-org/GLM-5",
-      "name": "GLM 5",
-      "entwickler": "Z.ai",
-      "context": 202752,
-      "in": 0.6,
-      "out": 2.08,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/zai-org/GLM-5"
-    },
-    "qwen3-vl-235b-a22b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-VL-235B-A22B-Instruct",
-      "name": "Qwen3 VL 235B A22B Instruct",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.2,
-      "out": 0.88,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-VL-235B-A22B-Instruct"
-    },
-    "qwen3-vl-8b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-VL-8B-Instruct",
-      "name": "Qwen3 VL 8B Instruct",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.18,
-      "out": 0.69,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-VL-8B-Instruct"
-    },
-    "hy4": {
-      "anbieter": "DeepInfra",
-      "roh_id": "tencent/Hy4",
-      "name": "Hy4",
-      "entwickler": "Tencent",
-      "context": 1048576,
-      "in": 0.834,
-      "out": 2.501,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/tencent/Hy4"
-    },
-    "gemma-4-31b-it": {
-      "anbieter": "DeepInfra",
-      "roh_id": "google/gemma-4-31B-it",
-      "name": "gemma 4 31B it",
-      "entwickler": "Google",
-      "context": 262144,
-      "in": 0.2,
-      "out": 0.4,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/google/gemma-4-31B-it"
-    },
-    "qwen3-8-max": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3.8-Max",
-      "name": "Qwen3.8 Max",
-      "entwickler": "Qwen",
-      "context": 256000,
-      "in": 1.65,
-      "out": 4.951,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3.8-Max"
-    },
-    "llama-3-2-1b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Llama-3.2-1B-Instruct",
-      "name": "Llama 3.2 1B Instruct",
-      "entwickler": "Meta",
-      "context": 131072,
-      "in": 0.005,
-      "out": 0.01,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/meta-llama/Llama-3.2-1B-Instruct"
-    },
-    "qwen3-8-27b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3.8-27B",
-      "name": "Qwen3.8 27B",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.2,
-      "out": 2.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3.8-27B"
-    },
-    "deepseek-v4-flash-vision-exp": {
-      "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
-      "name": "DeepSeek V4 Flash Vision Exp",
-      "entwickler": "DeepSeek",
-      "context": 1048576,
-      "in": 0.44,
-      "out": 1.32,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp"
-    },
-    "kimi-k3": {
-      "anbieter": "DeepInfra",
-      "roh_id": "moonshotai/Kimi-K3",
-      "name": "Kimi K3",
-      "entwickler": "Moonshot AI",
-      "context": 1048576,
-      "in": 2.85,
-      "out": 14.25,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/moonshotai/Kimi-K3"
-    },
-    "ling-3-1-flash": {
-      "anbieter": "DeepInfra",
-      "roh_id": "inclusionAI/Ling-3.1-flash",
-      "name": "Ling 3.1 flash",
-      "entwickler": "inclusionAI",
-      "context": 262144,
+      "context": 8192,
       "in": 0.3,
-      "out": 0.9,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/inclusionAI/Ling-3.1-flash"
-    },
-    "glm-5-3-flash": {
-      "anbieter": "DeepInfra",
-      "roh_id": "zai-org/GLM-5.3-Flash",
-      "name": "GLM 5.3 Flash",
-      "entwickler": "Z.ai",
-      "context": 1048576,
-      "in": 0.15,
-      "out": 0.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/zai-org/GLM-5.3-Flash"
-    },
-    "gemini-3-5-flash": {
-      "anbieter": "DeepInfra",
-      "roh_id": "google/gemini-3.5-flash",
-      "name": "gemini 3.5 flash",
-      "entwickler": "Google",
-      "context": 1000000,
-      "in": 1.5,
-      "out": 9.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/google/gemini-3.5-flash"
-    },
-    "qwen3-next-80b-a3b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
-      "name": "Qwen3 Next 80B A3B Instruct",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.09,
-      "out": 1.1,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-Next-80B-A3B-Instruct"
-    },
-    "meta-llama-3-8b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Meta-Llama-3-8B-Instruct",
-      "name": "Meta Llama 3 8B Instruct",
-      "entwickler": "Meta",
-      "context": 8192,
-      "in": 0.03,
-      "out": 0.04,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/meta-llama/Meta-Llama-3-8B-Instruct"
-    },
-    "deepseek-v4-flash": {
-      "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-V4-Flash",
-      "name": "DeepSeek V4 Flash",
-      "entwickler": "DeepSeek",
-      "context": 1048576,
-      "in": 0.09,
-      "out": 0.18,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V4-Flash"
-    },
-    "claude-3-7-sonnet-latest": {
-      "anbieter": "DeepInfra",
-      "roh_id": "anthropic/claude-3-7-sonnet-latest",
-      "name": "claude 3 7 sonnet latest",
-      "entwickler": "Anthropic",
-      "context": 200000,
-      "in": 3.3,
-      "out": 16.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/anthropic/claude-3-7-sonnet-latest"
-    },
-    "nvidia-nemotron-3-5-super-vl": {
-      "anbieter": "DeepInfra",
-      "roh_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
-      "name": "NVIDIA Nemotron 3.5 Super VL",
-      "entwickler": "NVIDIA",
-      "context": 262144,
-      "in": 0.15,
-      "out": 0.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Super-VL"
-    },
-    "deepseek-v3-0324": {
-      "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-V3-0324",
-      "name": "DeepSeek V3 0324",
-      "entwickler": "DeepSeek",
-      "context": 163840,
-      "in": 0.24,
-      "out": 0.9,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V3-0324"
-    },
-    "qwen3-14b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-14B",
-      "name": "Qwen3 14B",
-      "entwickler": "Qwen",
-      "context": 40960,
-      "in": 0.12,
-      "out": 0.24,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-14B"
-    },
-    "starcoder2-15b-instruct-v0-1": {
-      "anbieter": "DeepInfra",
-      "roh_id": "bigcode/starcoder2-15b-instruct-v0.1",
-      "name": "starcoder2 15b instruct v0.1",
-      "entwickler": "bigcode",
-      "context": 0,
-      "in": 0.15,
-      "out": 0.15,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/bigcode/starcoder2-15b-instruct-v0.1"
-    },
-    "step-3-5-flash": {
-      "anbieter": "DeepInfra",
-      "roh_id": "stepfun-ai/Step-3.5-Flash",
-      "name": "Step 3.5 Flash",
-      "entwickler": "stepfun-ai",
-      "context": 262144,
-      "in": 0.09,
-      "out": 0.3,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/stepfun-ai/Step-3.5-Flash"
-    },
-    "qwen3-235b-a22b-instruct-2507": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
-      "name": "Qwen3 235B A22B Instruct 2507",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.09,
-      "out": 0.55,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-235B-A22B-Instruct-2507"
-    },
-    "glm-5-3": {
-      "anbieter": "DeepInfra",
-      "roh_id": "zai-org/GLM-5.3",
-      "name": "GLM 5.3",
-      "entwickler": "Z.ai",
-      "context": 1048576,
-      "in": 0.9,
-      "out": 4.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/zai-org/GLM-5.3"
-    },
-    "ling-3-0-flash-vl": {
-      "anbieter": "DeepInfra",
-      "roh_id": "inclusionAI/Ling-3.0-flash-VL",
-      "name": "Ling 3.0 flash VL",
-      "entwickler": "inclusionAI",
-      "context": 131072,
-      "in": 0.06,
-      "out": 0.18,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/inclusionAI/Ling-3.0-flash-VL"
-    },
-    "claude-sonnet-5-5": {
-      "anbieter": "DeepInfra",
-      "roh_id": "anthropic/claude-sonnet-5-5",
-      "name": "claude sonnet 5 5",
-      "entwickler": "Anthropic",
-      "context": 1000000,
-      "in": 2.0,
-      "out": 10.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/anthropic/claude-sonnet-5-5"
-    },
-    "qwen3-5-397b-a17b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3.5-397B-A17B",
-      "name": "Qwen3.5 397B A17B",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.45,
-      "out": 3.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3.5-397B-A17B"
-    },
-    "qwen3-5-0-8b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3.5-0.8B",
-      "name": "Qwen3.5 0.8B",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.01,
-      "out": 0.05,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3.5-0.8B"
-    },
-    "mimo-v2-6-flash": {
-      "anbieter": "DeepInfra",
-      "roh_id": "XiaomiMiMo/MiMo-V2.6-Flash",
-      "name": "MiMo V2.6 Flash",
-      "entwickler": "xiaomimimo",
-      "context": 1048576,
-      "in": 0.14,
-      "out": 0.28,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/XiaomiMiMo/MiMo-V2.6-Flash"
-    },
-    "glm-4-7-flash": {
-      "anbieter": "DeepInfra",
-      "roh_id": "zai-org/GLM-4.7-Flash",
-      "name": "GLM 4.7 Flash",
-      "entwickler": "Z.ai",
-      "context": 202752,
-      "in": 0.06,
       "out": 0.4,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/zai-org/GLM-4.7-Flash"
-    },
-    "qwen3-vl-30b-a3b-thinking": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-VL-30B-A3B-Thinking",
-      "name": "Qwen3 VL 30B A3B Thinking",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.29,
-      "out": 0.99,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-VL-30B-A3B-Thinking"
-    },
-    "gemini-2-5-pro": {
-      "anbieter": "DeepInfra",
-      "roh_id": "google/gemini-2.5-pro",
-      "name": "gemini 2.5 pro",
-      "entwickler": "Google",
-      "context": 1000000,
-      "in": 1.25,
-      "out": 10.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/google/gemini-2.5-pro"
-    },
-    "nvidia-nemotron-3-ultra-550b-a55b-bf16": {
-      "anbieter": "DeepInfra",
-      "roh_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
-      "name": "NVIDIA Nemotron 3 Ultra 550B A55B BF16",
-      "entwickler": "NVIDIA",
-      "context": 262144,
-      "in": 1.0,
-      "out": 5.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16"
-    },
-    "qwen3-30b-a3b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-30B-A3B",
-      "name": "Qwen3 30B A3B",
-      "entwickler": "Qwen",
-      "context": 40960,
-      "in": 0.12,
-      "out": 0.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-30B-A3B"
-    },
-    "seed-2-0-pro": {
-      "anbieter": "DeepInfra",
-      "roh_id": "ByteDance/Seed-2.0-pro",
-      "name": "Seed 2.0 pro",
-      "entwickler": "bytedance",
-      "context": 256000,
-      "in": 0.5,
-      "out": 3.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/ByteDance/Seed-2.0-pro"
-    },
-    "qwen3-5-122b-a10b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3.5-122B-A10B",
-      "name": "Qwen3.5 122B A10B",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.29,
-      "out": 2.4,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3.5-122B-A10B"
-    },
-    "qwen3-5-35b-a3b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3.5-35B-A3B",
-      "name": "Qwen3.5 35B A3B",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.14,
-      "out": 1.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3.5-35B-A3B"
-    },
-    "nvidia-nemotron-3-5-lightning": {
-      "anbieter": "DeepInfra",
-      "roh_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning",
-      "name": "NVIDIA Nemotron 3.5 Lightning",
-      "entwickler": "NVIDIA",
-      "context": 262144,
-      "in": 0.06,
-      "out": 0.16,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Lightning"
-    },
-    "glm-5-1": {
-      "anbieter": "DeepInfra",
-      "roh_id": "zai-org/GLM-5.1",
-      "name": "GLM 5.1",
-      "entwickler": "Z.ai",
-      "context": 202752,
-      "in": 1.05,
-      "out": 3.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/zai-org/GLM-5.1"
-    },
-    "deepseek-v3-2-exp": {
-      "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-V3.2-Exp",
-      "name": "DeepSeek V3.2 Exp",
-      "entwickler": "DeepSeek",
-      "context": 163840,
-      "in": 0.21,
-      "out": 0.32,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V3.2-Exp"
-    },
-    "gpt-oss-20b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "openai/gpt-oss-20b",
-      "name": "gpt oss 20b",
-      "entwickler": "OpenAI",
-      "context": 131072,
-      "in": 0.03,
-      "out": 0.14,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/openai/gpt-oss-20b"
-    },
-    "minicpm-llama3-v-2-5": {
-      "anbieter": "DeepInfra",
-      "roh_id": "openbmb/MiniCPM-Llama3-V-2_5",
-      "name": "MiniCPM Llama3 V 2_5",
-      "entwickler": "openbmb",
-      "context": 8192,
-      "in": 0.34,
-      "out": 0.34,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/openbmb/MiniCPM-Llama3-V-2_5"
+      "url": "https://deepinfra.com/meta-llama/Meta-Llama-3-70B-Instruct"
     },
     "glm-5-2": {
       "anbieter": "DeepInfra",
@@ -27672,163 +26323,109 @@ window.API_DATEN = {
       ],
       "url": "https://deepinfra.com/zai-org/GLM-5.2"
     },
-    "wizardlm-2-8x22b": {
+    "ling-3-0-flash-fin": {
       "anbieter": "DeepInfra",
-      "roh_id": "microsoft/WizardLM-2-8x22B",
-      "name": "WizardLM 2 8x22B",
-      "entwickler": "Microsoft",
-      "context": 65536,
-      "in": 0.48,
-      "out": 0.48,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/microsoft/WizardLM-2-8x22B"
-    },
-    "nemotron-3-nano-30b-a3b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "nvidia/Nemotron-3-Nano-30B-A3B",
-      "name": "Nemotron 3 Nano 30B A3B",
-      "entwickler": "NVIDIA",
-      "context": 262144,
-      "in": 0.05,
-      "out": 0.2,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/nvidia/Nemotron-3-Nano-30B-A3B"
-    },
-    "claude-fable-5": {
-      "anbieter": "DeepInfra",
-      "roh_id": "anthropic/claude-fable-5",
-      "name": "claude fable 5",
-      "entwickler": "Anthropic",
-      "context": 1000000,
-      "in": 10.0,
-      "out": 50.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/anthropic/claude-fable-5"
-    },
-    "gemma-3-12b-it": {
-      "anbieter": "DeepInfra",
-      "roh_id": "google/gemma-3-12b-it",
-      "name": "gemma 3 12b it",
-      "entwickler": "Google",
-      "context": 131072,
-      "in": 0.05,
-      "out": 0.15,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/google/gemma-3-12b-it"
-    },
-    "lingsante-3-1-air-vl": {
-      "anbieter": "DeepInfra",
-      "roh_id": "inclusionAI/LingSante-3.1-air-VL",
-      "name": "LingSante 3.1 air VL",
+      "roh_id": "inclusionAI/Ling-3.0-flash-Fin",
+      "name": "Ling 3.0 flash Fin",
       "entwickler": "inclusionAI",
-      "context": 131072,
-      "in": 0.12,
-      "out": 0.36,
+      "context": 262144,
+      "in": 0.06,
+      "out": 0.18,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/inclusionAI/LingSante-3.1-air-VL",
-      "seit": "2026-11-27",
-      "vorher": 0.06
+      "url": "https://deepinfra.com/inclusionAI/Ling-3.0-flash-Fin"
     },
-    "gemini-3-1-pro": {
+    "qwen3-235b-a22b-instruct-2507": {
       "anbieter": "DeepInfra",
-      "roh_id": "google/gemini-3.1-pro",
-      "name": "gemini 3.1 pro",
+      "roh_id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+      "name": "Qwen3 235B A22B Instruct 2507",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.09,
+      "out": 0.55,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3-235B-A22B-Instruct-2507"
+    },
+    "l3-1-70b-euryale-v2-2": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Sao10K/L3.1-70B-Euryale-v2.2",
+      "name": "L3.1 70B Euryale v2.2",
+      "entwickler": "sao10k",
+      "context": 131072,
+      "in": 0.85,
+      "out": 0.85,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Sao10K/L3.1-70B-Euryale-v2.2"
+    },
+    "qwen3-vl-4b-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3-VL-4B-Instruct",
+      "name": "Qwen3 VL 4B Instruct",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.1,
+      "out": 0.6,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3-VL-4B-Instruct"
+    },
+    "glm-5-3-flash": {
+      "anbieter": "DeepInfra",
+      "roh_id": "zai-org/GLM-5.3-Flash",
+      "name": "GLM 5.3 Flash",
+      "entwickler": "Z.ai",
+      "context": 1048576,
+      "in": 0.15,
+      "out": 0.5,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/zai-org/GLM-5.3-Flash"
+    },
+    "deepseek-v4-pro": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepseek-ai/DeepSeek-V4-Pro",
+      "name": "DeepSeek V4 Pro",
+      "entwickler": "DeepSeek",
+      "context": 1048576,
+      "in": 1.3,
+      "out": 2.6,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V4-Pro"
+    },
+    "gemini-3-7-flash": {
+      "anbieter": "DeepInfra",
+      "roh_id": "google/gemini-3.7-flash",
+      "name": "gemini 3.7 flash",
       "entwickler": "Google",
       "context": 1000000,
-      "in": 2.0,
-      "out": 12.0,
+      "in": 0.75,
+      "out": 3.75,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/google/gemini-3.1-pro"
+      "url": "https://deepinfra.com/google/gemini-3.7-flash"
     },
-    "nvidia-nemotron-nano-9b-v2": {
+    "mistral-7b-instruct-v0-3": {
       "anbieter": "DeepInfra",
-      "roh_id": "nvidia/NVIDIA-Nemotron-Nano-9B-v2",
-      "name": "NVIDIA Nemotron Nano 9B v2",
-      "entwickler": "NVIDIA",
-      "context": 131072,
-      "in": 0.04,
-      "out": 0.16,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/nvidia/NVIDIA-Nemotron-Nano-9B-v2"
-    },
-    "mistral-small-24b-instruct-2501": {
-      "anbieter": "DeepInfra",
-      "roh_id": "mistralai/Mistral-Small-24B-Instruct-2501",
-      "name": "Mistral Small 24B Instruct 2501",
+      "roh_id": "mistralai/Mistral-7B-Instruct-v0.3",
+      "name": "Mistral 7B Instruct v0.3",
       "entwickler": "Mistral",
       "context": 32768,
-      "in": 0.05,
-      "out": 0.08,
+      "in": 0.028,
+      "out": 0.054,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/mistralai/Mistral-Small-24B-Instruct-2501"
-    },
-    "olmocr-7b-0725-fp8": {
-      "anbieter": "DeepInfra",
-      "roh_id": "allenai/olmOCR-7B-0725-FP8",
-      "name": "olmOCR 7B 0725 FP8",
-      "entwickler": "allenai",
-      "context": 16384,
-      "in": 0.27,
-      "out": 1.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/allenai/olmOCR-7B-0725-FP8"
-    },
-    "granite-4-2-30b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "ibm-granite/granite-4.2-30b",
-      "name": "granite 4.2 30b",
-      "entwickler": "ibm-granite",
-      "context": 131072,
-      "in": 0.16,
-      "out": 0.65,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/ibm-granite/granite-4.2-30b"
-    },
-    "nvidia-nemotron-nano-12b-v2-vl": {
-      "anbieter": "DeepInfra",
-      "roh_id": "nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL",
-      "name": "NVIDIA Nemotron Nano 12B v2 VL",
-      "entwickler": "NVIDIA",
-      "context": 131072,
-      "in": 0.2,
-      "out": 0.6,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL"
-    },
-    "phind-codellama-34b-v2": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Phind/Phind-CodeLlama-34B-v2",
-      "name": "Phind CodeLlama 34B v2",
-      "entwickler": "phind",
-      "context": 4096,
-      "in": 0.6,
-      "out": 0.6,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Phind/Phind-CodeLlama-34B-v2"
+      "url": "https://deepinfra.com/mistralai/Mistral-7B-Instruct-v0.3"
     },
     "hy4-flash": {
       "anbieter": "DeepInfra",
@@ -27844,291 +26441,18 @@ window.API_DATEN = {
       "url": "https://deepinfra.com/tencent/Hy4-flash",
       "seit": "2026-11-24"
     },
-    "deepseek-r1-turbo": {
+    "mistral-7b-instruct-v0-2": {
       "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-R1-Turbo",
-      "name": "DeepSeek R1 Turbo",
-      "entwickler": "DeepSeek",
-      "context": 40960,
-      "in": 1.0,
-      "out": 3.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-R1-Turbo"
-    },
-    "qwen3-5-4b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3.5-4B",
-      "name": "Qwen3.5 4B",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.03,
-      "out": 0.15,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3.5-4B"
-    },
-    "qwen2-5-coder-7b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen2.5-Coder-7B",
-      "name": "Qwen2.5 Coder 7B",
-      "entwickler": "Qwen",
-      "context": 32768,
-      "in": 0.025,
-      "out": 0.05,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen2.5-Coder-7B"
-    },
-    "qvq-72b-preview": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/QVQ-72B-Preview",
-      "name": "QVQ 72B Preview",
-      "entwickler": "Qwen",
-      "context": 32000,
-      "in": 0.25,
-      "out": 0.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/QVQ-72B-Preview"
-    },
-    "llama-3-3-70b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Llama-3.3-70B-Instruct",
-      "name": "Llama 3.3 70B Instruct",
-      "entwickler": "Meta",
-      "context": 131072,
-      "in": 0.23,
-      "out": 0.4,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/meta-llama/Llama-3.3-70B-Instruct"
-    },
-    "hy3": {
-      "anbieter": "DeepInfra",
-      "roh_id": "tencent/Hy3",
-      "name": "Hy3",
-      "entwickler": "Tencent",
-      "context": 262144,
-      "in": 0.13,
-      "out": 0.53,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/tencent/Hy3"
-    },
-    "qwen2-5-vl-32b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen2.5-VL-32B-Instruct",
-      "name": "Qwen2.5 VL 32B Instruct",
-      "entwickler": "Qwen",
-      "context": 128000,
-      "in": 0.2,
-      "out": 0.6,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen2.5-VL-32B-Instruct"
-    },
-    "mistral-7b-instruct-v0-3": {
-      "anbieter": "DeepInfra",
-      "roh_id": "mistralai/Mistral-7B-Instruct-v0.3",
-      "name": "Mistral 7B Instruct v0.3",
+      "roh_id": "mistralai/Mistral-7B-Instruct-v0.2",
+      "name": "Mistral 7B Instruct v0.2",
       "entwickler": "Mistral",
       "context": 32768,
-      "in": 0.028,
-      "out": 0.054,
+      "in": 0.055,
+      "out": 0.055,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/mistralai/Mistral-7B-Instruct-v0.3"
-    },
-    "minimax-m3": {
-      "anbieter": "DeepInfra",
-      "roh_id": "MiniMaxAI/MiniMax-M3",
-      "name": "MiniMax M3",
-      "entwickler": "minimaxai",
-      "context": 524288,
-      "in": 0.28,
-      "out": 1.1,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/MiniMaxAI/MiniMax-M3"
-    },
-    "ornith-1-0-35b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "deepreinforce-ai/Ornith-1.0-35B",
-      "name": "Ornith 1.0 35B",
-      "entwickler": "deepreinforce-ai",
-      "context": 262144,
-      "in": 0.1,
-      "out": 0.75,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/deepreinforce-ai/Ornith-1.0-35B"
-    },
-    "deepseek-v3-2": {
-      "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-V3.2",
-      "name": "DeepSeek V3.2",
-      "entwickler": "DeepSeek",
-      "context": 163840,
-      "in": 0.26,
-      "out": 0.38,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V3.2"
-    },
-    "gemini-2-0-flash-001": {
-      "anbieter": "DeepInfra",
-      "roh_id": "google/gemini-2.0-flash-001",
-      "name": "gemini 2.0 flash 001",
-      "entwickler": "Google",
-      "context": 1000000,
-      "in": 0.1,
-      "out": 0.4,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/google/gemini-2.0-flash-001"
-    },
-    "mixtral-8x7b-instruct-v0-1": {
-      "anbieter": "DeepInfra",
-      "roh_id": "mistralai/Mixtral-8x7B-Instruct-v0.1",
-      "name": "Mixtral 8x7B Instruct v0.1",
-      "entwickler": "Mistral",
-      "context": 32768,
-      "in": 0.54,
-      "out": 0.54,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/mistralai/Mixtral-8x7B-Instruct-v0.1"
-    },
-    "qwen3-coder-480b-a35b-instruct-turbo": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo",
-      "name": "Qwen3 Coder 480B A35B Instruct Turbo",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.3,
-      "out": 1.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo"
-    },
-    "nemotron-3-nano-omni-30b-a3b-reasoning": {
-      "anbieter": "DeepInfra",
-      "roh_id": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning",
-      "name": "Nemotron 3 Nano Omni 30B A3B Reasoning",
-      "entwickler": "NVIDIA",
-      "context": 262144,
-      "in": 0.2,
-      "out": 0.8,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning"
-    },
-    "inkling-small": {
-      "anbieter": "DeepInfra",
-      "roh_id": "thinkingmachines/Inkling-Small",
-      "name": "Inkling Small",
-      "entwickler": "thinkingmachines",
-      "context": 524288,
-      "in": 0.45,
-      "out": 1.2,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/thinkingmachines/Inkling-Small"
-    },
-    "meta-llama-3-1-8b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Meta-Llama-3.1-8B-Instruct",
-      "name": "Meta Llama 3.1 8B Instruct",
-      "entwickler": "Meta",
-      "context": 131072,
-      "in": 0.02,
-      "out": 0.05,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/meta-llama/Meta-Llama-3.1-8B-Instruct"
-    },
-    "claude-opus-4-8": {
-      "anbieter": "DeepInfra",
-      "roh_id": "anthropic/claude-opus-4-8",
-      "name": "claude opus 4 8",
-      "entwickler": "Anthropic",
-      "context": 1000000,
-      "in": 5.0,
-      "out": 25.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/anthropic/claude-opus-4-8"
-    },
-    "gpt-oss-120b-ultra": {
-      "anbieter": "DeepInfra",
-      "roh_id": "openai/gpt-oss-120b-Ultra",
-      "name": "gpt oss 120b Ultra",
-      "entwickler": "OpenAI",
-      "context": 131072,
-      "in": 0.2,
-      "out": 0.95,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/openai/gpt-oss-120b-Ultra"
-    },
-    "claude-haiku-4-5": {
-      "anbieter": "DeepInfra",
-      "roh_id": "anthropic/claude-haiku-4-5",
-      "name": "claude haiku 4 5",
-      "entwickler": "Anthropic",
-      "context": 200000,
-      "in": 1.0,
-      "out": 5.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/anthropic/claude-haiku-4-5"
-    },
-    "gemma-3-27b-it": {
-      "anbieter": "DeepInfra",
-      "roh_id": "google/gemma-3-27b-it",
-      "name": "gemma 3 27b it",
-      "entwickler": "Google",
-      "context": 131072,
-      "in": 0.08,
-      "out": 0.16,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/google/gemma-3-27b-it"
-    },
-    "deepseek-r1-distill-qwen-32b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
-      "name": "DeepSeek R1 Distill Qwen 32B",
-      "entwickler": "DeepSeek",
-      "context": 131072,
-      "in": 0.27,
-      "out": 0.27,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B"
+      "url": "https://deepinfra.com/mistralai/Mistral-7B-Instruct-v0.2"
     },
     "deepseek-v3-1": {
       "anbieter": "DeepInfra",
@@ -28143,31 +26467,122 @@ window.API_DATEN = {
       ],
       "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V3.1"
     },
-    "llama-4-maverick-17b-128e-instruct-turbo": {
+    "gemma-4-31b-it-ultra": {
       "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-Turbo",
-      "name": "Llama 4 Maverick 17B 128E Instruct Turbo",
-      "entwickler": "Meta",
-      "context": 8192,
-      "in": 0.5,
-      "out": 0.5,
+      "roh_id": "google/gemma-4-31B-it-Ultra",
+      "name": "gemma 4 31B it Ultra",
+      "entwickler": "Google",
+      "context": 131072,
+      "in": 0.27,
+      "out": 0.76,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/meta-llama/Llama-4-Maverick-17B-128E-Instruct-Turbo"
+      "url": "https://deepinfra.com/google/gemma-4-31B-it-Ultra"
     },
-    "hy4-preview": {
+    "qwen3-5-0-8b": {
       "anbieter": "DeepInfra",
-      "roh_id": "tencent/Hy4-preview",
-      "name": "Hy4 preview",
-      "entwickler": "Tencent",
-      "context": 1048576,
-      "in": 0.834,
-      "out": 2.501,
+      "roh_id": "Qwen/Qwen3.5-0.8B",
+      "name": "Qwen3.5 0.8B",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.01,
+      "out": 0.05,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/tencent/Hy4-preview"
+      "url": "https://deepinfra.com/Qwen/Qwen3.5-0.8B"
+    },
+    "gemma-1-1-7b-it": {
+      "anbieter": "DeepInfra",
+      "roh_id": "google/gemma-1.1-7b-it",
+      "name": "gemma 1.1 7b it",
+      "entwickler": "Google",
+      "context": 8192,
+      "in": 0.07,
+      "out": 0.07,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/google/gemma-1.1-7b-it"
+    },
+    "minimax-m2-7-turbo": {
+      "anbieter": "DeepInfra",
+      "roh_id": "MiniMaxAI/MiniMax-M2.7-Turbo",
+      "name": "MiniMax M2.7 Turbo",
+      "entwickler": "minimaxai",
+      "context": 196608,
+      "in": 0.38,
+      "out": 1.7,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/MiniMaxAI/MiniMax-M2.7-Turbo"
+    },
+    "claude-opus-5-5": {
+      "anbieter": "DeepInfra",
+      "roh_id": "anthropic/claude-opus-5-5",
+      "name": "claude opus 5 5",
+      "entwickler": "Anthropic",
+      "context": 1000000,
+      "in": 4.0,
+      "out": 20.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/anthropic/claude-opus-5-5"
+    },
+    "step-5-preview": {
+      "anbieter": "DeepInfra",
+      "roh_id": "stepfun-ai/Step-5-Preview",
+      "name": "Step 5 Preview",
+      "entwickler": "stepfun-ai",
+      "context": 1048576,
+      "in": 1.0,
+      "out": 2.7,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/stepfun-ai/Step-5-Preview"
+    },
+    "llama-guard-3-8b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "meta-llama/Llama-Guard-3-8B",
+      "name": "Llama Guard 3 8B",
+      "entwickler": "Meta",
+      "context": 131072,
+      "in": 0.055,
+      "out": 0.055,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/meta-llama/Llama-Guard-3-8B"
+    },
+    "hermes-3-llama-3-1-405b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "NousResearch/Hermes-3-Llama-3.1-405B",
+      "name": "Hermes 3 Llama 3.1 405B",
+      "entwickler": "nousresearch",
+      "context": 131072,
+      "in": 1.0,
+      "out": 1.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/NousResearch/Hermes-3-Llama-3.1-405B"
+    },
+    "gemma-4-31b-it-turbo": {
+      "anbieter": "DeepInfra",
+      "roh_id": "google/gemma-4-31B-it-turbo",
+      "name": "gemma 4 31B it turbo",
+      "entwickler": "Google",
+      "context": 262144,
+      "in": 0.09,
+      "out": 0.34,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/google/gemma-4-31B-it-turbo"
     },
     "qwen3-vl-235b-a22b-thinking": {
       "anbieter": "DeepInfra",
@@ -28195,96 +26610,135 @@ window.API_DATEN = {
       ],
       "url": "https://deepinfra.com/mattshumer/Reflection-Llama-3.1-70B"
     },
-    "deepseek-r1-0528": {
+    "llama-3-1-nemotron-70b-instruct": {
       "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-R1-0528",
-      "name": "DeepSeek R1 0528",
-      "entwickler": "DeepSeek",
-      "context": 163840,
-      "in": 0.5,
-      "out": 2.15,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-R1-0528"
-    },
-    "kimi-k2-5": {
-      "anbieter": "DeepInfra",
-      "roh_id": "moonshotai/Kimi-K2.5",
-      "name": "Kimi K2.5",
-      "entwickler": "Moonshot AI",
-      "context": 262144,
-      "in": 0.45,
-      "out": 2.25,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/moonshotai/Kimi-K2.5"
-    },
-    "qwen3-5-27b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3.5-27B",
-      "name": "Qwen3.5 27B",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.26,
-      "out": 2.6,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3.5-27B"
-    },
-    "claude-opus-4-7": {
-      "anbieter": "DeepInfra",
-      "roh_id": "anthropic/claude-opus-4-7",
-      "name": "claude opus 4 7",
-      "entwickler": "Anthropic",
-      "context": 1000000,
-      "in": 5.0,
-      "out": 25.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/anthropic/claude-opus-4-7"
-    },
-    "minimax-m2-1": {
-      "anbieter": "DeepInfra",
-      "roh_id": "MiniMaxAI/MiniMax-M2.1",
-      "name": "MiniMax M2.1",
-      "entwickler": "minimaxai",
-      "context": 196608,
-      "in": 0.27,
-      "out": 0.95,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/MiniMaxAI/MiniMax-M2.1"
-    },
-    "phi-4-multimodal-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "microsoft/Phi-4-multimodal-instruct",
-      "name": "Phi 4 multimodal instruct",
-      "entwickler": "Microsoft",
+      "roh_id": "nvidia/Llama-3.1-Nemotron-70B-Instruct",
+      "name": "Llama 3.1 Nemotron 70B Instruct",
+      "entwickler": "NVIDIA",
       "context": 131072,
-      "in": 0.05,
-      "out": 0.1,
+      "in": 1.2,
+      "out": 1.2,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/microsoft/Phi-4-multimodal-instruct"
+      "url": "https://deepinfra.com/nvidia/Llama-3.1-Nemotron-70B-Instruct"
     },
-    "deepseek-prover-v2-671b": {
+    "l3-8b-lunaris-v1-turbo": {
       "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-Prover-V2-671B",
-      "name": "DeepSeek Prover V2 671B",
-      "entwickler": "DeepSeek",
-      "context": 163840,
-      "in": 0.5,
-      "out": 2.18,
+      "roh_id": "Sao10K/L3-8B-Lunaris-v1-Turbo",
+      "name": "L3 8B Lunaris v1 Turbo",
+      "entwickler": "sao10k",
+      "context": 8192,
+      "in": 0.04,
+      "out": 0.05,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-Prover-V2-671B"
+      "url": "https://deepinfra.com/Sao10K/L3-8B-Lunaris-v1-Turbo"
+    },
+    "kimi-k3": {
+      "anbieter": "DeepInfra",
+      "roh_id": "moonshotai/Kimi-K3",
+      "name": "Kimi K3",
+      "entwickler": "Moonshot AI",
+      "context": 1048576,
+      "in": 2.85,
+      "out": 14.25,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/moonshotai/Kimi-K3"
+    },
+    "llama-3-3-70b-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "meta-llama/Llama-3.3-70B-Instruct",
+      "name": "Llama 3.3 70B Instruct",
+      "entwickler": "Meta",
+      "context": 131072,
+      "in": 0.23,
+      "out": 0.4,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/meta-llama/Llama-3.3-70B-Instruct"
+    },
+    "qwen3-8-flash": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3.8-Flash",
+      "name": "Qwen3.8 Flash",
+      "entwickler": "Qwen",
+      "context": 1000000,
+      "in": 0.113,
+      "out": 0.382,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3.8-Flash"
+    },
+    "mimo-v2-6-flash": {
+      "anbieter": "DeepInfra",
+      "roh_id": "XiaomiMiMo/MiMo-V2.6-Flash",
+      "name": "MiMo V2.6 Flash",
+      "entwickler": "xiaomimimo",
+      "context": 1048576,
+      "in": 0.14,
+      "out": 0.28,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/XiaomiMiMo/MiMo-V2.6-Flash"
+    },
+    "glm-4-5-air": {
+      "anbieter": "DeepInfra",
+      "roh_id": "zai-org/GLM-4.5-Air",
+      "name": "GLM 4.5 Air",
+      "entwickler": "Z.ai",
+      "context": 131072,
+      "in": 0.2,
+      "out": 1.1,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/zai-org/GLM-4.5-Air"
+    },
+    "kimi-k2-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "moonshotai/Kimi-K2-Instruct",
+      "name": "Kimi K2 Instruct",
+      "entwickler": "Moonshot AI",
+      "context": 131072,
+      "in": 0.5,
+      "out": 2.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/moonshotai/Kimi-K2-Instruct"
+    },
+    "dolphin-2-6-mixtral-8x7b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "cognitivecomputations/dolphin-2.6-mixtral-8x7b",
+      "name": "dolphin 2.6 mixtral 8x7b",
+      "entwickler": "cognitivecomputations",
+      "context": 32768,
+      "in": 0.24,
+      "out": 0.24,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/cognitivecomputations/dolphin-2.6-mixtral-8x7b"
+    },
+    "llama-2-13b-chat-hf": {
+      "anbieter": "DeepInfra",
+      "roh_id": "meta-llama/Llama-2-13b-chat-hf",
+      "name": "Llama 2 13b chat hf",
+      "entwickler": "Meta",
+      "context": 4096,
+      "in": 0.13,
+      "out": 0.13,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/meta-llama/Llama-2-13b-chat-hf"
     },
     "openchat-3-5": {
       "anbieter": "DeepInfra",
@@ -28299,239 +26753,44 @@ window.API_DATEN = {
       ],
       "url": "https://deepinfra.com/openchat/openchat_3.5"
     },
-    "kimi-k3-1-pro": {
+    "mixtral-8x22b-instruct-v0-1": {
       "anbieter": "DeepInfra",
-      "roh_id": "moonshotai/Kimi-K3.1-Pro",
-      "name": "Kimi K3.1 Pro",
-      "entwickler": "Moonshot AI",
-      "context": 1048576,
-      "in": 2.0,
-      "out": 10.0,
+      "roh_id": "mistralai/Mixtral-8x22B-Instruct-v0.1",
+      "name": "Mixtral 8x22B Instruct v0.1",
+      "entwickler": "Mistral",
+      "context": 65536,
+      "in": 0.65,
+      "out": 0.65,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/moonshotai/Kimi-K3.1-Pro"
+      "url": "https://deepinfra.com/mistralai/Mixtral-8x22B-Instruct-v0.1"
     },
-    "gemma-4-31b-it-turbo": {
+    "lzlv-70b-fp16-hf": {
       "anbieter": "DeepInfra",
-      "roh_id": "google/gemma-4-31B-it-turbo",
-      "name": "gemma 4 31B it turbo",
-      "entwickler": "Google",
-      "context": 262144,
-      "in": 0.09,
-      "out": 0.34,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/google/gemma-4-31B-it-turbo"
-    },
-    "qwen3-7-max": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3.7-Max",
-      "name": "Qwen3.7 Max",
-      "entwickler": "Qwen",
-      "context": 256000,
-      "in": 2.5,
-      "out": 7.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3.7-Max"
-    },
-    "meta-llama-3-70b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Meta-Llama-3-70B-Instruct",
-      "name": "Meta Llama 3 70B Instruct",
-      "entwickler": "Meta",
-      "context": 8192,
-      "in": 0.3,
+      "roh_id": "lizpreciatior/lzlv_70b_fp16_hf",
+      "name": "lzlv_70b_fp16_hf",
+      "entwickler": "lizpreciatior",
+      "context": 4096,
+      "in": 0.35,
       "out": 0.4,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/meta-llama/Meta-Llama-3-70B-Instruct"
+      "url": "https://deepinfra.com/lizpreciatior/lzlv_70b_fp16_hf"
     },
-    "minimax-m2-7": {
+    "deepseek-v3-2": {
       "anbieter": "DeepInfra",
-      "roh_id": "MiniMaxAI/MiniMax-M2.7",
-      "name": "MiniMax M2.7",
-      "entwickler": "minimaxai",
-      "context": 196608,
-      "in": 0.25,
-      "out": 1.0,
+      "roh_id": "deepseek-ai/DeepSeek-V3.2",
+      "name": "DeepSeek V3.2",
+      "entwickler": "DeepSeek",
+      "context": 163840,
+      "in": 0.26,
+      "out": 0.38,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/MiniMaxAI/MiniMax-M2.7"
-    },
-    "glm-4-6v": {
-      "anbieter": "DeepInfra",
-      "roh_id": "zai-org/GLM-4.6V",
-      "name": "GLM 4.6V",
-      "entwickler": "Z.ai",
-      "context": 131072,
-      "in": 0.3,
-      "out": 0.9,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/zai-org/GLM-4.6V"
-    },
-    "olmocr-7b-0825": {
-      "anbieter": "DeepInfra",
-      "roh_id": "allenai/olmOCR-7B-0825",
-      "name": "olmOCR 7B 0825",
-      "entwickler": "allenai",
-      "context": 16384,
-      "in": 0.14,
-      "out": 0.8,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/allenai/olmOCR-7B-0825"
-    },
-    "mistral-nemo-instruct-2407": {
-      "anbieter": "DeepInfra",
-      "roh_id": "mistralai/Mistral-Nemo-Instruct-2407",
-      "name": "Mistral Nemo Instruct 2407",
-      "entwickler": "Mistral",
-      "context": 131072,
-      "in": 0.029,
-      "out": 0.03,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/mistralai/Mistral-Nemo-Instruct-2407"
-    },
-    "inkling-2-small": {
-      "anbieter": "DeepInfra",
-      "roh_id": "thinkingmachines/Inkling-2-Small",
-      "name": "Inkling 2 Small",
-      "entwickler": "thinkingmachines",
-      "context": 1048576,
-      "in": 0.3,
-      "out": 1.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/thinkingmachines/Inkling-2-Small"
-    },
-    "kimi-k2-6": {
-      "anbieter": "DeepInfra",
-      "roh_id": "moonshotai/Kimi-K2.6",
-      "name": "Kimi K2.6",
-      "entwickler": "Moonshot AI",
-      "context": 262144,
-      "in": 0.75,
-      "out": 3.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/moonshotai/Kimi-K2.6"
-    },
-    "l3-8b-lunaris-v1": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Sao10K/L3-8B-Lunaris-v1",
-      "name": "L3 8B Lunaris v1",
-      "entwickler": "sao10k",
-      "context": 8192,
-      "in": 0.03,
-      "out": 0.06,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Sao10K/L3-8B-Lunaris-v1"
-    },
-    "devstral-small-2505": {
-      "anbieter": "DeepInfra",
-      "roh_id": "mistralai/Devstral-Small-2505",
-      "name": "Devstral Small 2505",
-      "entwickler": "Mistral",
-      "context": 128000,
-      "in": 0.06,
-      "out": 0.12,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/mistralai/Devstral-Small-2505"
-    },
-    "llama-3-3-70b-instruct-turbo": {
-      "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
-      "name": "Llama 3.3 70B Instruct Turbo",
-      "entwickler": "Meta",
-      "context": 131072,
-      "in": 0.1,
-      "out": 0.32,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/meta-llama/Llama-3.3-70B-Instruct-Turbo"
-    },
-    "granite-4-2-3b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "ibm-granite/granite-4.2-3b",
-      "name": "granite 4.2 3b",
-      "entwickler": "ibm-granite",
-      "context": 131072,
-      "in": 0.03,
-      "out": 0.12,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/ibm-granite/granite-4.2-3b"
-    },
-    "qwen3-max-thinking": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-Max-Thinking",
-      "name": "Qwen3 Max Thinking",
-      "entwickler": "Qwen",
-      "context": 256000,
-      "in": 1.2,
-      "out": 6.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-Max-Thinking"
-    },
-    "step-3-7-flash": {
-      "anbieter": "DeepInfra",
-      "roh_id": "stepfun-ai/Step-3.7-Flash",
-      "name": "Step 3.7 Flash",
-      "entwickler": "stepfun-ai",
-      "context": 262144,
-      "in": 0.2,
-      "out": 1.15,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/stepfun-ai/Step-3.7-Flash"
-    },
-    "gemma-1-1-7b-it": {
-      "anbieter": "DeepInfra",
-      "roh_id": "google/gemma-1.1-7b-it",
-      "name": "gemma 1.1 7b it",
-      "entwickler": "Google",
-      "context": 8192,
-      "in": 0.07,
-      "out": 0.07,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/google/gemma-1.1-7b-it"
-    },
-    "l3-3-70b-euryale-v2-3": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Sao10K/L3.3-70B-Euryale-v2.3",
-      "name": "L3.3 70B Euryale v2.3",
-      "entwickler": "sao10k",
-      "context": 131072,
-      "in": 0.85,
-      "out": 0.85,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Sao10K/L3.3-70B-Euryale-v2.3"
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V3.2"
     },
     "qwen4-35b-a3b": {
       "anbieter": "DeepInfra",
@@ -28547,330 +26806,70 @@ window.API_DATEN = {
       "url": "https://deepinfra.com/Qwen/Qwen4-35B-A3B",
       "seit": "2026-12-12"
     },
-    "claude-sonnet-4-6": {
+    "gemini-3-1-pro": {
       "anbieter": "DeepInfra",
-      "roh_id": "anthropic/claude-sonnet-4-6",
-      "name": "claude sonnet 4 6",
-      "entwickler": "Anthropic",
-      "context": 1000000,
-      "in": 3.0,
-      "out": 15.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/anthropic/claude-sonnet-4-6"
-    },
-    "dolphin-2-6-mixtral-8x7b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "cognitivecomputations/dolphin-2.6-mixtral-8x7b",
-      "name": "dolphin 2.6 mixtral 8x7b",
-      "entwickler": "cognitivecomputations",
-      "context": 32768,
-      "in": 0.24,
-      "out": 0.24,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/cognitivecomputations/dolphin-2.6-mixtral-8x7b"
-    },
-    "gemini-2-5-flash": {
-      "anbieter": "DeepInfra",
-      "roh_id": "google/gemini-2.5-flash",
-      "name": "gemini 2.5 flash",
+      "roh_id": "google/gemini-3.1-pro",
+      "name": "gemini 3.1 pro",
       "entwickler": "Google",
       "context": 1000000,
-      "in": 0.3,
-      "out": 2.5,
+      "in": 2.0,
+      "out": 12.0,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/google/gemini-2.5-flash"
+      "url": "https://deepinfra.com/google/gemini-3.1-pro"
     },
-    "gemma-3-4b-it": {
+    "qwen3-vl-30b-a3b-thinking": {
       "anbieter": "DeepInfra",
-      "roh_id": "google/gemma-3-4b-it",
-      "name": "gemma 3 4b it",
-      "entwickler": "Google",
-      "context": 131072,
-      "in": 0.05,
-      "out": 0.1,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/google/gemma-3-4b-it"
-    },
-    "mistral-7b-instruct-v0-1": {
-      "anbieter": "DeepInfra",
-      "roh_id": "mistralai/Mistral-7B-Instruct-v0.1",
-      "name": "Mistral 7B Instruct v0.1",
-      "entwickler": "Mistral",
-      "context": 32768,
-      "in": 0.055,
-      "out": 0.055,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/mistralai/Mistral-7B-Instruct-v0.1"
-    },
-    "granite-4-2-8b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "ibm-granite/granite-4.2-8b",
-      "name": "granite 4.2 8b",
-      "entwickler": "ibm-granite",
-      "context": 131072,
-      "in": 0.06,
-      "out": 0.25,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/ibm-granite/granite-4.2-8b"
-    },
-    "gemini-3-1-flash-lite": {
-      "anbieter": "DeepInfra",
-      "roh_id": "google/gemini-3.1-flash-lite",
-      "name": "gemini 3.1 flash lite",
-      "entwickler": "Google",
-      "context": 1000000,
-      "in": 0.25,
-      "out": 1.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/google/gemini-3.1-flash-lite"
-    },
-    "claude-4-sonnet": {
-      "anbieter": "DeepInfra",
-      "roh_id": "anthropic/claude-4-sonnet",
-      "name": "claude 4 sonnet",
-      "entwickler": "Anthropic",
-      "context": 200000,
-      "in": 3.3,
-      "out": 16.5,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/anthropic/claude-4-sonnet"
-    },
-    "deepseek-r1-distill-llama-70b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
-      "name": "DeepSeek R1 Distill Llama 70B",
-      "entwickler": "DeepSeek",
-      "context": 131072,
-      "in": 0.7,
-      "out": 0.8,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-R1-Distill-Llama-70B"
-    },
-    "gemma-4-26b-a4b-it": {
-      "anbieter": "DeepInfra",
-      "roh_id": "google/gemma-4-26B-A4B-it",
-      "name": "gemma 4 26B A4B it",
-      "entwickler": "Google",
-      "context": 262144,
-      "in": 0.07,
-      "out": 0.34,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/google/gemma-4-26B-A4B-it"
-    },
-    "glm-4-5-air": {
-      "anbieter": "DeepInfra",
-      "roh_id": "zai-org/GLM-4.5-Air",
-      "name": "GLM 4.5 Air",
-      "entwickler": "Z.ai",
-      "context": 131072,
-      "in": 0.2,
-      "out": 1.1,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/zai-org/GLM-4.5-Air"
-    },
-    "deepseek-v4-flash-0731": {
-      "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "name": "DeepSeek V4 Flash 0731",
-      "entwickler": "DeepSeek",
-      "context": 1048576,
-      "in": 0.06,
-      "out": 0.18,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V4-Flash-0731"
-    },
-    "qwen2-5-coder-32b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen2.5-Coder-32B-Instruct",
-      "name": "Qwen2.5 Coder 32B Instruct",
-      "entwickler": "Qwen",
-      "context": 32768,
-      "in": 0.06,
-      "out": 0.15,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen2.5-Coder-32B-Instruct"
-    },
-    "minimax-m2": {
-      "anbieter": "DeepInfra",
-      "roh_id": "MiniMaxAI/MiniMax-M2",
-      "name": "MiniMax M2",
-      "entwickler": "minimaxai",
-      "context": 262144,
-      "in": 0.254,
-      "out": 1.02,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/MiniMaxAI/MiniMax-M2"
-    },
-    "qwen2-5-72b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen2.5-72B-Instruct",
-      "name": "Qwen2.5 72B Instruct",
-      "entwickler": "Qwen",
-      "context": 32768,
-      "in": 0.36,
-      "out": 0.4,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen2.5-72B-Instruct"
-    },
-    "qwen3-vl-4b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-VL-4B-Instruct",
-      "name": "Qwen3 VL 4B Instruct",
+      "roh_id": "Qwen/Qwen3-VL-30B-A3B-Thinking",
+      "name": "Qwen3 VL 30B A3B Thinking",
       "entwickler": "Qwen",
       "context": 262144,
-      "in": 0.1,
-      "out": 0.6,
+      "in": 0.29,
+      "out": 0.99,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-VL-4B-Instruct"
+      "url": "https://deepinfra.com/Qwen/Qwen3-VL-30B-A3B-Thinking"
     },
-    "olmocr-2": {
+    "llama-4-maverick-17b-128e-instruct-turbo": {
       "anbieter": "DeepInfra",
-      "roh_id": "allenai/olmOCR-2",
-      "name": "olmOCR 2",
-      "entwickler": "allenai",
-      "context": 16384,
-      "in": 0.14,
-      "out": 0.8,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/allenai/olmOCR-2"
-    },
-    "deepseek-v4-1-flash": {
-      "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "name": "DeepSeek V4.1 Flash",
-      "entwickler": "DeepSeek",
-      "context": 1048576,
-      "in": 0.2,
-      "out": 0.6,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V4.1-Flash"
-    },
-    "gpt-oss-120b-turbo": {
-      "anbieter": "DeepInfra",
-      "roh_id": "openai/gpt-oss-120b-Turbo",
-      "name": "gpt oss 120b Turbo",
-      "entwickler": "OpenAI",
-      "context": 131072,
-      "in": 0.15,
-      "out": 0.6,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/openai/gpt-oss-120b-Turbo"
-    },
-    "phi-4-reasoning-plus": {
-      "anbieter": "DeepInfra",
-      "roh_id": "microsoft/phi-4-reasoning-plus",
-      "name": "phi 4 reasoning plus",
-      "entwickler": "Microsoft",
-      "context": 32768,
-      "in": 0.07,
-      "out": 0.35,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/microsoft/phi-4-reasoning-plus"
-    },
-    "deepseek-r1": {
-      "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-R1",
-      "name": "DeepSeek R1",
-      "entwickler": "DeepSeek",
-      "context": 163840,
-      "in": 0.7,
-      "out": 2.4,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-R1"
-    },
-    "nvidia-nemotron-3-super-120b-a12b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B",
-      "name": "NVIDIA Nemotron 3 Super 120B A12B",
-      "entwickler": "NVIDIA",
-      "context": 262144,
-      "in": 0.075,
-      "out": 0.4,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B"
-    },
-    "minimax-m2-5": {
-      "anbieter": "DeepInfra",
-      "roh_id": "MiniMaxAI/MiniMax-M2.5",
-      "name": "MiniMax M2.5",
-      "entwickler": "minimaxai",
-      "context": 196608,
-      "in": 0.15,
-      "out": 1.15,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/MiniMaxAI/MiniMax-M2.5"
-    },
-    "openchat-3-6-8b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "openchat/openchat-3.6-8b",
-      "name": "openchat 3.6 8b",
-      "entwickler": "openchat",
+      "roh_id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-Turbo",
+      "name": "Llama 4 Maverick 17B 128E Instruct Turbo",
+      "entwickler": "Meta",
       "context": 8192,
-      "in": 0.055,
-      "out": 0.055,
+      "in": 0.5,
+      "out": 0.5,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/openchat/openchat-3.6-8b"
+      "url": "https://deepinfra.com/meta-llama/Llama-4-Maverick-17B-128E-Instruct-Turbo"
     },
-    "olmocr-2-7b-1025": {
+    "qwen3-vl-235b-a22b-instruct": {
       "anbieter": "DeepInfra",
-      "roh_id": "allenai/olmOCR-2-7B-1025",
-      "name": "olmOCR 2 7B 1025",
-      "entwickler": "allenai",
-      "context": 16384,
-      "in": 0.09,
-      "out": 0.19,
+      "roh_id": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+      "name": "Qwen3 VL 235B A22B Instruct",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.2,
+      "out": 0.88,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/allenai/olmOCR-2-7B-1025"
+      "url": "https://deepinfra.com/Qwen/Qwen3-VL-235B-A22B-Instruct"
+    },
+    "devstral-small-2505": {
+      "anbieter": "DeepInfra",
+      "roh_id": "mistralai/Devstral-Small-2505",
+      "name": "Devstral Small 2505",
+      "entwickler": "Mistral",
+      "context": 128000,
+      "in": 0.06,
+      "out": 0.12,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/mistralai/Devstral-Small-2505"
     },
     "kimi-k2-thinking": {
       "anbieter": "DeepInfra",
@@ -28885,57 +26884,148 @@ window.API_DATEN = {
       ],
       "url": "https://deepinfra.com/moonshotai/Kimi-K2-Thinking"
     },
-    "llama2-13b-tiefighter": {
+    "granite-4-2-3b": {
       "anbieter": "DeepInfra",
-      "roh_id": "KoboldAI/LLaMA2-13B-Tiefighter",
-      "name": "LLaMA2 13B Tiefighter",
-      "entwickler": "koboldai",
+      "roh_id": "ibm-granite/granite-4.2-3b",
+      "name": "granite 4.2 3b",
+      "entwickler": "ibm-granite",
+      "context": 131072,
+      "in": 0.03,
+      "out": 0.12,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/ibm-granite/granite-4.2-3b"
+    },
+    "airoboros-70b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepinfra/airoboros-70b",
+      "name": "airoboros 70b",
+      "entwickler": "deepinfra",
       "context": 4096,
-      "in": 0.1,
+      "in": 0.7,
+      "out": 0.9,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepinfra/airoboros-70b"
+    },
+    "deepseek-ocr": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepseek-ai/DeepSeek-OCR",
+      "name": "DeepSeek OCR",
+      "entwickler": "DeepSeek",
+      "context": 8192,
+      "in": 0.03,
       "out": 0.1,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/KoboldAI/LLaMA2-13B-Tiefighter"
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-OCR"
     },
-    "deepseek-v4-pro-0813": {
+    "qwen2-5-72b-instruct": {
       "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-      "name": "DeepSeek V4 Pro 0813",
-      "entwickler": "DeepSeek",
-      "context": 1048576,
-      "in": 1.3,
+      "roh_id": "Qwen/Qwen2.5-72B-Instruct",
+      "name": "Qwen2.5 72B Instruct",
+      "entwickler": "Qwen",
+      "context": 32768,
+      "in": 0.36,
+      "out": 0.4,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen2.5-72B-Instruct"
+    },
+    "qwen2-5-coder-7b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen2.5-Coder-7B",
+      "name": "Qwen2.5 Coder 7B",
+      "entwickler": "Qwen",
+      "context": 32768,
+      "in": 0.025,
+      "out": 0.05,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen2.5-Coder-7B"
+    },
+    "qwen3-5-27b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3.5-27B",
+      "name": "Qwen3.5 27B",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.26,
       "out": 2.6,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V4-Pro-0813"
+      "url": "https://deepinfra.com/Qwen/Qwen3.5-27B"
     },
-    "mythomax-l2-13b-turbo": {
+    "gemma-2-27b-it": {
       "anbieter": "DeepInfra",
-      "roh_id": "Gryphe/MythoMax-L2-13b-turbo",
-      "name": "MythoMax L2 13b turbo",
-      "entwickler": "gryphe",
-      "context": 4096,
-      "in": 0.13,
-      "out": 0.13,
+      "roh_id": "google/gemma-2-27b-it",
+      "name": "gemma 2 27b it",
+      "entwickler": "Google",
+      "context": 8192,
+      "in": 0.27,
+      "out": 0.27,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/Gryphe/MythoMax-L2-13b-turbo"
+      "url": "https://deepinfra.com/google/gemma-2-27b-it"
     },
-    "qwen3-max": {
+    "ling-3-0-flash-vl": {
       "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-Max",
-      "name": "Qwen3 Max",
+      "roh_id": "inclusionAI/Ling-3.0-flash-VL",
+      "name": "Ling 3.0 flash VL",
+      "entwickler": "inclusionAI",
+      "context": 131072,
+      "in": 0.06,
+      "out": 0.18,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/inclusionAI/Ling-3.0-flash-VL"
+    },
+    "qwq-32b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/QwQ-32B",
+      "name": "QwQ 32B",
       "entwickler": "Qwen",
-      "context": 256000,
-      "in": 1.2,
-      "out": 6.0,
+      "context": 131072,
+      "in": 0.15,
+      "out": 0.4,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-Max"
+      "url": "https://deepinfra.com/Qwen/QwQ-32B"
+    },
+    "qwen3-5-122b-a10b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3.5-122B-A10B",
+      "name": "Qwen3.5 122B A10B",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.29,
+      "out": 2.4,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3.5-122B-A10B"
+    },
+    "gemma-4-e4b-it": {
+      "anbieter": "DeepInfra",
+      "roh_id": "google/gemma-4-E4B-it",
+      "name": "gemma 4 E4B it",
+      "entwickler": "Google",
+      "context": 131072,
+      "in": 0.02,
+      "out": 0.1,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/google/gemma-4-E4B-it"
     },
     "olmo-3-1-32b-instruct": {
       "anbieter": "DeepInfra",
@@ -28950,161 +27040,122 @@ window.API_DATEN = {
       ],
       "url": "https://deepinfra.com/allenai/Olmo-3.1-32B-Instruct"
     },
-    "claude-sonnet-5": {
+    "gpt-oss-120b": {
       "anbieter": "DeepInfra",
-      "roh_id": "anthropic/claude-sonnet-5",
-      "name": "claude sonnet 5",
-      "entwickler": "Anthropic",
-      "context": 1000000,
-      "in": 3.0,
-      "out": 15.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/anthropic/claude-sonnet-5"
-    },
-    "hermes-3-llama-3-1-70b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "NousResearch/Hermes-3-Llama-3.1-70B",
-      "name": "Hermes 3 Llama 3.1 70B",
-      "entwickler": "nousresearch",
+      "roh_id": "openai/gpt-oss-120b",
+      "name": "gpt oss 120b",
+      "entwickler": "OpenAI",
       "context": 131072,
-      "in": 0.7,
-      "out": 0.7,
+      "in": 0.037,
+      "out": 0.17,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/NousResearch/Hermes-3-Llama-3.1-70B"
+      "url": "https://deepinfra.com/openai/gpt-oss-120b"
     },
-    "glm-4-6": {
+    "deepseek-v4-pro-0813": {
       "anbieter": "DeepInfra",
-      "roh_id": "zai-org/GLM-4.6",
-      "name": "GLM 4.6",
-      "entwickler": "Z.ai",
-      "context": 202752,
-      "in": 0.5,
-      "out": 2.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/zai-org/GLM-4.6"
-    },
-    "llama-guard-3-8b": {
-      "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Llama-Guard-3-8B",
-      "name": "Llama Guard 3 8B",
-      "entwickler": "Meta",
-      "context": 131072,
-      "in": 0.055,
-      "out": 0.055,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/meta-llama/Llama-Guard-3-8B"
-    },
-    "qwq-32b-preview": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/QwQ-32B-Preview",
-      "name": "QwQ 32B Preview",
-      "entwickler": "Qwen",
-      "context": 32768,
-      "in": 0.12,
-      "out": 0.18,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/QwQ-32B-Preview"
-    },
-    "step-5-preview": {
-      "anbieter": "DeepInfra",
-      "roh_id": "stepfun-ai/Step-5-Preview",
-      "name": "Step 5 Preview",
-      "entwickler": "stepfun-ai",
+      "roh_id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "name": "DeepSeek V4 Pro 0813",
+      "entwickler": "DeepSeek",
       "context": 1048576,
-      "in": 1.0,
-      "out": 2.7,
+      "in": 1.3,
+      "out": 2.6,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/stepfun-ai/Step-5-Preview"
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V4-Pro-0813"
     },
-    "chronos-hermes-13b-v2": {
+    "step-3-7-flash": {
       "anbieter": "DeepInfra",
-      "roh_id": "Austism/chronos-hermes-13b-v2",
-      "name": "chronos hermes 13b v2",
-      "entwickler": "austism",
-      "context": 4096,
-      "in": 0.13,
-      "out": 0.13,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Austism/chronos-hermes-13b-v2"
-    },
-    "mimo-v2-5": {
-      "anbieter": "DeepInfra",
-      "roh_id": "XiaomiMiMo/MiMo-V2.5",
-      "name": "MiMo V2.5",
-      "entwickler": "xiaomimimo",
+      "roh_id": "stepfun-ai/Step-3.7-Flash",
+      "name": "Step 3.7 Flash",
+      "entwickler": "stepfun-ai",
       "context": 262144,
-      "in": 0.14,
-      "out": 0.28,
+      "in": 0.2,
+      "out": 1.15,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/XiaomiMiMo/MiMo-V2.5"
+      "url": "https://deepinfra.com/stepfun-ai/Step-3.7-Flash"
     },
-    "llama-2-70b-chat-hf": {
+    "qwen3-6-27b": {
       "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Llama-2-70b-chat-hf",
-      "name": "Llama 2 70b chat hf",
-      "entwickler": "Meta",
-      "context": 4096,
-      "in": 0.64,
-      "out": 0.8,
+      "roh_id": "Qwen/Qwen3.6-27B",
+      "name": "Qwen3.6 27B",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.32,
+      "out": 3.2,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/meta-llama/Llama-2-70b-chat-hf"
+      "url": "https://deepinfra.com/Qwen/Qwen3.6-27B"
     },
-    "mistral-small-3-2-24b-instruct-2506": {
+    "qwen3-coder-480b-a35b-instruct-turbo": {
       "anbieter": "DeepInfra",
-      "roh_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
-      "name": "Mistral Small 3.2 24B Instruct 2506",
+      "roh_id": "Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo",
+      "name": "Qwen3 Coder 480B A35B Instruct Turbo",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.3,
+      "out": 1.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo"
+    },
+    "mistral-small-24b-instruct-2501": {
+      "anbieter": "DeepInfra",
+      "roh_id": "mistralai/Mistral-Small-24B-Instruct-2501",
+      "name": "Mistral Small 24B Instruct 2501",
+      "entwickler": "Mistral",
+      "context": 32768,
+      "in": 0.05,
+      "out": 0.08,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/mistralai/Mistral-Small-24B-Instruct-2501"
+    },
+    "mistral-small-3-1-24b-instruct-2503": {
+      "anbieter": "DeepInfra",
+      "roh_id": "mistralai/Mistral-Small-3.1-24B-Instruct-2503",
+      "name": "Mistral Small 3.1 24B Instruct 2503",
       "entwickler": "Mistral",
       "context": 128000,
-      "in": 0.075,
-      "out": 0.2,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/mistralai/Mistral-Small-3.2-24B-Instruct-2506"
-    },
-    "qwen2-5-7b-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen2.5-7B-Instruct",
-      "name": "Qwen2.5 7B Instruct",
-      "entwickler": "Qwen",
-      "context": 32768,
-      "in": 0.04,
+      "in": 0.05,
       "out": 0.1,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/Qwen/Qwen2.5-7B-Instruct"
+      "url": "https://deepinfra.com/mistralai/Mistral-Small-3.1-24B-Instruct-2503"
     },
-    "kimi-k2-instruct-0905": {
+    "claude-4-opus": {
       "anbieter": "DeepInfra",
-      "roh_id": "moonshotai/Kimi-K2-Instruct-0905",
-      "name": "Kimi K2 Instruct 0905",
-      "entwickler": "Moonshot AI",
-      "context": 131072,
-      "in": 0.4,
-      "out": 2.0,
+      "roh_id": "anthropic/claude-4-opus",
+      "name": "claude 4 opus",
+      "entwickler": "Anthropic",
+      "context": 200000,
+      "in": 16.5,
+      "out": 82.5,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/moonshotai/Kimi-K2-Instruct-0905"
+      "url": "https://deepinfra.com/anthropic/claude-4-opus"
+    },
+    "qwen3-max-thinking": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3-Max-Thinking",
+      "name": "Qwen3 Max Thinking",
+      "entwickler": "Qwen",
+      "context": 256000,
+      "in": 1.2,
+      "out": 6.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3-Max-Thinking"
     },
     "muse-glimmer-30b": {
       "anbieter": "DeepInfra",
@@ -29119,10 +27170,23 @@ window.API_DATEN = {
       ],
       "url": "https://deepinfra.com/meta-models/Muse-Glimmer-30B"
     },
-    "l3-1-70b-euryale-v2-2": {
+    "glm-4-6": {
       "anbieter": "DeepInfra",
-      "roh_id": "Sao10K/L3.1-70B-Euryale-v2.2",
-      "name": "L3.1 70B Euryale v2.2",
+      "roh_id": "zai-org/GLM-4.6",
+      "name": "GLM 4.6",
+      "entwickler": "Z.ai",
+      "context": 202752,
+      "in": 0.5,
+      "out": 2.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/zai-org/GLM-4.6"
+    },
+    "l3-3-70b-euryale-v2-3": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Sao10K/L3.3-70B-Euryale-v2.3",
+      "name": "L3.3 70B Euryale v2.3",
       "entwickler": "sao10k",
       "context": 131072,
       "in": 0.85,
@@ -29130,72 +27194,111 @@ window.API_DATEN = {
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/Sao10K/L3.1-70B-Euryale-v2.2"
+      "url": "https://deepinfra.com/Sao10K/L3.3-70B-Euryale-v2.3"
     },
-    "gemini-3-7-flash": {
+    "qwen3-7-max": {
       "anbieter": "DeepInfra",
-      "roh_id": "google/gemini-3.7-flash",
-      "name": "gemini 3.7 flash",
-      "entwickler": "Google",
-      "context": 1000000,
-      "in": 0.75,
-      "out": 3.75,
+      "roh_id": "Qwen/Qwen3.7-Max",
+      "name": "Qwen3.7 Max",
+      "entwickler": "Qwen",
+      "context": 256000,
+      "in": 2.5,
+      "out": 7.5,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/google/gemini-3.7-flash"
+      "url": "https://deepinfra.com/Qwen/Qwen3.7-Max"
     },
-    "qwen3-5-2b": {
+    "meta-llama-3-1-70b-instruct-turbo": {
       "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3.5-2B",
-      "name": "Qwen3.5 2B",
-      "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.02,
+      "roh_id": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "name": "Meta Llama 3.1 70B Instruct Turbo",
+      "entwickler": "Meta",
+      "context": 131072,
+      "in": 0.4,
+      "out": 0.4,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo"
+    },
+    "olmocr-2": {
+      "anbieter": "DeepInfra",
+      "roh_id": "allenai/olmOCR-2",
+      "name": "olmOCR 2",
+      "entwickler": "allenai",
+      "context": 16384,
+      "in": 0.14,
+      "out": 0.8,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/allenai/olmOCR-2"
+    },
+    "gemma-3-4b-it": {
+      "anbieter": "DeepInfra",
+      "roh_id": "google/gemma-3-4b-it",
+      "name": "gemma 3 4b it",
+      "entwickler": "Google",
+      "context": 131072,
+      "in": 0.05,
       "out": 0.1,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/Qwen/Qwen3.5-2B"
+      "url": "https://deepinfra.com/google/gemma-3-4b-it"
     },
-    "qwen3-8-flash": {
+    "deepseek-r1-distill-qwen-32b": {
       "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3.8-Flash",
-      "name": "Qwen3.8 Flash",
-      "entwickler": "Qwen",
-      "context": 1000000,
-      "in": 0.113,
-      "out": 0.382,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/Qwen/Qwen3.8-Flash"
-    },
-    "mimo-v2-5-pro": {
-      "anbieter": "DeepInfra",
-      "roh_id": "XiaomiMiMo/MiMo-V2.5-Pro",
-      "name": "MiMo V2.5 Pro",
-      "entwickler": "xiaomimimo",
-      "context": 1048576,
-      "in": 1.0,
-      "out": 3.0,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/XiaomiMiMo/MiMo-V2.5-Pro"
-    },
-    "deepseek-v4-1-flash-1017": {
-      "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "name": "DeepSeek V4.1 Flash 1017",
+      "roh_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+      "name": "DeepSeek R1 Distill Qwen 32B",
       "entwickler": "DeepSeek",
-      "context": 1048576,
-      "in": 0.2,
-      "out": 0.6,
+      "context": 131072,
+      "in": 0.27,
+      "out": 0.27,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B"
+    },
+    "olmocr-7b-0725-fp8": {
+      "anbieter": "DeepInfra",
+      "roh_id": "allenai/olmOCR-7B-0725-FP8",
+      "name": "olmOCR 7B 0725 FP8",
+      "entwickler": "allenai",
+      "context": 16384,
+      "in": 0.27,
+      "out": 1.5,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/allenai/olmOCR-7B-0725-FP8"
+    },
+    "deepseek-r1": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepseek-ai/DeepSeek-R1",
+      "name": "DeepSeek R1",
+      "entwickler": "DeepSeek",
+      "context": 163840,
+      "in": 0.7,
+      "out": 2.4,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-R1"
+    },
+    "chronos-hermes-13b-v2": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Austism/chronos-hermes-13b-v2",
+      "name": "chronos hermes 13b v2",
+      "entwickler": "austism",
+      "context": 4096,
+      "in": 0.13,
+      "out": 0.13,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Austism/chronos-hermes-13b-v2"
     },
     "claude-opus-5": {
       "anbieter": "DeepInfra",
@@ -29210,45 +27313,6 @@ window.API_DATEN = {
       ],
       "url": "https://deepinfra.com/anthropic/claude-opus-5"
     },
-    "phi-3-medium-4k-instruct": {
-      "anbieter": "DeepInfra",
-      "roh_id": "microsoft/Phi-3-medium-4k-instruct",
-      "name": "Phi 3 medium 4k instruct",
-      "entwickler": "Microsoft",
-      "context": 4096,
-      "in": 0.14,
-      "out": 0.14,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/microsoft/Phi-3-medium-4k-instruct"
-    },
-    "mistral-7b-instruct-v0-2": {
-      "anbieter": "DeepInfra",
-      "roh_id": "mistralai/Mistral-7B-Instruct-v0.2",
-      "name": "Mistral 7B Instruct v0.2",
-      "entwickler": "Mistral",
-      "context": 32768,
-      "in": 0.055,
-      "out": 0.055,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/mistralai/Mistral-7B-Instruct-v0.2"
-    },
-    "lzlv-70b-fp16-hf": {
-      "anbieter": "DeepInfra",
-      "roh_id": "lizpreciatior/lzlv_70b_fp16_hf",
-      "name": "lzlv_70b_fp16_hf",
-      "entwickler": "lizpreciatior",
-      "context": 4096,
-      "in": 0.35,
-      "out": 0.4,
-      "typ": [
-        "text"
-      ],
-      "url": "https://deepinfra.com/lizpreciatior/lzlv_70b_fp16_hf"
-    },
     "kimi-k2-7-code": {
       "anbieter": "DeepInfra",
       "roh_id": "moonshotai/Kimi-K2.7-Code",
@@ -29262,44 +27326,213 @@ window.API_DATEN = {
       ],
       "url": "https://deepinfra.com/moonshotai/Kimi-K2.7-Code"
     },
-    "sky-t1-32b-preview": {
+    "deepseek-prover-v2-671b": {
       "anbieter": "DeepInfra",
-      "roh_id": "NovaSky-AI/Sky-T1-32B-Preview",
-      "name": "Sky T1 32B Preview",
-      "entwickler": "novasky-ai",
+      "roh_id": "deepseek-ai/DeepSeek-Prover-V2-671B",
+      "name": "DeepSeek Prover V2 671B",
+      "entwickler": "DeepSeek",
+      "context": 163840,
+      "in": 0.5,
+      "out": 2.18,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-Prover-V2-671B"
+    },
+    "gpt-oss-120b-ultra": {
+      "anbieter": "DeepInfra",
+      "roh_id": "openai/gpt-oss-120b-Ultra",
+      "name": "gpt oss 120b Ultra",
+      "entwickler": "OpenAI",
+      "context": 131072,
+      "in": 0.2,
+      "out": 0.95,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/openai/gpt-oss-120b-Ultra"
+    },
+    "deepseek-v3-2-exp": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepseek-ai/DeepSeek-V3.2-Exp",
+      "name": "DeepSeek V3.2 Exp",
+      "entwickler": "DeepSeek",
+      "context": 163840,
+      "in": 0.21,
+      "out": 0.32,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V3.2-Exp"
+    },
+    "olmocr-2-7b-1025": {
+      "anbieter": "DeepInfra",
+      "roh_id": "allenai/olmOCR-2-7B-1025",
+      "name": "olmOCR 2 7B 1025",
+      "entwickler": "allenai",
+      "context": 16384,
+      "in": 0.09,
+      "out": 0.19,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/allenai/olmOCR-2-7B-1025"
+    },
+    "nvidia-nemotron-3-5-super-vl": {
+      "anbieter": "DeepInfra",
+      "roh_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
+      "name": "NVIDIA Nemotron 3.5 Super VL",
+      "entwickler": "NVIDIA",
+      "context": 262144,
+      "in": 0.15,
+      "out": 0.5,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Super-VL"
+    },
+    "nvidia-nemotron-3-super-120b-a12b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B",
+      "name": "NVIDIA Nemotron 3 Super 120B A12B",
+      "entwickler": "NVIDIA",
+      "context": 262144,
+      "in": 0.075,
+      "out": 0.4,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B"
+    },
+    "phi-4-reasoning-plus": {
+      "anbieter": "DeepInfra",
+      "roh_id": "microsoft/phi-4-reasoning-plus",
+      "name": "phi 4 reasoning plus",
+      "entwickler": "Microsoft",
       "context": 32768,
-      "in": 0.12,
-      "out": 0.18,
+      "in": 0.07,
+      "out": 0.35,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/NovaSky-AI/Sky-T1-32B-Preview"
+      "url": "https://deepinfra.com/microsoft/phi-4-reasoning-plus"
     },
-    "glm-4-7": {
+    "nvidia-nemotron-3-ultra-550b-a55b-bf16": {
       "anbieter": "DeepInfra",
-      "roh_id": "zai-org/GLM-4.7",
-      "name": "GLM 4.7",
-      "entwickler": "Z.ai",
-      "context": 202752,
-      "in": 0.4,
-      "out": 1.75,
+      "roh_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+      "name": "NVIDIA Nemotron 3 Ultra 550B A55B BF16",
+      "entwickler": "NVIDIA",
+      "context": 262144,
+      "in": 1.0,
+      "out": 5.0,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/zai-org/GLM-4.7"
+      "url": "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16"
     },
-    "l3-8b-lunaris-v1-turbo": {
+    "claude-haiku-4-5": {
       "anbieter": "DeepInfra",
-      "roh_id": "Sao10K/L3-8B-Lunaris-v1-Turbo",
-      "name": "L3 8B Lunaris v1 Turbo",
-      "entwickler": "sao10k",
-      "context": 8192,
+      "roh_id": "anthropic/claude-haiku-4-5",
+      "name": "claude haiku 4 5",
+      "entwickler": "Anthropic",
+      "context": 200000,
+      "in": 1.0,
+      "out": 5.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/anthropic/claude-haiku-4-5"
+    },
+    "qwen2-5-vl-32b-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "name": "Qwen2.5 VL 32B Instruct",
+      "entwickler": "Qwen",
+      "context": 128000,
+      "in": 0.2,
+      "out": 0.6,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen2.5-VL-32B-Instruct"
+    },
+    "meta-llama-3-1-405b-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "meta-llama/Meta-Llama-3.1-405B-Instruct",
+      "name": "Meta Llama 3.1 405B Instruct",
+      "entwickler": "Meta",
+      "context": 32768,
+      "in": 0.8,
+      "out": 0.8,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/meta-llama/Meta-Llama-3.1-405B-Instruct"
+    },
+    "gemma-3-27b-it": {
+      "anbieter": "DeepInfra",
+      "roh_id": "google/gemma-3-27b-it",
+      "name": "gemma 3 27b it",
+      "entwickler": "Google",
+      "context": 131072,
+      "in": 0.08,
+      "out": 0.16,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/google/gemma-3-27b-it"
+    },
+    "llama-2-70b-chat-hf": {
+      "anbieter": "DeepInfra",
+      "roh_id": "meta-llama/Llama-2-70b-chat-hf",
+      "name": "Llama 2 70b chat hf",
+      "entwickler": "Meta",
+      "context": 4096,
+      "in": 0.64,
+      "out": 0.8,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/meta-llama/Llama-2-70b-chat-hf"
+    },
+    "claude-4-sonnet": {
+      "anbieter": "DeepInfra",
+      "roh_id": "anthropic/claude-4-sonnet",
+      "name": "claude 4 sonnet",
+      "entwickler": "Anthropic",
+      "context": 200000,
+      "in": 3.3,
+      "out": 16.5,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/anthropic/claude-4-sonnet"
+    },
+    "nvidia-nemotron-nano-9b-v2": {
+      "anbieter": "DeepInfra",
+      "roh_id": "nvidia/NVIDIA-Nemotron-Nano-9B-v2",
+      "name": "NVIDIA Nemotron Nano 9B v2",
+      "entwickler": "NVIDIA",
+      "context": 131072,
       "in": 0.04,
-      "out": 0.05,
+      "out": 0.16,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/Sao10K/L3-8B-Lunaris-v1-Turbo"
+      "url": "https://deepinfra.com/nvidia/NVIDIA-Nemotron-Nano-9B-v2"
+    },
+    "nemotron-3-nano-30b-a3b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "nvidia/Nemotron-3-Nano-30B-A3B",
+      "name": "Nemotron 3 Nano 30B A3B",
+      "entwickler": "NVIDIA",
+      "context": 262144,
+      "in": 0.05,
+      "out": 0.2,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/nvidia/Nemotron-3-Nano-30B-A3B"
     },
     "seed-2-0-code": {
       "anbieter": "DeepInfra",
@@ -29314,6 +27547,487 @@ window.API_DATEN = {
       ],
       "url": "https://deepinfra.com/ByteDance/Seed-2.0-code"
     },
+    "mixtral-8x7b-instruct-v0-1": {
+      "anbieter": "DeepInfra",
+      "roh_id": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "name": "Mixtral 8x7B Instruct v0.1",
+      "entwickler": "Mistral",
+      "context": 32768,
+      "in": 0.54,
+      "out": 0.54,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/mistralai/Mixtral-8x7B-Instruct-v0.1"
+    },
+    "mythomax-l2-13b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Gryphe/MythoMax-L2-13b",
+      "name": "MythoMax L2 13b",
+      "entwickler": "gryphe",
+      "context": 4096,
+      "in": 0.4,
+      "out": 0.4,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Gryphe/MythoMax-L2-13b"
+    },
+    "step-3-5-flash": {
+      "anbieter": "DeepInfra",
+      "roh_id": "stepfun-ai/Step-3.5-Flash",
+      "name": "Step 3.5 Flash",
+      "entwickler": "stepfun-ai",
+      "context": 262144,
+      "in": 0.09,
+      "out": 0.3,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/stepfun-ai/Step-3.5-Flash"
+    },
+    "mimo-v2-5": {
+      "anbieter": "DeepInfra",
+      "roh_id": "XiaomiMiMo/MiMo-V2.5",
+      "name": "MiMo V2.5",
+      "entwickler": "xiaomimimo",
+      "context": 262144,
+      "in": 0.14,
+      "out": 0.28,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/XiaomiMiMo/MiMo-V2.5"
+    },
+    "phi-3-medium-4k-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "microsoft/Phi-3-medium-4k-instruct",
+      "name": "Phi 3 medium 4k instruct",
+      "entwickler": "Microsoft",
+      "context": 4096,
+      "in": 0.14,
+      "out": 0.14,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/microsoft/Phi-3-medium-4k-instruct"
+    },
+    "qwen2-7b-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen2-7B-Instruct",
+      "name": "Qwen2 7B Instruct",
+      "entwickler": "Qwen",
+      "context": 32768,
+      "in": 0.055,
+      "out": 0.055,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen2-7B-Instruct"
+    },
+    "mistral-small-3-2-24b-instruct-2506": {
+      "anbieter": "DeepInfra",
+      "roh_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+      "name": "Mistral Small 3.2 24B Instruct 2506",
+      "entwickler": "Mistral",
+      "context": 128000,
+      "in": 0.075,
+      "out": 0.2,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+    },
+    "gemma-4-26b-a4b-it": {
+      "anbieter": "DeepInfra",
+      "roh_id": "google/gemma-4-26B-A4B-it",
+      "name": "gemma 4 26B A4B it",
+      "entwickler": "Google",
+      "context": 262144,
+      "in": 0.07,
+      "out": 0.34,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/google/gemma-4-26B-A4B-it"
+    },
+    "granite-4-2-8b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "ibm-granite/granite-4.2-8b",
+      "name": "granite 4.2 8b",
+      "entwickler": "ibm-granite",
+      "context": 131072,
+      "in": 0.06,
+      "out": 0.25,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/ibm-granite/granite-4.2-8b"
+    },
+    "glm-5-1": {
+      "anbieter": "DeepInfra",
+      "roh_id": "zai-org/GLM-5.1",
+      "name": "GLM 5.1",
+      "entwickler": "Z.ai",
+      "context": 202752,
+      "in": 1.05,
+      "out": 3.5,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/zai-org/GLM-5.1"
+    },
+    "qwen3-8-max": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3.8-Max",
+      "name": "Qwen3.8 Max",
+      "entwickler": "Qwen",
+      "context": 256000,
+      "in": 1.65,
+      "out": 4.951,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3.8-Max"
+    },
+    "qwen3-5-2b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3.5-2B",
+      "name": "Qwen3.5 2B",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.02,
+      "out": 0.1,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3.5-2B"
+    },
+    "qwen3-5-9b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3.5-9B",
+      "name": "Qwen3.5 9B",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.1,
+      "out": 0.15,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3.5-9B"
+    },
+    "inkling-2-small": {
+      "anbieter": "DeepInfra",
+      "roh_id": "thinkingmachines/Inkling-2-Small",
+      "name": "Inkling 2 Small",
+      "entwickler": "thinkingmachines",
+      "context": 1048576,
+      "in": 0.3,
+      "out": 1.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/thinkingmachines/Inkling-2-Small"
+    },
+    "meta-llama-3-1-8b-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "name": "Meta Llama 3.1 8B Instruct",
+      "entwickler": "Meta",
+      "context": 131072,
+      "in": 0.02,
+      "out": 0.05,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/meta-llama/Meta-Llama-3.1-8B-Instruct"
+    },
+    "deepseek-v4-1-flash": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "name": "DeepSeek V4.1 Flash",
+      "entwickler": "DeepSeek",
+      "context": 1048576,
+      "in": 0.2,
+      "out": 0.6,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V4.1-Flash"
+    },
+    "phi-4-multimodal-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "microsoft/Phi-4-multimodal-instruct",
+      "name": "Phi 4 multimodal instruct",
+      "entwickler": "Microsoft",
+      "context": 131072,
+      "in": 0.05,
+      "out": 0.1,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/microsoft/Phi-4-multimodal-instruct"
+    },
+    "claude-3-7-sonnet-latest": {
+      "anbieter": "DeepInfra",
+      "roh_id": "anthropic/claude-3-7-sonnet-latest",
+      "name": "claude 3 7 sonnet latest",
+      "entwickler": "Anthropic",
+      "context": 200000,
+      "in": 3.3,
+      "out": 16.5,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/anthropic/claude-3-7-sonnet-latest"
+    },
+    "nvidia-nemotron-3-5-lightning": {
+      "anbieter": "DeepInfra",
+      "roh_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning",
+      "name": "NVIDIA Nemotron 3.5 Lightning",
+      "entwickler": "NVIDIA",
+      "context": 262144,
+      "in": 0.06,
+      "out": 0.16,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Lightning"
+    },
+    "mistral-nemo-instruct-2407": {
+      "anbieter": "DeepInfra",
+      "roh_id": "mistralai/Mistral-Nemo-Instruct-2407",
+      "name": "Mistral Nemo Instruct 2407",
+      "entwickler": "Mistral",
+      "context": 131072,
+      "in": 0.029,
+      "out": 0.03,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/mistralai/Mistral-Nemo-Instruct-2407"
+    },
+    "qwen3-5-4b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3.5-4B",
+      "name": "Qwen3.5 4B",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.03,
+      "out": 0.15,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3.5-4B"
+    },
+    "mythomax-l2-13b-turbo": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Gryphe/MythoMax-L2-13b-turbo",
+      "name": "MythoMax L2 13b turbo",
+      "entwickler": "gryphe",
+      "context": 4096,
+      "in": 0.13,
+      "out": 0.13,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Gryphe/MythoMax-L2-13b-turbo"
+    },
+    "dolphin-2-9-1-llama-3-70b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "cognitivecomputations/dolphin-2.9.1-llama-3-70b",
+      "name": "dolphin 2.9.1 llama 3 70b",
+      "entwickler": "cognitivecomputations",
+      "context": 8192,
+      "in": 0.35,
+      "out": 0.4,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/cognitivecomputations/dolphin-2.9.1-llama-3-70b"
+    },
+    "kimi-k2-6": {
+      "anbieter": "DeepInfra",
+      "roh_id": "moonshotai/Kimi-K2.6",
+      "name": "Kimi K2.6",
+      "entwickler": "Moonshot AI",
+      "context": 262144,
+      "in": 0.75,
+      "out": 3.5,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/moonshotai/Kimi-K2.6"
+    },
+    "gpt-oss-20b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "openai/gpt-oss-20b",
+      "name": "gpt oss 20b",
+      "entwickler": "OpenAI",
+      "context": 131072,
+      "in": 0.03,
+      "out": 0.14,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/openai/gpt-oss-20b"
+    },
+    "sky-t1-32b-preview": {
+      "anbieter": "DeepInfra",
+      "roh_id": "NovaSky-AI/Sky-T1-32B-Preview",
+      "name": "Sky T1 32B Preview",
+      "entwickler": "novasky-ai",
+      "context": 32768,
+      "in": 0.12,
+      "out": 0.18,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/NovaSky-AI/Sky-T1-32B-Preview"
+    },
+    "deepseek-v4-flash-0731": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "name": "DeepSeek V4 Flash 0731",
+      "entwickler": "DeepSeek",
+      "context": 1048576,
+      "in": 0.06,
+      "out": 0.18,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V4-Flash-0731"
+    },
+    "l3-70b-euryale-v2-1": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Sao10K/L3-70B-Euryale-v2.1",
+      "name": "L3 70B Euryale v2.1",
+      "entwickler": "sao10k",
+      "context": 8192,
+      "in": 0.7,
+      "out": 0.8,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Sao10K/L3-70B-Euryale-v2.1"
+    },
+    "hy3": {
+      "anbieter": "DeepInfra",
+      "roh_id": "tencent/Hy3",
+      "name": "Hy3",
+      "entwickler": "Tencent",
+      "context": 262144,
+      "in": 0.13,
+      "out": 0.53,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/tencent/Hy3"
+    },
+    "deepseek-v3": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepseek-ai/DeepSeek-V3",
+      "name": "DeepSeek V3",
+      "entwickler": "DeepSeek",
+      "context": 163840,
+      "in": 0.32,
+      "out": 0.89,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V3"
+    },
+    "minimax-m3": {
+      "anbieter": "DeepInfra",
+      "roh_id": "MiniMaxAI/MiniMax-M3",
+      "name": "MiniMax M3",
+      "entwickler": "minimaxai",
+      "context": 524288,
+      "in": 0.28,
+      "out": 1.1,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/MiniMaxAI/MiniMax-M3"
+    },
+    "mimo-v2-6-pro": {
+      "anbieter": "DeepInfra",
+      "roh_id": "XiaomiMiMo/MiMo-V2.6-Pro",
+      "name": "MiMo V2.6 Pro",
+      "entwickler": "xiaomimimo",
+      "context": 1048576,
+      "in": 0.43,
+      "out": 0.87,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/XiaomiMiMo/MiMo-V2.6-Pro"
+    },
+    "deepseek-r1-distill-llama-70b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
+      "name": "DeepSeek R1 Distill Llama 70B",
+      "entwickler": "DeepSeek",
+      "context": 131072,
+      "in": 0.7,
+      "out": 0.8,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-R1-Distill-Llama-70B"
+    },
+    "kimi-k2-instruct-0905": {
+      "anbieter": "DeepInfra",
+      "roh_id": "moonshotai/Kimi-K2-Instruct-0905",
+      "name": "Kimi K2 Instruct 0905",
+      "entwickler": "Moonshot AI",
+      "context": 131072,
+      "in": 0.4,
+      "out": 2.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/moonshotai/Kimi-K2-Instruct-0905"
+    },
+    "qwen3-max": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3-Max",
+      "name": "Qwen3 Max",
+      "entwickler": "Qwen",
+      "context": 256000,
+      "in": 1.2,
+      "out": 6.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3-Max"
+    },
+    "claude-opus-4-8": {
+      "anbieter": "DeepInfra",
+      "roh_id": "anthropic/claude-opus-4-8",
+      "name": "claude opus 4 8",
+      "entwickler": "Anthropic",
+      "context": 1000000,
+      "in": 5.0,
+      "out": 25.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/anthropic/claude-opus-4-8"
+    },
+    "deepseek-v3-1-terminus": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepseek-ai/DeepSeek-V3.1-Terminus",
+      "name": "DeepSeek V3.1 Terminus",
+      "entwickler": "DeepSeek",
+      "context": 163840,
+      "in": 0.27,
+      "out": 0.95,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V3.1-Terminus"
+    },
     "inkling": {
       "anbieter": "DeepInfra",
       "roh_id": "thinkingmachines/Inkling",
@@ -29327,31 +28041,202 @@ window.API_DATEN = {
       ],
       "url": "https://deepinfra.com/thinkingmachines/Inkling"
     },
-    "llama-3-2-11b-vision-instruct": {
+    "lingsante-3-1-air-vl": {
       "anbieter": "DeepInfra",
-      "roh_id": "meta-llama/Llama-3.2-11B-Vision-Instruct",
-      "name": "Llama 3.2 11B Vision Instruct",
-      "entwickler": "Meta",
+      "roh_id": "inclusionAI/LingSante-3.1-air-VL",
+      "name": "LingSante 3.1 air VL",
+      "entwickler": "inclusionAI",
       "context": 131072,
-      "in": 0.345,
-      "out": 0.345,
+      "in": 0.12,
+      "out": 0.36,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/meta-llama/Llama-3.2-11B-Vision-Instruct"
+      "url": "https://deepinfra.com/inclusionAI/LingSante-3.1-air-VL",
+      "seit": "2026-11-27",
+      "vorher": 0.06
     },
-    "deepseek-r1-0528-turbo": {
+    "glm-4-6v": {
       "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-R1-0528-Turbo",
-      "name": "DeepSeek R1 0528 Turbo",
-      "entwickler": "DeepSeek",
-      "context": 32768,
+      "roh_id": "zai-org/GLM-4.6V",
+      "name": "GLM 4.6V",
+      "entwickler": "Z.ai",
+      "context": 131072,
+      "in": 0.3,
+      "out": 0.9,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/zai-org/GLM-4.6V"
+    },
+    "minimax-m2-7": {
+      "anbieter": "DeepInfra",
+      "roh_id": "MiniMaxAI/MiniMax-M2.7",
+      "name": "MiniMax M2.7",
+      "entwickler": "minimaxai",
+      "context": 196608,
+      "in": 0.25,
+      "out": 1.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/MiniMaxAI/MiniMax-M2.7"
+    },
+    "glm-4-7": {
+      "anbieter": "DeepInfra",
+      "roh_id": "zai-org/GLM-4.7",
+      "name": "GLM 4.7",
+      "entwickler": "Z.ai",
+      "context": 202752,
+      "in": 0.4,
+      "out": 1.75,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/zai-org/GLM-4.7"
+    },
+    "olmocr-7b-0825": {
+      "anbieter": "DeepInfra",
+      "roh_id": "allenai/olmOCR-7B-0825",
+      "name": "olmOCR 7B 0825",
+      "entwickler": "allenai",
+      "context": 16384,
+      "in": 0.14,
+      "out": 0.8,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/allenai/olmOCR-7B-0825"
+    },
+    "qvq-72b-preview": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/QVQ-72B-Preview",
+      "name": "QVQ 72B Preview",
+      "entwickler": "Qwen",
+      "context": 32000,
+      "in": 0.25,
+      "out": 0.5,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/QVQ-72B-Preview"
+    },
+    "qwen3-8-27b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3.8-27B",
+      "name": "Qwen3.8 27B",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.2,
+      "out": 2.5,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3.8-27B"
+    },
+    "gemini-3-1-flash-lite": {
+      "anbieter": "DeepInfra",
+      "roh_id": "google/gemini-3.1-flash-lite",
+      "name": "gemini 3.1 flash lite",
+      "entwickler": "Google",
+      "context": 1000000,
+      "in": 0.25,
+      "out": 1.5,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/google/gemini-3.1-flash-lite"
+    },
+    "phind-codellama-34b-v2": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Phind/Phind-CodeLlama-34B-v2",
+      "name": "Phind CodeLlama 34B v2",
+      "entwickler": "phind",
+      "context": 4096,
+      "in": 0.6,
+      "out": 0.6,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Phind/Phind-CodeLlama-34B-v2"
+    },
+    "qwen3-14b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3-14B",
+      "name": "Qwen3 14B",
+      "entwickler": "Qwen",
+      "context": 40960,
+      "in": 0.12,
+      "out": 0.24,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3-14B"
+    },
+    "nvidia-nemotron-3-ultra-550b-a55b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
+      "name": "NVIDIA Nemotron 3 Ultra 550B A55B",
+      "entwickler": "NVIDIA",
+      "context": 262144,
+      "in": 0.5,
+      "out": 2.2,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B"
+    },
+    "ornith-1-0-35b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepreinforce-ai/Ornith-1.0-35B",
+      "name": "Ornith 1.0 35B",
+      "entwickler": "deepreinforce-ai",
+      "context": 262144,
+      "in": 0.1,
+      "out": 0.75,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepreinforce-ai/Ornith-1.0-35B"
+    },
+    "openchat-3-6-8b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "openchat/openchat-3.6-8b",
+      "name": "openchat 3.6 8b",
+      "entwickler": "openchat",
+      "context": 8192,
+      "in": 0.055,
+      "out": 0.055,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/openchat/openchat-3.6-8b"
+    },
+    "mimo-v2-5-pro": {
+      "anbieter": "DeepInfra",
+      "roh_id": "XiaomiMiMo/MiMo-V2.5-Pro",
+      "name": "MiMo V2.5 Pro",
+      "entwickler": "xiaomimimo",
+      "context": 1048576,
       "in": 1.0,
       "out": 3.0,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-R1-0528-Turbo"
+      "url": "https://deepinfra.com/XiaomiMiMo/MiMo-V2.5-Pro"
+    },
+    "qwen3-coder-480b-a35b-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+      "name": "Qwen3 Coder 480B A35B Instruct",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.4,
+      "out": 1.6,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3-Coder-480B-A35B-Instruct"
     },
     "glm-4-5": {
       "anbieter": "DeepInfra",
@@ -29366,19 +28251,31 @@ window.API_DATEN = {
       ],
       "url": "https://deepinfra.com/zai-org/GLM-4.5"
     },
-    "ling-3-2-flash": {
+    "gemma-2-9b-it": {
       "anbieter": "DeepInfra",
-      "roh_id": "inclusionAI/Ling-3.2-flash",
-      "name": "Ling 3.2 flash",
-      "entwickler": "inclusionAI",
-      "context": 262144,
-      "in": 0.3,
-      "out": 0.9,
+      "roh_id": "google/gemma-2-9b-it",
+      "name": "gemma 2 9b it",
+      "entwickler": "Google",
+      "context": 8192,
+      "in": 0.03,
+      "out": 0.06,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/inclusionAI/Ling-3.2-flash",
-      "seit": "2026-12-08"
+      "url": "https://deepinfra.com/google/gemma-2-9b-it"
+    },
+    "qwen3-30b-a3b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3-30B-A3B",
+      "name": "Qwen3 30B A3B",
+      "entwickler": "Qwen",
+      "context": 40960,
+      "in": 0.12,
+      "out": 0.5,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3-30B-A3B"
     },
     "inkling-2-mini": {
       "anbieter": "DeepInfra",
@@ -29394,18 +28291,135 @@ window.API_DATEN = {
       "url": "https://deepinfra.com/thinkingmachines/Inkling-2-Mini",
       "seit": "2026-11-25"
     },
-    "kimi-k2-instruct": {
+    "hermes-3-llama-3-1-70b": {
       "anbieter": "DeepInfra",
-      "roh_id": "moonshotai/Kimi-K2-Instruct",
-      "name": "Kimi K2 Instruct",
-      "entwickler": "Moonshot AI",
+      "roh_id": "NousResearch/Hermes-3-Llama-3.1-70B",
+      "name": "Hermes 3 Llama 3.1 70B",
+      "entwickler": "nousresearch",
       "context": 131072,
-      "in": 0.5,
-      "out": 2.0,
+      "in": 0.7,
+      "out": 0.7,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/moonshotai/Kimi-K2-Instruct"
+      "url": "https://deepinfra.com/NousResearch/Hermes-3-Llama-3.1-70B"
+    },
+    "meta-llama-3-1-8b-instruct-turbo": {
+      "anbieter": "DeepInfra",
+      "roh_id": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "name": "Meta Llama 3.1 8B Instruct Turbo",
+      "entwickler": "Meta",
+      "context": 131072,
+      "in": 0.02,
+      "out": 0.04,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
+    },
+    "glm-5": {
+      "anbieter": "DeepInfra",
+      "roh_id": "zai-org/GLM-5",
+      "name": "GLM 5",
+      "entwickler": "Z.ai",
+      "context": 202752,
+      "in": 0.6,
+      "out": 2.08,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/zai-org/GLM-5"
+    },
+    "meta-llama-3-1-70b-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "meta-llama/Meta-Llama-3.1-70B-Instruct",
+      "name": "Meta Llama 3.1 70B Instruct",
+      "entwickler": "Meta",
+      "context": 131072,
+      "in": 0.4,
+      "out": 0.4,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/meta-llama/Meta-Llama-3.1-70B-Instruct"
+    },
+    "qwen2-72b-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen2-72B-Instruct",
+      "name": "Qwen2 72B Instruct",
+      "entwickler": "Qwen",
+      "context": 32768,
+      "in": 0.35,
+      "out": 0.4,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen2-72B-Instruct"
+    },
+    "minimax-m2-5": {
+      "anbieter": "DeepInfra",
+      "roh_id": "MiniMaxAI/MiniMax-M2.5",
+      "name": "MiniMax M2.5",
+      "entwickler": "minimaxai",
+      "context": 196608,
+      "in": 0.15,
+      "out": 1.15,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/MiniMaxAI/MiniMax-M2.5"
+    },
+    "qwen3-vl-8b-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3-VL-8B-Instruct",
+      "name": "Qwen3 VL 8B Instruct",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.18,
+      "out": 0.69,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3-VL-8B-Instruct"
+    },
+    "deepseek-r1-0528": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepseek-ai/DeepSeek-R1-0528",
+      "name": "DeepSeek R1 0528",
+      "entwickler": "DeepSeek",
+      "context": 163840,
+      "in": 0.5,
+      "out": 2.15,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-R1-0528"
+    },
+    "claude-sonnet-5": {
+      "anbieter": "DeepInfra",
+      "roh_id": "anthropic/claude-sonnet-5",
+      "name": "claude sonnet 5",
+      "entwickler": "Anthropic",
+      "context": 1000000,
+      "in": 3.0,
+      "out": 15.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/anthropic/claude-sonnet-5"
+    },
+    "inkling-small": {
+      "anbieter": "DeepInfra",
+      "roh_id": "thinkingmachines/Inkling-Small",
+      "name": "Inkling Small",
+      "entwickler": "thinkingmachines",
+      "context": 524288,
+      "in": 0.45,
+      "out": 1.2,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/thinkingmachines/Inkling-Small"
     },
     "llama-3-2-3b-instruct": {
       "anbieter": "DeepInfra",
@@ -29420,18 +28434,448 @@ window.API_DATEN = {
       ],
       "url": "https://deepinfra.com/meta-llama/Llama-3.2-3B-Instruct"
     },
-    "qwen3-235b-a22b": {
+    "llama-4-maverick-17b-128e-instruct-fp8": {
       "anbieter": "DeepInfra",
-      "roh_id": "Qwen/Qwen3-235B-A22B",
-      "name": "Qwen3 235B A22B",
-      "entwickler": "Qwen",
-      "context": 40960,
-      "in": 0.18,
-      "out": 0.54,
+      "roh_id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
+      "name": "Llama 4 Maverick 17B 128E Instruct FP8",
+      "entwickler": "Meta",
+      "context": 1048576,
+      "in": 0.2,
+      "out": 0.8,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/Qwen/Qwen3-235B-A22B"
+      "url": "https://deepinfra.com/meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8"
+    },
+    "phi-4": {
+      "anbieter": "DeepInfra",
+      "roh_id": "microsoft/phi-4",
+      "name": "phi 4",
+      "entwickler": "Microsoft",
+      "context": 16384,
+      "in": 0.07,
+      "out": 0.14,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/microsoft/phi-4"
+    },
+    "seed-2-0-pro": {
+      "anbieter": "DeepInfra",
+      "roh_id": "ByteDance/Seed-2.0-pro",
+      "name": "Seed 2.0 pro",
+      "entwickler": "bytedance",
+      "context": 256000,
+      "in": 0.5,
+      "out": 3.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/ByteDance/Seed-2.0-pro"
+    },
+    "claude-sonnet-5-5": {
+      "anbieter": "DeepInfra",
+      "roh_id": "anthropic/claude-sonnet-5-5",
+      "name": "claude sonnet 5 5",
+      "entwickler": "Anthropic",
+      "context": 1000000,
+      "in": 2.0,
+      "out": 10.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/anthropic/claude-sonnet-5-5"
+    },
+    "llama-3-2-11b-vision-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "name": "Llama 3.2 11B Vision Instruct",
+      "entwickler": "Meta",
+      "context": 131072,
+      "in": 0.345,
+      "out": 0.345,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/meta-llama/Llama-3.2-11B-Vision-Instruct"
+    },
+    "ling-3-1-flash": {
+      "anbieter": "DeepInfra",
+      "roh_id": "inclusionAI/Ling-3.1-flash",
+      "name": "Ling 3.1 flash",
+      "entwickler": "inclusionAI",
+      "context": 262144,
+      "in": 0.3,
+      "out": 0.9,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/inclusionAI/Ling-3.1-flash"
+    },
+    "nvidia-nemotron-nano-12b-v2-vl": {
+      "anbieter": "DeepInfra",
+      "roh_id": "nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL",
+      "name": "NVIDIA Nemotron Nano 12B v2 VL",
+      "entwickler": "NVIDIA",
+      "context": 131072,
+      "in": 0.2,
+      "out": 0.6,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL"
+    },
+    "devstral-small-2507": {
+      "anbieter": "DeepInfra",
+      "roh_id": "mistralai/Devstral-Small-2507",
+      "name": "Devstral Small 2507",
+      "entwickler": "Mistral",
+      "context": 128000,
+      "in": 0.07,
+      "out": 0.28,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/mistralai/Devstral-Small-2507"
+    },
+    "paddleocr-vl-0-9b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "PaddlePaddle/PaddleOCR-VL-0.9B",
+      "name": "PaddleOCR VL 0.9B",
+      "entwickler": "paddlepaddle",
+      "context": 16384,
+      "in": 0.14,
+      "out": 0.8,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/PaddlePaddle/PaddleOCR-VL-0.9B"
+    },
+    "llama-3-2-1b-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "meta-llama/Llama-3.2-1B-Instruct",
+      "name": "Llama 3.2 1B Instruct",
+      "entwickler": "Meta",
+      "context": 131072,
+      "in": 0.005,
+      "out": 0.01,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/meta-llama/Llama-3.2-1B-Instruct"
+    },
+    "llama-guard-4-12b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "meta-llama/Llama-Guard-4-12B",
+      "name": "Llama Guard 4 12B",
+      "entwickler": "Meta",
+      "context": 163840,
+      "in": 0.18,
+      "out": 0.18,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/meta-llama/Llama-Guard-4-12B"
+    },
+    "qwen3-32b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3-32B",
+      "name": "Qwen3 32B",
+      "entwickler": "Qwen",
+      "context": 40960,
+      "in": 0.08,
+      "out": 0.28,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3-32B"
+    },
+    "kimi-k2-5-turbo": {
+      "anbieter": "DeepInfra",
+      "roh_id": "moonshotai/Kimi-K2.5-Turbo",
+      "name": "Kimi K2.5 Turbo",
+      "entwickler": "Moonshot AI",
+      "context": 262144,
+      "in": 0.6,
+      "out": 3.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/moonshotai/Kimi-K2.5-Turbo"
+    },
+    "deepseek-v4-flash-vision-exp": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+      "name": "DeepSeek V4 Flash Vision Exp",
+      "entwickler": "DeepSeek",
+      "context": 1048576,
+      "in": 0.44,
+      "out": 1.32,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp"
+    },
+    "codegemma-7b-it": {
+      "anbieter": "DeepInfra",
+      "roh_id": "google/codegemma-7b-it",
+      "name": "codegemma 7b it",
+      "entwickler": "Google",
+      "context": 8192,
+      "in": 0.07,
+      "out": 0.07,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/google/codegemma-7b-it"
+    },
+    "hy4": {
+      "anbieter": "DeepInfra",
+      "roh_id": "tencent/Hy4",
+      "name": "Hy4",
+      "entwickler": "Tencent",
+      "context": 1048576,
+      "in": 0.834,
+      "out": 2.501,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/tencent/Hy4"
+    },
+    "starcoder2-15b-instruct-v0-1": {
+      "anbieter": "DeepInfra",
+      "roh_id": "bigcode/starcoder2-15b-instruct-v0.1",
+      "name": "starcoder2 15b instruct v0.1",
+      "entwickler": "bigcode",
+      "context": 0,
+      "in": 0.15,
+      "out": 0.15,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/bigcode/starcoder2-15b-instruct-v0.1"
+    },
+    "llama-3-3-nemotron-super-49b-v1-5": {
+      "anbieter": "DeepInfra",
+      "roh_id": "nvidia/Llama-3.3-Nemotron-Super-49B-v1.5",
+      "name": "Llama 3.3 Nemotron Super 49B v1.5",
+      "entwickler": "NVIDIA",
+      "context": 131072,
+      "in": 0.4,
+      "out": 0.4,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/nvidia/Llama-3.3-Nemotron-Super-49B-v1.5"
+    },
+    "wizardlm-2-7b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "microsoft/WizardLM-2-7B",
+      "name": "WizardLM 2 7B",
+      "entwickler": "Microsoft",
+      "context": 32768,
+      "in": 0.055,
+      "out": 0.055,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/microsoft/WizardLM-2-7B"
+    },
+    "deepseek-v4-1-flash-1017": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "entwickler": "DeepSeek",
+      "context": 1048576,
+      "in": 0.2,
+      "out": 0.6,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "deepseek-r1-0528-turbo": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepseek-ai/DeepSeek-R1-0528-Turbo",
+      "name": "DeepSeek R1 0528 Turbo",
+      "entwickler": "DeepSeek",
+      "context": 32768,
+      "in": 1.0,
+      "out": 3.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-R1-0528-Turbo"
+    },
+    "gemini-2-0-flash-001": {
+      "anbieter": "DeepInfra",
+      "roh_id": "google/gemini-2.0-flash-001",
+      "name": "gemini 2.0 flash 001",
+      "entwickler": "Google",
+      "context": 1000000,
+      "in": 0.1,
+      "out": 0.4,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/google/gemini-2.0-flash-001"
+    },
+    "minimax-m2": {
+      "anbieter": "DeepInfra",
+      "roh_id": "MiniMaxAI/MiniMax-M2",
+      "name": "MiniMax M2",
+      "entwickler": "minimaxai",
+      "context": 262144,
+      "in": 0.254,
+      "out": 1.02,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/MiniMaxAI/MiniMax-M2"
+    },
+    "kimi-k3-1-pro": {
+      "anbieter": "DeepInfra",
+      "roh_id": "moonshotai/Kimi-K3.1-Pro",
+      "name": "Kimi K3.1 Pro",
+      "entwickler": "Moonshot AI",
+      "context": 1048576,
+      "in": 2.0,
+      "out": 10.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/moonshotai/Kimi-K3.1-Pro"
+    },
+    "glm-4-7-flash": {
+      "anbieter": "DeepInfra",
+      "roh_id": "zai-org/GLM-4.7-Flash",
+      "name": "GLM 4.7 Flash",
+      "entwickler": "Z.ai",
+      "context": 202752,
+      "in": 0.06,
+      "out": 0.4,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/zai-org/GLM-4.7-Flash"
+    },
+    "qwen4-max": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen4-Max",
+      "name": "Qwen4 Max",
+      "entwickler": "Qwen",
+      "context": 1000000,
+      "in": 1.413,
+      "out": 4.24,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen4-Max"
+    },
+    "ling-3-2-flash": {
+      "anbieter": "DeepInfra",
+      "roh_id": "inclusionAI/Ling-3.2-flash",
+      "name": "Ling 3.2 flash",
+      "entwickler": "inclusionAI",
+      "context": 262144,
+      "in": 0.3,
+      "out": 0.9,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/inclusionAI/Ling-3.2-flash",
+      "seit": "2026-12-08"
+    },
+    "wizardlm-2-8x22b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "microsoft/WizardLM-2-8x22B",
+      "name": "WizardLM 2 8x22B",
+      "entwickler": "Microsoft",
+      "context": 65536,
+      "in": 0.48,
+      "out": 0.48,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/microsoft/WizardLM-2-8x22B"
+    },
+    "qwen3-vl-8b-thinking": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3-VL-8B-Thinking",
+      "name": "Qwen3 VL 8B Thinking",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.18,
+      "out": 2.09,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3-VL-8B-Thinking"
+    },
+    "qwen3-8-2-4t-a95b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3.8-2.4T-A95B",
+      "name": "Qwen3.8 2.4T A95B",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 2.0,
+      "out": 6.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3.8-2.4T-A95B"
+    },
+    "claude-sonnet-4-6": {
+      "anbieter": "DeepInfra",
+      "roh_id": "anthropic/claude-sonnet-4-6",
+      "name": "claude sonnet 4 6",
+      "entwickler": "Anthropic",
+      "context": 1000000,
+      "in": 3.0,
+      "out": 15.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/anthropic/claude-sonnet-4-6"
+    },
+    "qwen3-5-397b-a17b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3.5-397B-A17B",
+      "name": "Qwen3.5 397B A17B",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.45,
+      "out": 3.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3.5-397B-A17B"
+    },
+    "meta-llama-3-8b-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "name": "Meta Llama 3 8B Instruct",
+      "entwickler": "Meta",
+      "context": 8192,
+      "in": 0.03,
+      "out": 0.04,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/meta-llama/Meta-Llama-3-8B-Instruct"
+    },
+    "deepseek-v3-0324": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepseek-ai/DeepSeek-V3-0324",
+      "name": "DeepSeek V3 0324",
+      "entwickler": "DeepSeek",
+      "context": 163840,
+      "in": 0.24,
+      "out": 0.9,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V3-0324"
     },
     "deepseek-v3-0324-turbo": {
       "anbieter": "DeepInfra",
@@ -29446,34 +28890,491 @@ window.API_DATEN = {
       ],
       "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V3-0324-Turbo"
     },
-    "deepseek-ocr": {
+    "gemma-3-12b-it": {
       "anbieter": "DeepInfra",
-      "roh_id": "deepseek-ai/DeepSeek-OCR",
-      "name": "DeepSeek OCR",
+      "roh_id": "google/gemma-3-12b-it",
+      "name": "gemma 3 12b it",
+      "entwickler": "Google",
+      "context": 131072,
+      "in": 0.05,
+      "out": 0.15,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/google/gemma-3-12b-it"
+    },
+    "mistral-7b-instruct-v0-1": {
+      "anbieter": "DeepInfra",
+      "roh_id": "mistralai/Mistral-7B-Instruct-v0.1",
+      "name": "Mistral 7B Instruct v0.1",
+      "entwickler": "Mistral",
+      "context": 32768,
+      "in": 0.055,
+      "out": 0.055,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/mistralai/Mistral-7B-Instruct-v0.1"
+    },
+    "deepseek-v4-1-flash-1214": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
       "entwickler": "DeepSeek",
-      "context": 8192,
-      "in": 0.03,
+      "context": 1048576,
+      "in": 0.2,
+      "out": 0.6,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "seit": "2026-12-15"
+    },
+    "qwen2-5-7b-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen2.5-7B-Instruct",
+      "name": "Qwen2.5 7B Instruct",
+      "entwickler": "Qwen",
+      "context": 32768,
+      "in": 0.04,
       "out": 0.1,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-OCR"
+      "url": "https://deepinfra.com/Qwen/Qwen2.5-7B-Instruct"
     },
-    "l3-70b-euryale-v2-1": {
+    "gemini-2-5-pro": {
       "anbieter": "DeepInfra",
-      "roh_id": "Sao10K/L3-70B-Euryale-v2.1",
-      "name": "L3 70B Euryale v2.1",
+      "roh_id": "google/gemini-2.5-pro",
+      "name": "gemini 2.5 pro",
+      "entwickler": "Google",
+      "context": 1000000,
+      "in": 1.25,
+      "out": 10.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/google/gemini-2.5-pro"
+    },
+    "claude-fable-5": {
+      "anbieter": "DeepInfra",
+      "roh_id": "anthropic/claude-fable-5",
+      "name": "claude fable 5",
+      "entwickler": "Anthropic",
+      "context": 1000000,
+      "in": 10.0,
+      "out": 50.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/anthropic/claude-fable-5"
+    },
+    "l3-8b-lunaris-v1": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Sao10K/L3-8B-Lunaris-v1",
+      "name": "L3 8B Lunaris v1",
       "entwickler": "sao10k",
       "context": 8192,
-      "in": 0.7,
+      "in": 0.03,
+      "out": 0.06,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Sao10K/L3-8B-Lunaris-v1"
+    },
+    "qwen3-coder-30b-a3b-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+      "name": "Qwen3 Coder 30B A3B Instruct",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.07,
+      "out": 0.26,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3-Coder-30B-A3B-Instruct"
+    },
+    "kimi-k2-5": {
+      "anbieter": "DeepInfra",
+      "roh_id": "moonshotai/Kimi-K2.5",
+      "name": "Kimi K2.5",
+      "entwickler": "Moonshot AI",
+      "context": 262144,
+      "in": 0.45,
+      "out": 2.25,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/moonshotai/Kimi-K2.5"
+    },
+    "ling-3-0-flash": {
+      "anbieter": "DeepInfra",
+      "roh_id": "inclusionAI/Ling-3.0-flash",
+      "name": "Ling 3.0 flash",
+      "entwickler": "inclusionAI",
+      "context": 131072,
+      "in": 0.06,
+      "out": 0.18,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/inclusionAI/Ling-3.0-flash"
+    },
+    "granite-4-2-30b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "ibm-granite/granite-4.2-30b",
+      "name": "granite 4.2 30b",
+      "entwickler": "ibm-granite",
+      "context": 131072,
+      "in": 0.16,
+      "out": 0.65,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/ibm-granite/granite-4.2-30b"
+    },
+    "qwen3-5-35b-a3b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3.5-35B-A3B",
+      "name": "Qwen3.5 35B A3B",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.14,
+      "out": 1.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3.5-35B-A3B"
+    },
+    "qwen2-5-coder-32b-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen2.5-Coder-32B-Instruct",
+      "name": "Qwen2.5 Coder 32B Instruct",
+      "entwickler": "Qwen",
+      "context": 32768,
+      "in": 0.06,
+      "out": 0.15,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen2.5-Coder-32B-Instruct"
+    },
+    "olmocr-7b-1025": {
+      "anbieter": "DeepInfra",
+      "roh_id": "allenai/olmOCR-7B-1025",
+      "name": "olmOCR 7B 1025",
+      "entwickler": "allenai",
+      "context": 16384,
+      "in": 0.14,
       "out": 0.8,
       "typ": [
         "text"
       ],
-      "url": "https://deepinfra.com/Sao10K/L3-70B-Euryale-v2.1"
+      "url": "https://deepinfra.com/allenai/olmOCR-7B-1025"
+    },
+    "gemini-3-5-flash": {
+      "anbieter": "DeepInfra",
+      "roh_id": "google/gemini-3.5-flash",
+      "name": "gemini 3.5 flash",
+      "entwickler": "Google",
+      "context": 1000000,
+      "in": 1.5,
+      "out": 9.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/google/gemini-3.5-flash"
+    },
+    "minimax-m2-1": {
+      "anbieter": "DeepInfra",
+      "roh_id": "MiniMaxAI/MiniMax-M2.1",
+      "name": "MiniMax M2.1",
+      "entwickler": "minimaxai",
+      "context": 196608,
+      "in": 0.27,
+      "out": 0.95,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/MiniMaxAI/MiniMax-M2.1"
+    },
+    "llama-3-3-70b-instruct-turbo": {
+      "anbieter": "DeepInfra",
+      "roh_id": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "name": "Llama 3.3 70B Instruct Turbo",
+      "entwickler": "Meta",
+      "context": 131072,
+      "in": 0.1,
+      "out": 0.32,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/meta-llama/Llama-3.3-70B-Instruct-Turbo"
+    },
+    "deepseek-v4-flash": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepseek-ai/DeepSeek-V4-Flash",
+      "name": "DeepSeek V4 Flash",
+      "entwickler": "DeepSeek",
+      "context": 1048576,
+      "in": 0.09,
+      "out": 0.18,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V4-Flash"
+    },
+    "qwen3-next-80b-a3b-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
+      "name": "Qwen3 Next 80B A3B Instruct",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.09,
+      "out": 1.1,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3-Next-80B-A3B-Instruct"
+    },
+    "daisyrose-27b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "RadixArk/DaisyRose-27B",
+      "name": "DaisyRose 27B",
+      "entwickler": "radixark",
+      "context": 262144,
+      "in": 0.2,
+      "out": 2.5,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/RadixArk/DaisyRose-27B"
+    },
+    "llama2-13b-tiefighter": {
+      "anbieter": "DeepInfra",
+      "roh_id": "KoboldAI/LLaMA2-13B-Tiefighter",
+      "name": "LLaMA2 13B Tiefighter",
+      "entwickler": "koboldai",
+      "context": 4096,
+      "in": 0.1,
+      "out": 0.1,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/KoboldAI/LLaMA2-13B-Tiefighter"
+    },
+    "qwq-32b-preview": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/QwQ-32B-Preview",
+      "name": "QwQ 32B Preview",
+      "entwickler": "Qwen",
+      "context": 32768,
+      "in": 0.12,
+      "out": 0.18,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/QwQ-32B-Preview"
+    },
+    "glm-5-3": {
+      "anbieter": "DeepInfra",
+      "roh_id": "zai-org/GLM-5.3",
+      "name": "GLM 5.3",
+      "entwickler": "Z.ai",
+      "context": 1048576,
+      "in": 0.9,
+      "out": 4.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/zai-org/GLM-5.3"
+    },
+    "qwen3-6-35b-a3b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3.6-35B-A3B",
+      "name": "Qwen3.6 35B A3B",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.1,
+      "out": 0.95,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3.6-35B-A3B"
+    },
+    "claude-opus-4-7": {
+      "anbieter": "DeepInfra",
+      "roh_id": "anthropic/claude-opus-4-7",
+      "name": "claude opus 4 7",
+      "entwickler": "Anthropic",
+      "context": 1000000,
+      "in": 5.0,
+      "out": 25.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/anthropic/claude-opus-4-7"
+    },
+    "qwen3-235b-a22b": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3-235B-A22B",
+      "name": "Qwen3 235B A22B",
+      "entwickler": "Qwen",
+      "context": 40960,
+      "in": 0.18,
+      "out": 0.54,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3-235B-A22B"
+    },
+    "minicpm-llama3-v-2-5": {
+      "anbieter": "DeepInfra",
+      "roh_id": "openbmb/MiniCPM-Llama3-V-2_5",
+      "name": "MiniCPM Llama3 V 2_5",
+      "entwickler": "openbmb",
+      "context": 8192,
+      "in": 0.34,
+      "out": 0.34,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/openbmb/MiniCPM-Llama3-V-2_5"
+    },
+    "gemini-2-5-flash": {
+      "anbieter": "DeepInfra",
+      "roh_id": "google/gemini-2.5-flash",
+      "name": "gemini 2.5 flash",
+      "entwickler": "Google",
+      "context": 1000000,
+      "in": 0.3,
+      "out": 2.5,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/google/gemini-2.5-flash"
+    },
+    "llama-3-2-90b-vision-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "meta-llama/Llama-3.2-90B-Vision-Instruct",
+      "name": "Llama 3.2 90B Vision Instruct",
+      "entwickler": "Meta",
+      "context": 32768,
+      "in": 0.35,
+      "out": 0.4,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/meta-llama/Llama-3.2-90B-Vision-Instruct"
+    },
+    "nemotron-3-nano-omni-30b-a3b-reasoning": {
+      "anbieter": "DeepInfra",
+      "roh_id": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning",
+      "name": "Nemotron 3 Nano Omni 30B A3B Reasoning",
+      "entwickler": "NVIDIA",
+      "context": 262144,
+      "in": 0.2,
+      "out": 0.8,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning"
+    },
+    "hy4-preview": {
+      "anbieter": "DeepInfra",
+      "roh_id": "tencent/Hy4-preview",
+      "name": "Hy4 preview",
+      "entwickler": "Tencent",
+      "context": 1048576,
+      "in": 0.834,
+      "out": 2.501,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/tencent/Hy4-preview"
+    },
+    "qwen3-235b-a22b-thinking-2507": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3-235B-A22B-Thinking-2507",
+      "name": "Qwen3 235B A22B Thinking 2507",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.23,
+      "out": 2.3,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3-235B-A22B-Thinking-2507"
+    },
+    "qwen3-vl-4b-thinking": {
+      "anbieter": "DeepInfra",
+      "roh_id": "Qwen/Qwen3-VL-4B-Thinking",
+      "name": "Qwen3 VL 4B Thinking",
+      "entwickler": "Qwen",
+      "context": 262144,
+      "in": 0.1,
+      "out": 1.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/Qwen/Qwen3-VL-4B-Thinking"
+    },
+    "gpt-oss-120b-turbo": {
+      "anbieter": "DeepInfra",
+      "roh_id": "openai/gpt-oss-120b-Turbo",
+      "name": "gpt oss 120b Turbo",
+      "entwickler": "OpenAI",
+      "context": 131072,
+      "in": 0.15,
+      "out": 0.6,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/openai/gpt-oss-120b-Turbo"
+    },
+    "deepseek-r1-turbo": {
+      "anbieter": "DeepInfra",
+      "roh_id": "deepseek-ai/DeepSeek-R1-Turbo",
+      "name": "DeepSeek R1 Turbo",
+      "entwickler": "DeepSeek",
+      "context": 40960,
+      "in": 1.0,
+      "out": 3.0,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/deepseek-ai/DeepSeek-R1-Turbo"
+    },
+    "llama-4-scout-17b-16e-instruct": {
+      "anbieter": "DeepInfra",
+      "roh_id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+      "name": "Llama 4 Scout 17B 16E Instruct",
+      "entwickler": "Meta",
+      "context": 327680,
+      "in": 0.1,
+      "out": 0.3,
+      "typ": [
+        "text"
+      ],
+      "url": "https://deepinfra.com/meta-llama/Llama-4-Scout-17B-16E-Instruct"
     }
   },
   "novita": {
+    "deepseek-v4-1-flash-1214": {
+      "anbieter": "Novita AI",
+      "roh_id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "deepseek/deepseek-v4.1-flash-1214",
+      "entwickler": "DeepSeek",
+      "context": 1048576,
+      "in": 0.3,
+      "out": 1.2,
+      "typ": [
+        "text"
+      ],
+      "url": "https://novita.ai/pricing",
+      "seit": "2026-12-15"
+    },
     "deepseek-v4-1-flash-1017": {
       "anbieter": "Novita AI",
       "roh_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -30081,6 +29982,27 @@ window.API_DATEN = {
       ],
       "url": "https://www.cometapi.com/pricing/"
     },
+    "media-kling-4-0-image": {
+      "anbieter": "CometAPI",
+      "roh_id": "kling-4.0-image",
+      "name": "kling-4.0-image",
+      "entwickler": "Kling",
+      "context": 0,
+      "in": null,
+      "out": null,
+      "typ": [
+        "bild"
+      ],
+      "url": "https://www.cometapi.com/pricing/",
+      "faeh": [
+        "t2i",
+        "edit"
+      ],
+      "media": true,
+      "media_preis": 0.063,
+      "einheit": "image",
+      "seit": "2026-12-15"
+    },
     "qwen4-35b-a3b": {
       "anbieter": "CometAPI",
       "roh_id": "qwen4-35b-a3b",
@@ -30094,24 +30016,6 @@ window.API_DATEN = {
       ],
       "url": "https://www.cometapi.com/pricing/",
       "seit": "2026-12-10"
-    },
-    "gemini-nano-banana-3": {
-      "anbieter": "CometAPI",
-      "roh_id": "gemini-nano-banana-3",
-      "name": "Nano Banana 3",
-      "entwickler": "Google",
-      "context": 0,
-      "in": 1.5,
-      "out": 7.5,
-      "typ": [
-        "bild"
-      ],
-      "url": "https://www.cometapi.com/pricing/",
-      "faeh": [
-        "t2i",
-        "edit"
-      ],
-      "seit": "2026-12-09"
     },
     "minimax-m4": {
       "anbieter": "CometAPI",
@@ -30198,6 +30102,46 @@ window.API_DATEN = {
       "media": true,
       "media_preis": 0.12,
       "einheit": "second"
+    },
+    "gemini-nano-banana-3": {
+      "anbieter": "CometAPI",
+      "roh_id": "gemini-nano-banana-3",
+      "name": "Nano Banana 3",
+      "entwickler": "Google",
+      "context": 0,
+      "in": 1.5,
+      "out": 7.5,
+      "typ": [
+        "bild"
+      ],
+      "url": "https://www.cometapi.com/pricing/",
+      "faeh": [
+        "t2i",
+        "edit"
+      ],
+      "seit": "2026-12-09"
+    },
+    "media-happywan": {
+      "anbieter": "CometAPI",
+      "roh_id": "happywan",
+      "name": "Happy Wan",
+      "entwickler": "Aliyun",
+      "context": 0,
+      "in": null,
+      "out": null,
+      "typ": [
+        "video"
+      ],
+      "url": "https://www.cometapi.com/pricing/",
+      "faeh": [
+        "t2v",
+        "start",
+        "v2v"
+      ],
+      "media": true,
+      "media_preis": 0.05,
+      "einheit": "second",
+      "seit": "2026-12-15"
     },
     "gemini-4-neon": {
       "anbieter": "CometAPI",
@@ -34778,13 +34722,13 @@ window.API_DATEN = {
       "name": "Aion 2.0",
       "entwickler": "Aion Labs",
       "context": 128000,
-      "in": 0.089,
-      "out": 0.178,
+      "in": 0.098,
+      "out": 0.196,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.099
+      "vorher": 0.089
     },
     "aion-3-0": {
       "anbieter": "MartLLM",
@@ -34792,13 +34736,13 @@ window.API_DATEN = {
       "name": "Aion 3.0",
       "entwickler": "Aion Labs",
       "context": 128000,
-      "in": 0.3337,
-      "out": 0.6675,
+      "in": 0.375,
+      "out": 0.75,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.3713
+      "vorher": 0.3337
     },
     "aion-3-0-mini": {
       "anbieter": "MartLLM",
@@ -34806,13 +34750,13 @@ window.API_DATEN = {
       "name": "Aion 3.0 Mini",
       "entwickler": "Aion Labs",
       "context": 128000,
-      "in": 0.0779,
-      "out": 0.1557,
+      "in": 0.0858,
+      "out": 0.1715,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0866
+      "vorher": 0.0779
     },
     "aion-3-5": {
       "anbieter": "MartLLM",
@@ -34820,13 +34764,13 @@ window.API_DATEN = {
       "name": "Aion 3.5",
       "entwickler": "Aion Labs",
       "context": 262144,
-      "in": 0.4172,
-      "out": 0.8344,
+      "in": 0.4594,
+      "out": 0.9187,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.4641
+      "vorher": 0.4172
     },
     "aion-3-5-mini": {
       "anbieter": "MartLLM",
@@ -34834,13 +34778,13 @@ window.API_DATEN = {
       "name": "Aion 3.5 Mini",
       "entwickler": "Aion Labs",
       "context": 262144,
-      "in": 0.0973,
-      "out": 0.1947,
+      "in": 0.1083,
+      "out": 0.2166,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.1083
+      "vorher": 0.0973
     },
     "ergo-1-0": {
       "anbieter": "MartLLM",
@@ -34892,13 +34836,13 @@ window.API_DATEN = {
       "name": "Claude Fable 5",
       "entwickler": "Anthropic",
       "context": 1000000,
-      "in": 6.8837,
-      "out": 34.4187,
+      "in": 4.4058,
+      "out": 22.0289,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 1.9148
+      "vorher": 6.8837
     },
     "claude-fable-5-1": {
       "anbieter": "MartLLM",
@@ -34906,13 +34850,13 @@ window.API_DATEN = {
       "name": "Claude Fable 5.1",
       "entwickler": "Anthropic",
       "context": 1000000,
-      "in": 7.4387,
-      "out": 37.1938,
+      "in": 5.5023,
+      "out": 27.5116,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 1.25
+      "vorher": 7.4387
     },
     "claude-fable-5-2": {
       "anbieter": "MartLLM",
@@ -34920,13 +34864,13 @@ window.API_DATEN = {
       "name": "Claude Fable 5.2",
       "entwickler": "Anthropic",
       "context": 1000000,
-      "in": 4.3042,
-      "out": 21.5211,
+      "in": 4.0,
+      "out": 20.0,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 2.56
+      "vorher": 4.3042
     },
     "claude-haiku-4-5": {
       "anbieter": "MartLLM",
@@ -34934,13 +34878,13 @@ window.API_DATEN = {
       "name": "Claude Haiku 4.5",
       "entwickler": "claude",
       "context": 200000,
-      "in": 0.975,
-      "out": 4.875,
+      "in": 0.4048,
+      "out": 2.024,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.3688
+      "vorher": 0.975
     },
     "claude-haiku-5-5": {
       "anbieter": "MartLLM",
@@ -34948,13 +34892,13 @@ window.API_DATEN = {
       "name": "Claude Haiku 5.5",
       "entwickler": "Anthropic",
       "context": 1000000,
-      "in": 0.075,
-      "out": 0.375,
+      "in": 0.0665,
+      "out": 0.3323,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0616
+      "vorher": 0.075
     },
     "claude-opus-4-5": {
       "anbieter": "MartLLM",
@@ -34962,13 +34906,13 @@ window.API_DATEN = {
       "name": "Claude Opus 4.5",
       "entwickler": "Anthropic",
       "context": 198000,
-      "in": 3.75,
-      "out": 18.75,
+      "in": 1.8656,
+      "out": 9.3281,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.8949
+      "vorher": 3.75
     },
     "claude-opus-4-6": {
       "anbieter": "MartLLM",
@@ -34976,13 +34920,13 @@ window.API_DATEN = {
       "name": "Claude Opus 4.6",
       "entwickler": "Anthropic",
       "context": 1000000,
-      "in": 3.875,
-      "out": 19.375,
+      "in": 0.7464,
+      "out": 3.7319,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 2.2356
+      "vorher": 3.875
     },
     "claude-opus-4-7": {
       "anbieter": "MartLLM",
@@ -34990,13 +34934,13 @@ window.API_DATEN = {
       "name": "Claude Opus 4.7",
       "entwickler": "Anthropic",
       "context": 1000000,
-      "in": 4.3082,
-      "out": 21.5409,
+      "in": 1.2067,
+      "out": 6.0336,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.9004
+      "vorher": 4.3082
     },
     "claude-opus-4-8": {
       "anbieter": "MartLLM",
@@ -35004,13 +34948,13 @@ window.API_DATEN = {
       "name": "Claude Opus 4.8",
       "entwickler": "claude",
       "context": 1000000,
-      "in": 3.6513,
-      "out": 18.2563,
+      "in": 2.3728,
+      "out": 11.8639,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 1.0344
+      "vorher": 3.6513
     },
     "claude-opus-4-8-fast": {
       "anbieter": "MartLLM",
@@ -35032,13 +34976,13 @@ window.API_DATEN = {
       "name": "Claude Opus 5",
       "entwickler": "Anthropic",
       "context": 1000000,
-      "in": 4.2457,
-      "out": 21.2287,
+      "in": 1.7394,
+      "out": 8.6969,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.7671
+      "vorher": 4.2457
     },
     "claude-opus-5-fast": {
       "anbieter": "MartLLM",
@@ -35046,13 +34990,13 @@ window.API_DATEN = {
       "name": "Claude Opus 5 (Fast)",
       "entwickler": "Anthropic",
       "context": 1000000,
-      "in": 8.125,
-      "out": 40.625,
+      "in": 7.2866,
+      "out": 36.4333,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 8.1512
+      "vorher": 8.125
     },
     "claude-opus-5-5": {
       "anbieter": "MartLLM",
@@ -35060,13 +35004,13 @@ window.API_DATEN = {
       "name": "Claude Opus 5.5",
       "entwickler": "Anthropic",
       "context": 1000000,
-      "in": 1.4715,
-      "out": 7.3573,
+      "in": 1.2344,
+      "out": 6.1721,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 1.501
+      "vorher": 1.4715
     },
     "claude-opus-5-5-fast": {
       "anbieter": "MartLLM",
@@ -35103,13 +35047,13 @@ window.API_DATEN = {
       "name": "Claude Sonnet 4.6",
       "entwickler": "Anthropic",
       "context": 1000000,
-      "in": 2.1375,
-      "out": 10.6875,
+      "in": 0.8085,
+      "out": 4.0425,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.5765
+      "vorher": 2.1375
     },
     "claude-sonnet-5": {
       "anbieter": "MartLLM",
@@ -35117,13 +35061,13 @@ window.API_DATEN = {
       "name": "Claude Sonnet 5",
       "entwickler": "claude",
       "context": 1000000,
-      "in": 0.8292,
-      "out": 4.1461,
+      "in": 0.4213,
+      "out": 2.1066,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.3058
+      "vorher": 0.8292
     },
     "claude-sonnet-5-5": {
       "anbieter": "MartLLM",
@@ -35131,13 +35075,13 @@ window.API_DATEN = {
       "name": "Claude Sonnet 5.5",
       "entwickler": "Anthropic",
       "context": 1000000,
-      "in": 1.5,
-      "out": 7.5,
+      "in": 0.731,
+      "out": 3.655,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 1.1147
+      "vorher": 1.5
     },
     "seed-2-0-lite": {
       "anbieter": "MartLLM",
@@ -35159,13 +35103,13 @@ window.API_DATEN = {
       "name": "Seed 2.1 Turbo",
       "entwickler": "ByteDance Seed",
       "context": 256000,
-      "in": 0.4313,
-      "out": 2.1562,
+      "in": 0.4294,
+      "out": 2.1469,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.4371
+      "vorher": 0.4313
     },
     "apex": {
       "anbieter": "MartLLM",
@@ -35201,20 +35145,20 @@ window.API_DATEN = {
       "name": "DeepSeek V3",
       "entwickler": "DeepSeek",
       "context": 163840,
-      "in": 0.252,
-      "out": 1.008,
+      "in": 0.2522,
+      "out": 1.0087,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0472
+      "vorher": 0.252
     },
     "deepseek-r1": {
       "anbieter": "MartLLM",
       "roh_id": "deepseek/deepseek-r1",
       "name": "DeepSeek R1",
       "entwickler": "DeepSeek",
-      "context": 163840,
+      "context": 160000,
       "in": 0.4234,
       "out": 1.6934,
       "typ": [
@@ -35228,41 +35172,41 @@ window.API_DATEN = {
       "name": "DeepSeek V3.1",
       "entwickler": "DeepSeek",
       "context": 128000,
-      "in": 0.0368,
-      "out": 0.1363,
+      "in": 0.0488,
+      "out": 0.1828,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0486
+      "vorher": 0.0368
     },
     "deepseek-v3-2": {
       "anbieter": "MartLLM",
       "roh_id": "deepseek/deepseek-v3.2",
       "name": "DeepSeek V3.2",
       "entwickler": "DeepSeek",
-      "context": 163840,
-      "in": 0.0488,
-      "out": 0.0712,
+      "context": 160000,
+      "in": 0.0029,
+      "out": 0.0043,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0032
+      "vorher": 0.0488
     },
     "deepseek-v4-flash": {
       "anbieter": "MartLLM",
       "roh_id": "deepseek/deepseek-v4-flash",
       "name": "DeepSeek V4 Flash",
       "entwickler": "DeepSeek",
-      "context": 1048576,
-      "in": 0.0304,
-      "out": 0.0806,
+      "context": 1000000,
+      "in": 0.0251,
+      "out": 0.0522,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0319
+      "vorher": 0.0304
     },
     "deepseek-v4-flash-0731": {
       "anbieter": "MartLLM",
@@ -35270,13 +35214,13 @@ window.API_DATEN = {
       "name": "DeepSeek V4 Flash 0731",
       "entwickler": "DeepSeek",
       "context": 1048576,
-      "in": 0.0622,
-      "out": 0.1244,
+      "in": 0.0485,
+      "out": 0.097,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0337
+      "vorher": 0.0622
     },
     "deepseek-v4-flash-0731-fast": {
       "anbieter": "MartLLM",
@@ -35311,14 +35255,14 @@ window.API_DATEN = {
       "roh_id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek V4 Pro",
       "entwickler": "DeepSeek",
-      "context": 1048576,
-      "in": 0.0962,
-      "out": 0.1923,
+      "context": 1000000,
+      "in": 0.1138,
+      "out": 0.2275,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.1454
+      "vorher": 0.0962
     },
     "deepseek-v4-pro-0813": {
       "anbieter": "MartLLM",
@@ -35326,13 +35270,13 @@ window.API_DATEN = {
       "name": "DeepSeek V4 Pro 0813",
       "entwickler": "DeepSeek",
       "context": 1048576,
-      "in": 0.2447,
-      "out": 0.7425,
+      "in": 0.3438,
+      "out": 1.2188,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.4125
+      "vorher": 0.2447
     },
     "deepseek-v4-1-flash": {
       "anbieter": "MartLLM",
@@ -35340,13 +35284,13 @@ window.API_DATEN = {
       "name": "DeepSeek V4.1 Flash",
       "entwickler": "DeepSeek",
       "context": 1048576,
-      "in": 0.0125,
-      "out": 0.0507,
+      "in": 0.0124,
+      "out": 0.0505,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0092
+      "vorher": 0.0125
     },
     "deepseek-v4-1-flash-1017": {
       "anbieter": "MartLLM",
@@ -35354,13 +35298,13 @@ window.API_DATEN = {
       "name": "DeepSeek V4.1 Flash 1017",
       "entwickler": "DeepSeek",
       "context": 1048576,
-      "in": 0.0219,
-      "out": 0.0919,
+      "in": 0.0246,
+      "out": 0.1148,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0208
+      "vorher": 0.0219
     },
     "deepseek-v4-1-flash-1017-fast": {
       "anbieter": "MartLLM",
@@ -35390,6 +35334,20 @@ window.API_DATEN = {
       "url": "https://martllm.com/de/llm-api-pricing",
       "seit": "2026-12-07",
       "vorher": 1.3282
+    },
+    "deepseek-v4-1-flash-1214": {
+      "anbieter": "MartLLM",
+      "roh_id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "entwickler": "DeepSeek",
+      "context": 1048576,
+      "in": 0.0225,
+      "out": 0.135,
+      "typ": [
+        "text"
+      ],
+      "url": "https://martllm.com/de/llm-api-pricing",
+      "seit": "2026-12-15"
     },
     "deepseek-v4-1-flash-fast": {
       "anbieter": "MartLLM",
@@ -35468,13 +35426,13 @@ window.API_DATEN = {
       "name": "Gemini 2.5 Flash",
       "entwickler": "Google",
       "context": 1048576,
-      "in": 0.3212,
-      "out": 2.6769,
+      "in": 0.3177,
+      "out": 2.6478,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.478
+      "vorher": 0.3212
     },
     "gemini-2-5-flash-lite": {
       "anbieter": "MartLLM",
@@ -35510,13 +35468,13 @@ window.API_DATEN = {
       "name": "Gemini 3.6 Flash",
       "entwickler": "Google",
       "context": 1000000,
-      "in": 0.0094,
-      "out": 0.0563,
+      "in": 0.038,
+      "out": 0.1898,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0937
+      "vorher": 0.0094
     },
     "gemini-3-flash": {
       "anbieter": "MartLLM",
@@ -35524,12 +35482,13 @@ window.API_DATEN = {
       "name": "Gemini 3 Flash",
       "entwickler": "Google",
       "context": 1000000,
-      "in": 0.42,
-      "out": 2.52,
+      "in": 0.3622,
+      "out": 2.1731,
       "typ": [
         "text"
       ],
-      "url": "https://martllm.com/de/llm-api-pricing"
+      "url": "https://martllm.com/de/llm-api-pricing",
+      "vorher": 0.42
     },
     "gemini-3-flash-preview": {
       "anbieter": "MartLLM",
@@ -35537,13 +35496,13 @@ window.API_DATEN = {
       "name": "Gemini 3 Flash Preview",
       "entwickler": "Google",
       "context": 256000,
-      "in": 0.0107,
-      "out": 0.0645,
+      "in": 0.0045,
+      "out": 0.027,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0475
+      "vorher": 0.0107
     },
     "gemini-3-flash-preview-nothinking": {
       "anbieter": "MartLLM",
@@ -35571,21 +35530,6 @@ window.API_DATEN = {
       ],
       "url": "https://martllm.com/de/llm-api-pricing"
     },
-    "gemini-3-1-flash-image-preview": {
-      "anbieter": "MartLLM",
-      "roh_id": "google/gemini-3.1-flash-image-preview",
-      "name": "Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-      "entwickler": "Google",
-      "context": 65536,
-      "in": 0.4945,
-      "out": 2.967,
-      "typ": [
-        "text"
-      ],
-      "url": "https://martllm.com/de/llm-api-pricing",
-      "seit": "2026-12-10",
-      "vorher": 0.2625
-    },
     "gemini-3-1-flash-lite": {
       "anbieter": "MartLLM",
       "roh_id": "google/gemini-3.1-flash-lite",
@@ -35600,21 +35544,6 @@ window.API_DATEN = {
       "url": "https://martllm.com/de/llm-api-pricing",
       "vorher": 0.0149
     },
-    "gemini-3-1-flash-lite-image": {
-      "anbieter": "MartLLM",
-      "roh_id": "google/gemini-3.1-flash-lite-image",
-      "name": "Gemini 3.1 Flash Lite Image (Nano Banana 2 Lite)",
-      "entwickler": "Google",
-      "context": 65536,
-      "in": 0.2472,
-      "out": 1.4835,
-      "typ": [
-        "text"
-      ],
-      "url": "https://martllm.com/de/llm-api-pricing",
-      "seit": "2026-12-10",
-      "vorher": 0.1313
-    },
     "gemini-3-1-flash-lite-preview": {
       "anbieter": "MartLLM",
       "roh_id": "google/gemini-3.1-flash-lite-preview",
@@ -35622,7 +35551,7 @@ window.API_DATEN = {
       "entwickler": "Google",
       "context": 1048576,
       "in": 0.1898,
-      "out": 1.1389,
+      "out": 1.1391,
       "typ": [
         "text"
       ],
@@ -35635,13 +35564,13 @@ window.API_DATEN = {
       "name": "Gemini 3.1 Pro Preview",
       "entwickler": "Google",
       "context": 1000000,
-      "in": 1.2,
-      "out": 7.2,
+      "in": 1.2375,
+      "out": 7.425,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 1.0
+      "vorher": 1.2
     },
     "gemini-3-5-flash": {
       "anbieter": "MartLLM",
@@ -35676,13 +35605,13 @@ window.API_DATEN = {
       "name": "Gemini 3.7 Flash",
       "entwickler": "Google",
       "context": 1048576,
-      "in": 0.567,
-      "out": 2.835,
+      "in": 0.7726,
+      "out": 3.8632,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.3937
+      "vorher": 0.567
     },
     "gemini-3-8-flash": {
       "anbieter": "MartLLM",
@@ -35690,13 +35619,13 @@ window.API_DATEN = {
       "name": "Gemini 3.8 Flash",
       "entwickler": "Google",
       "context": 1048576,
-      "in": 0.2449,
-      "out": 1.2244,
+      "in": 0.0157,
+      "out": 0.0784,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0591
+      "vorher": 0.2449
     },
     "gemini-4-argon": {
       "anbieter": "MartLLM",
@@ -35704,13 +35633,13 @@ window.API_DATEN = {
       "name": "Gemini 4 Argon",
       "entwickler": "Google",
       "context": 1048576,
-      "in": 2.125,
-      "out": 10.625,
+      "in": 2.5,
+      "out": 12.5,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 2.0995
+      "vorher": 2.125
     },
     "gemini-4-carbon": {
       "anbieter": "MartLLM",
@@ -35718,13 +35647,13 @@ window.API_DATEN = {
       "name": "Gemini 4 Carbon",
       "entwickler": "Google",
       "context": 1048576,
-      "in": 3.0,
-      "out": 15.0,
+      "in": 2.4975,
+      "out": 12.4875,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 2.475
+      "vorher": 3.0
     },
     "gemini-4-hydrogen": {
       "anbieter": "MartLLM",
@@ -35732,13 +35661,13 @@ window.API_DATEN = {
       "name": "Gemini 4 Hydrogen",
       "entwickler": "Google",
       "context": 1048576,
-      "in": 0.2398,
-      "out": 1.1991,
+      "in": 0.1257,
+      "out": 0.6283,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.1276
+      "vorher": 0.2398
     },
     "gemini-4-neon": {
       "anbieter": "MartLLM",
@@ -35746,13 +35675,13 @@ window.API_DATEN = {
       "name": "Gemini 4 Neon",
       "entwickler": "Google",
       "context": 1048576,
-      "in": 2.2462,
-      "out": 11.2312,
+      "in": 1.8731,
+      "out": 9.3656,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 1.875
+      "vorher": 2.2462
     },
     "gemini-4-neon-fast": {
       "anbieter": "MartLLM",
@@ -35802,13 +35731,13 @@ window.API_DATEN = {
       "name": "Gemma 3 4B IT",
       "entwickler": "Google",
       "context": 128000,
-      "in": 0.0006,
-      "out": 0.0012,
+      "in": 0.0005,
+      "out": 0.001,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0005
+      "vorher": 0.0006
     },
     "gemma-4-26b-a4b-it": {
       "anbieter": "MartLLM",
@@ -35817,7 +35746,7 @@ window.API_DATEN = {
       "entwickler": "Google",
       "context": 262144,
       "in": 0.0004,
-      "out": 0.0011,
+      "out": 0.0012,
       "typ": [
         "text"
       ],
@@ -35830,13 +35759,13 @@ window.API_DATEN = {
       "name": "Gemma 4 31B",
       "entwickler": "Google",
       "context": 256000,
-      "in": 0.012,
-      "out": 0.036,
+      "in": 0.0015,
+      "out": 0.0043,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0014
+      "vorher": 0.012
     },
     "gemma-4-31b-it": {
       "anbieter": "MartLLM",
@@ -35858,13 +35787,13 @@ window.API_DATEN = {
       "name": "Gemma 4 E2B",
       "entwickler": "Google",
       "context": 128000,
-      "in": 0.0004,
-      "out": 0.0009,
+      "in": 0.0005,
+      "out": 0.001,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0065
+      "vorher": 0.0004
     },
     "mercury-3": {
       "anbieter": "MartLLM",
@@ -35916,13 +35845,13 @@ window.API_DATEN = {
       "name": "Ling 3.1 Flash",
       "entwickler": "inclusionAI",
       "context": 262144,
-      "in": 0.0469,
-      "out": 0.1407,
+      "in": 0.0476,
+      "out": 0.1429,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0472
+      "vorher": 0.0469
     },
     "schematron-v2-small": {
       "anbieter": "MartLLM",
@@ -35974,13 +35903,14 @@ window.API_DATEN = {
       "name": "LongCat 2.5",
       "entwickler": "Meituan",
       "context": 1048576,
-      "in": 0.2812,
-      "out": 1.125,
+      "in": 0.2967,
+      "out": 1.1868,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "seit": "2026-12-08"
+      "seit": "2026-12-08",
+      "vorher": 0.2812
     },
     "llama-3-2-3b-instruct": {
       "anbieter": "MartLLM",
@@ -35988,20 +35918,20 @@ window.API_DATEN = {
       "name": "Llama 3.2 3B",
       "entwickler": "Meta",
       "context": 128000,
-      "in": 0.0187,
-      "out": 0.1237,
+      "in": 0.0031,
+      "out": 0.0206,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0031
+      "vorher": 0.0187
     },
     "llama-3-3-70b-instruct": {
       "anbieter": "MartLLM",
       "roh_id": "meta-llama/llama-3.3-70b-instruct",
       "name": "Llama 3.3 70B Instruct",
       "entwickler": "llama",
-      "context": 131072,
+      "context": 128000,
       "in": 0.0184,
       "out": 0.0588,
       "typ": [
@@ -36016,13 +35946,13 @@ window.API_DATEN = {
       "name": "Muse Ember",
       "entwickler": "Meta",
       "context": 1048576,
-      "in": 0.0875,
-      "out": 0.4375,
+      "in": 0.0861,
+      "out": 0.4306,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0862
+      "vorher": 0.0875
     },
     "muse-glimmer-30b": {
       "anbieter": "MartLLM",
@@ -36030,13 +35960,13 @@ window.API_DATEN = {
       "name": "Muse Glimmer 30B",
       "entwickler": "Meta",
       "context": 131072,
-      "in": 0.1219,
-      "out": 0.5062,
+      "in": 0.0041,
+      "out": 0.0169,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.2031
+      "vorher": 0.1219
     },
     "muse-spark-1-1": {
       "anbieter": "MartLLM",
@@ -36044,13 +35974,13 @@ window.API_DATEN = {
       "name": "Muse Spark 1.1",
       "entwickler": "Meta",
       "context": 1048576,
-      "in": 1.0781,
-      "out": 3.6656,
+      "in": 0.2797,
+      "out": 0.9509,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.3063
+      "vorher": 1.0781
     },
     "muse-spark-1-2": {
       "anbieter": "MartLLM",
@@ -36058,13 +35988,13 @@ window.API_DATEN = {
       "name": "Muse Spark 1.2",
       "entwickler": "Meta",
       "context": 1048576,
-      "in": 1.0781,
-      "out": 3.6656,
+      "in": 0.2344,
+      "out": 0.7969,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.3063
+      "vorher": 1.0781
     },
     "muse-spark-1-2-contributor": {
       "anbieter": "MartLLM",
@@ -36072,13 +36002,13 @@ window.API_DATEN = {
       "name": "Muse Spark 1.2 Contributor",
       "entwickler": "Meta",
       "context": 1048576,
-      "in": 0.1,
-      "out": 0.2,
+      "in": 0.0238,
+      "out": 0.0475,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0245
+      "vorher": 0.1
     },
     "muse-spark-1-3": {
       "anbieter": "MartLLM",
@@ -36086,13 +36016,13 @@ window.API_DATEN = {
       "name": "Muse Spark 1.3",
       "entwickler": "Meta",
       "context": 1048576,
-      "in": 1.0781,
-      "out": 3.6656,
+      "in": 0.1562,
+      "out": 0.5312,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.1679
+      "vorher": 1.0781
     },
     "muse-spark-1-3-contributor": {
       "anbieter": "MartLLM",
@@ -36100,13 +36030,13 @@ window.API_DATEN = {
       "name": "Muse Spark 1.3 Contributor",
       "entwickler": "Meta",
       "context": 1048576,
-      "in": 0.0316,
-      "out": 0.0631,
+      "in": 0.0312,
+      "out": 0.0625,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0245
+      "vorher": 0.0316
     },
     "muse-spark-open": {
       "anbieter": "MartLLM",
@@ -36114,13 +36044,13 @@ window.API_DATEN = {
       "name": "Muse Spark Open",
       "entwickler": "Meta",
       "context": 1048576,
-      "in": 1.078,
-      "out": 3.6651,
+      "in": 1.0731,
+      "out": 3.6486,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.7812
+      "vorher": 1.078
     },
     "muse-wonder": {
       "anbieter": "MartLLM",
@@ -36128,13 +36058,13 @@ window.API_DATEN = {
       "name": "Muse Wonder",
       "entwickler": "Meta",
       "context": 1048576,
-      "in": 3.4375,
-      "out": 17.1875,
+      "in": 0.98,
+      "out": 4.9,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.98
+      "vorher": 3.4375
     },
     "minimax-m2": {
       "anbieter": "MartLLM",
@@ -36213,7 +36143,7 @@ window.API_DATEN = {
       "entwickler": "MiniMax",
       "context": 200000,
       "in": 0.0187,
-      "out": 0.0744,
+      "out": 0.075,
       "typ": [
         "text"
       ],
@@ -36240,13 +36170,13 @@ window.API_DATEN = {
       "name": "MiniMax M3 Preview",
       "entwickler": "MiniMax",
       "context": 524288,
-      "in": 0.2587,
-      "out": 1.035,
+      "in": 0.2576,
+      "out": 1.0305,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.255
+      "vorher": 0.2587
     },
     "minimax-m4": {
       "anbieter": "MartLLM",
@@ -36254,13 +36184,13 @@ window.API_DATEN = {
       "name": "MiniMax M4",
       "entwickler": "MiniMax",
       "context": 1000000,
-      "in": 0.709,
-      "out": 2.7474,
+      "in": 0.689,
+      "out": 2.6699,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.7
+      "vorher": 0.709
     },
     "devstral-2-123b": {
       "anbieter": "MartLLM",
@@ -36268,13 +36198,13 @@ window.API_DATEN = {
       "name": "Devstral 2 123B",
       "entwickler": "Mistral AI",
       "context": 256000,
-      "in": 0.0045,
-      "out": 0.0225,
+      "in": 0.005,
+      "out": 0.025,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.005
+      "vorher": 0.0045
     },
     "magistral-small-2509": {
       "anbieter": "MartLLM",
@@ -36296,13 +36226,13 @@ window.API_DATEN = {
       "name": "Ministral 14B 3.0",
       "entwickler": "Mistral AI",
       "context": 128000,
-      "in": 0.0375,
-      "out": 0.0375,
+      "in": 0.0022,
+      "out": 0.0022,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0225
+      "vorher": 0.0375
     },
     "ministral-3-3b-instruct": {
       "anbieter": "MartLLM",
@@ -36338,13 +36268,13 @@ window.API_DATEN = {
       "name": "Mistral Large 3",
       "entwickler": "Mistral AI",
       "context": 256000,
-      "in": 0.0056,
-      "out": 0.0169,
+      "in": 0.0938,
+      "out": 0.2812,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0936
+      "vorher": 0.0056
     },
     "mistral-large-4-0": {
       "anbieter": "MartLLM",
@@ -36352,13 +36282,13 @@ window.API_DATEN = {
       "name": "Mistral: Mistral Large 4",
       "entwickler": "Mistral",
       "context": 524288,
-      "in": 0.175,
-      "out": 0.525,
+      "in": 0.5,
+      "out": 1.5,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.3937
+      "vorher": 0.175
     },
     "mistral-nemo": {
       "anbieter": "MartLLM",
@@ -36382,7 +36312,7 @@ window.API_DATEN = {
       "entwickler": "Mistral AI",
       "context": 256000,
       "in": 0.0585,
-      "out": 0.156,
+      "out": 0.1561,
       "typ": [
         "text"
       ],
@@ -36395,13 +36325,13 @@ window.API_DATEN = {
       "name": "Mistral Small 4",
       "entwickler": "Mistral AI",
       "context": 256000,
-      "in": 0.0375,
-      "out": 0.15,
+      "in": 0.0563,
+      "out": 0.225,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.1406
+      "vorher": 0.0375
     },
     "pixtral-large-2502": {
       "anbieter": "MartLLM",
@@ -36437,13 +36367,13 @@ window.API_DATEN = {
       "name": "Voxtral Small 24B 2507",
       "entwickler": "Mistral",
       "context": 32000,
-      "in": 0.0011,
-      "out": 0.0034,
+      "in": 0.0013,
+      "out": 0.0037,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0012
+      "vorher": 0.0011
     },
     "kimi-k2": {
       "anbieter": "MartLLM",
@@ -36464,7 +36394,7 @@ window.API_DATEN = {
       "roh_id": "moonshotai/kimi-k2-thinking",
       "name": "Kimi K2 Thinking",
       "entwickler": "kimi",
-      "context": 262144,
+      "context": 256000,
       "in": 0.0067,
       "out": 0.0281,
       "typ": [
@@ -36479,27 +36409,27 @@ window.API_DATEN = {
       "name": "Kimi K2.5",
       "entwickler": "Moonshot AI",
       "context": 256000,
-      "in": 0.0062,
-      "out": 0.0309,
+      "in": 0.037,
+      "out": 0.1849,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0066
+      "vorher": 0.0062
     },
     "kimi-k2-6": {
       "anbieter": "MartLLM",
       "roh_id": "moonshotai/kimi-k2.6",
       "name": "Kimi K2.6",
       "entwickler": "kimi",
-      "context": 262144,
-      "in": 0.071,
-      "out": 0.3313,
+      "context": 256000,
+      "in": 0.0623,
+      "out": 0.2909,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0495
+      "vorher": 0.071
     },
     "kimi-k2-7-code": {
       "anbieter": "MartLLM",
@@ -36507,13 +36437,13 @@ window.API_DATEN = {
       "name": "Kimi K2.7 Code",
       "entwickler": "Moonshot AI",
       "context": 262144,
-      "in": 0.0976,
-      "out": 0.4209,
+      "in": 0.0902,
+      "out": 0.3889,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.107
+      "vorher": 0.0976
     },
     "kimi-k2-7-code-highspeed": {
       "anbieter": "MartLLM",
@@ -36534,14 +36464,14 @@ window.API_DATEN = {
       "roh_id": "moonshotai/kimi-k3",
       "name": "Kimi K3",
       "entwickler": "kimi",
-      "context": 1048576,
-      "in": 0.1334,
-      "out": 0.6668,
+      "context": 1000000,
+      "in": 0.1969,
+      "out": 0.9844,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.1263
+      "vorher": 0.1334
     },
     "kimi-k3-fast-api": {
       "anbieter": "MartLLM",
@@ -36549,13 +36479,13 @@ window.API_DATEN = {
       "name": "Kimi K3 Fast",
       "entwickler": "Moonshot AI",
       "context": 1000000,
-      "in": 3.7687,
-      "out": 18.8438,
+      "in": 3.6562,
+      "out": 18.2812,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 3.825
+      "vorher": 3.7687
     },
     "kimi-k3-1-pro": {
       "anbieter": "MartLLM",
@@ -36563,13 +36493,13 @@ window.API_DATEN = {
       "name": "Kimi K3.1 Pro",
       "entwickler": "Moonshot AI",
       "context": 1048576,
-      "in": 0.2596,
-      "out": 1.2981,
+      "in": 0.131,
+      "out": 0.6549,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.1768
+      "vorher": 0.2596
     },
     "morph-v3-fast": {
       "anbieter": "MartLLM",
@@ -36592,13 +36522,13 @@ window.API_DATEN = {
       "name": "NVIDIA Nemotron 3.5 Lightning 30B",
       "entwickler": "NVIDIA",
       "context": 1000000,
-      "in": 0.0449,
-      "out": 0.1438,
+      "in": 0.0375,
+      "out": 0.13,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0437
+      "vorher": 0.0449
     },
     "nemotron-3-nano-30b-a3b": {
       "anbieter": "MartLLM",
@@ -36614,19 +36544,33 @@ window.API_DATEN = {
       "url": "https://martllm.com/de/llm-api-pricing",
       "vorher": 0.0009
     },
+    "nemotron-3-super-120b": {
+      "anbieter": "MartLLM",
+      "roh_id": "nvidia/nemotron-3-super-120b",
+      "name": "NVIDIA Nemotron 3 Super 120B",
+      "entwickler": "NVIDIA",
+      "context": 256000,
+      "in": 0.0009,
+      "out": 0.005,
+      "typ": [
+        "text"
+      ],
+      "url": "https://martllm.com/de/llm-api-pricing",
+      "vorher": 0.0122
+    },
     "nemotron-3-ultra-550b-a55b": {
       "anbieter": "MartLLM",
       "roh_id": "nvidia/nemotron-3-ultra-550b-a55b",
       "name": "NVIDIA Nemotron 3 Ultra 550B",
       "entwickler": "NVIDIA",
       "context": 1000000,
-      "in": 0.3151,
-      "out": 1.3865,
+      "in": 0.3468,
+      "out": 1.526,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.3469
+      "vorher": 0.3151
     },
     "nemotron-3-5-super-vl": {
       "anbieter": "MartLLM",
@@ -36648,13 +36592,13 @@ window.API_DATEN = {
       "name": "NVIDIA Nemotron Nano 12B v2 VL BF16",
       "entwickler": "NVIDIA",
       "context": 128000,
-      "in": 0.0025,
-      "out": 0.0075,
+      "in": 0.0022,
+      "out": 0.0067,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0022
+      "vorher": 0.0025
     },
     "nemotron-nano-9b-v2": {
       "anbieter": "MartLLM",
@@ -36829,14 +36773,14 @@ window.API_DATEN = {
       "roh_id": "openai/gpt-5.2",
       "name": "GPT-5.2",
       "entwickler": "gpt",
-      "context": 400000,
-      "in": 0.4309,
-      "out": 3.4475,
+      "context": 256000,
+      "in": 0.4364,
+      "out": 3.4912,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.5237
+      "vorher": 0.4309
     },
     "gpt-5-2-codex": {
       "anbieter": "MartLLM",
@@ -36872,13 +36816,13 @@ window.API_DATEN = {
       "name": "GPT-5.3 Codex",
       "entwickler": "OpenAI",
       "context": 400000,
-      "in": 0.4375,
-      "out": 3.5,
+      "in": 0.5469,
+      "out": 4.375,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.5455
+      "vorher": 0.4375
     },
     "gpt-5-4": {
       "anbieter": "MartLLM",
@@ -36886,13 +36830,13 @@ window.API_DATEN = {
       "name": "GPT-5.4",
       "entwickler": "OpenAI",
       "context": 1000000,
-      "in": 0.2248,
-      "out": 1.3487,
+      "in": 0.0802,
+      "out": 0.4814,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.5384
+      "vorher": 0.2248
     },
     "gpt-5-4-mini": {
       "anbieter": "MartLLM",
@@ -36900,13 +36844,13 @@ window.API_DATEN = {
       "name": "GPT-5.4 Mini",
       "entwickler": "OpenAI",
       "context": 400000,
-      "in": 0.1378,
-      "out": 0.8267,
+      "in": 0.0342,
+      "out": 0.2052,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.1596
+      "vorher": 0.1378
     },
     "gpt-5-4-nano": {
       "anbieter": "MartLLM",
@@ -36914,13 +36858,13 @@ window.API_DATEN = {
       "name": "GPT 5.4 Nano",
       "entwickler": "OpenAI",
       "context": 400000,
-      "in": 0.05,
-      "out": 0.3125,
+      "in": 0.06,
+      "out": 0.375,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0599
+      "vorher": 0.05
     },
     "gpt-5-4-pro": {
       "anbieter": "MartLLM",
@@ -36928,13 +36872,13 @@ window.API_DATEN = {
       "name": "GPT-5.4 Pro",
       "entwickler": "OpenAI",
       "context": 1000000,
-      "in": 7.5,
-      "out": 45.0,
+      "in": 9.375,
+      "out": 56.25,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 9.3516
+      "vorher": 7.5
     },
     "gpt-5-5": {
       "anbieter": "MartLLM",
@@ -36942,13 +36886,13 @@ window.API_DATEN = {
       "name": "GPT-5.5",
       "entwickler": "OpenAI",
       "context": 1000000,
-      "in": 1.2093,
-      "out": 7.256,
+      "in": 0.2196,
+      "out": 1.3175,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 1.1346
+      "vorher": 1.2093
     },
     "gpt-5-5-pro": {
       "anbieter": "MartLLM",
@@ -36956,13 +36900,13 @@ window.API_DATEN = {
       "name": "GPT-5.5 Pro",
       "entwickler": "OpenAI",
       "context": 1000000,
-      "in": 7.5,
-      "out": 45.0,
+      "in": 9.375,
+      "out": 56.25,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 9.3516
+      "vorher": 7.5
     },
     "gpt-5-6-luna": {
       "anbieter": "MartLLM",
@@ -36970,13 +36914,13 @@ window.API_DATEN = {
       "name": "GPT-5.6 Luna",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 0.0109,
-      "out": 0.0652,
+      "in": 0.0016,
+      "out": 0.0094,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0062
+      "vorher": 0.0109
     },
     "gpt-5-6-luna-pro": {
       "anbieter": "MartLLM",
@@ -36984,13 +36928,13 @@ window.API_DATEN = {
       "name": "GPT-5.6 Luna Pro",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 0.175,
-      "out": 1.05,
+      "in": 0.1747,
+      "out": 1.0485,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.125
+      "vorher": 0.175
     },
     "gpt-5-6-sol": {
       "anbieter": "MartLLM",
@@ -36998,13 +36942,13 @@ window.API_DATEN = {
       "name": "GPT-5.6 Sol",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 0.3272,
-      "out": 1.9631,
+      "in": 0.089,
+      "out": 0.534,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.5
+      "vorher": 0.3272
     },
     "gpt-5-6-sol-pro": {
       "anbieter": "MartLLM",
@@ -37012,13 +36956,13 @@ window.API_DATEN = {
       "name": "GPT-5.6 Sol Pro",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 4.3312,
-      "out": 25.9875,
+      "in": 4.85,
+      "out": 24.25,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 3.125
+      "vorher": 4.3312
     },
     "gpt-5-6-terra": {
       "anbieter": "MartLLM",
@@ -37026,13 +36970,13 @@ window.API_DATEN = {
       "name": "GPT-5.6 Terra",
       "entwickler": "gpt",
       "context": 1050000,
-      "in": 0.13,
-      "out": 0.7799,
+      "in": 0.0408,
+      "out": 0.245,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.2835
+      "vorher": 0.13
     },
     "gpt-5-6-terra-pro": {
       "anbieter": "MartLLM",
@@ -37040,13 +36984,13 @@ window.API_DATEN = {
       "name": "GPT-5.6 Terra Pro",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 1.75,
-      "out": 10.5,
+      "in": 1.7475,
+      "out": 10.485,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 1.25
+      "vorher": 1.75
     },
     "gpt-6-astra": {
       "anbieter": "MartLLM",
@@ -37054,13 +36998,13 @@ window.API_DATEN = {
       "name": "GPT-6 Astra",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 1.0595,
-      "out": 5.2977,
+      "in": 0.2296,
+      "out": 1.1478,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 1.3742
+      "vorher": 1.0595
     },
     "gpt-6-luna": {
       "anbieter": "MartLLM",
@@ -37068,13 +37012,13 @@ window.API_DATEN = {
       "name": "GPT-6 Luna",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 0.0099,
-      "out": 0.0494,
+      "in": 0.0008,
+      "out": 0.0039,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0037
+      "vorher": 0.0099
     },
     "gpt-6-luna-pro": {
       "anbieter": "MartLLM",
@@ -37082,13 +37026,13 @@ window.API_DATEN = {
       "name": "GPT-6 Luna Pro",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 0.1062,
-      "out": 0.5312,
+      "in": 0.1061,
+      "out": 0.5306,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0625
+      "vorher": 0.1062
     },
     "gpt-6-sol": {
       "anbieter": "MartLLM",
@@ -37096,13 +37040,13 @@ window.API_DATEN = {
       "name": "GPT-6 Sol",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 0.0275,
-      "out": 0.1375,
+      "in": 0.0434,
+      "out": 0.2169,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.2885
+      "vorher": 0.0275
     },
     "gpt-6-sol-pro": {
       "anbieter": "MartLLM",
@@ -37110,13 +37054,13 @@ window.API_DATEN = {
       "name": "GPT-6 Sol Pro",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 2.125,
-      "out": 10.625,
+      "in": 2.1225,
+      "out": 10.6125,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 1.25
+      "vorher": 2.125
     },
     "gpt-6-1-sol": {
       "anbieter": "MartLLM",
@@ -37124,13 +37068,13 @@ window.API_DATEN = {
       "name": "GPT-6.1 Sol",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 0.2,
-      "out": 1.0,
+      "in": 0.0472,
+      "out": 0.2361,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.286
+      "vorher": 0.2
     },
     "gpt-6-1-sol-pro": {
       "anbieter": "MartLLM",
@@ -37138,13 +37082,13 @@ window.API_DATEN = {
       "name": "GPT-6.1 Sol Pro",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 2.125,
-      "out": 10.625,
+      "in": 2.1225,
+      "out": 10.6125,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 1.25
+      "vorher": 2.125
     },
     "gpt-6-1-terra": {
       "anbieter": "MartLLM",
@@ -37152,13 +37096,13 @@ window.API_DATEN = {
       "name": "GPT-6.1 Terra",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 0.1388,
-      "out": 0.6941,
+      "in": 0.0233,
+      "out": 0.1163,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.151
+      "vorher": 0.1388
     },
     "gpt-6-1-terra-pro": {
       "anbieter": "MartLLM",
@@ -37166,13 +37110,13 @@ window.API_DATEN = {
       "name": "GPT-6.1 Terra Pro",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 1.0625,
-      "out": 5.3125,
+      "in": 1.0613,
+      "out": 5.3063,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.625
+      "vorher": 1.0625
     },
     "gpt-6-2-astra": {
       "anbieter": "MartLLM",
@@ -37180,13 +37124,13 @@ window.API_DATEN = {
       "name": "GPT-6.2 Astra",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 0.0169,
-      "out": 0.0847,
+      "in": 0.0257,
+      "out": 0.1285,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.493
+      "vorher": 0.0169
     },
     "gpt-6-2-astra-pro": {
       "anbieter": "MartLLM",
@@ -37194,13 +37138,13 @@ window.API_DATEN = {
       "name": "GPT-6.2 Astra Pro",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 6.9,
-      "out": 34.5,
+      "in": 6.89,
+      "out": 34.45,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 5.0
+      "vorher": 6.9
     },
     "gpt-6-2-sol": {
       "anbieter": "MartLLM",
@@ -37208,13 +37152,13 @@ window.API_DATEN = {
       "name": "GPT-6.2 Sol",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 0.0042,
-      "out": 0.0212,
+      "in": 0.0055,
+      "out": 0.0275,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.199
+      "vorher": 0.0042
     },
     "gpt-6-2-sol-pro": {
       "anbieter": "MartLLM",
@@ -37222,13 +37166,13 @@ window.API_DATEN = {
       "name": "GPT-6.2 Sol Pro",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 1.775,
-      "out": 8.875,
+      "in": 1.7475,
+      "out": 8.7375,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 1.25
+      "vorher": 1.775
     },
     "gpt-6-3-astra": {
       "anbieter": "MartLLM",
@@ -37236,22 +37180,23 @@ window.API_DATEN = {
       "name": "GPT-6.3 Astra",
       "entwickler": "OpenAI",
       "context": 1050000,
-      "in": 0.963,
-      "out": 4.8148,
+      "in": 0.249,
+      "out": 1.2449,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "seit": "2026-12-14"
+      "seit": "2026-12-14",
+      "vorher": 0.963
     },
     "gpt-oss-120b": {
       "anbieter": "MartLLM",
       "roh_id": "openai/gpt-oss-120b",
       "name": "GPT-OSS 120B",
       "entwickler": "gpt-oss",
-      "context": 131072,
+      "context": 128000,
       "in": 0.0001,
-      "out": 0.0003,
+      "out": 0.0004,
       "typ": [
         "text"
       ],
@@ -37262,7 +37207,7 @@ window.API_DATEN = {
       "roh_id": "openai/gpt-oss-20b",
       "name": "GPT-OSS 20B",
       "entwickler": "gpt-oss",
-      "context": 131072,
+      "context": 128000,
       "in": 0.0,
       "out": 0.0,
       "typ": [
@@ -37332,13 +37277,13 @@ window.API_DATEN = {
       "name": "Qwen 3.6 35B A3B (E2EE)",
       "entwickler": "Alibaba",
       "context": 128000,
-      "in": 0.1479,
-      "out": 0.9587,
+      "in": 0.1425,
+      "out": 0.9239,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.1455
+      "vorher": 0.1479
     },
     "qwen-3-8-27b": {
       "anbieter": "MartLLM",
@@ -37387,28 +37332,13 @@ window.API_DATEN = {
       "name": "Qwen 3 235B A22B Instruct 2507",
       "entwickler": "Alibaba",
       "context": 128000,
-      "in": 0.0017,
-      "out": 0.0094,
+      "in": 0.0013,
+      "out": 0.0076,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0013
-    },
-    "qwen3-235b-a22b-thinking-2507": {
-      "anbieter": "MartLLM",
-      "roh_id": "qwen/qwen3-235b-a22b-thinking-2507",
-      "name": "Qwen 3 235B A22B Thinking 2507",
-      "entwickler": "Alibaba",
-      "context": 128000,
-      "in": 0.1437,
-      "out": 1.4375,
-      "typ": [
-        "text"
-      ],
-      "url": "https://martllm.com/de/llm-api-pricing",
-      "seit": "2026-12-07",
-      "vorher": 0.0875
+      "vorher": 0.0017
     },
     "qwen3-30b-a3b": {
       "anbieter": "MartLLM",
@@ -37416,13 +37346,13 @@ window.API_DATEN = {
       "name": "Qwen3 30B A3B",
       "entwickler": "Alibaba",
       "context": 256000,
-      "in": 0.1035,
-      "out": 0.4313,
+      "in": 0.1033,
+      "out": 0.4306,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.075
+      "vorher": 0.1035
     },
     "qwen3-32b": {
       "anbieter": "MartLLM",
@@ -37430,13 +37360,13 @@ window.API_DATEN = {
       "name": "Qwen3 32B",
       "entwickler": "Qwen",
       "context": 32000,
-      "in": 0.001,
-      "out": 0.0035,
+      "in": 0.0014,
+      "out": 0.0045,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0224
+      "vorher": 0.001
     },
     "qwen3-6-35b-a3b": {
       "anbieter": "MartLLM",
@@ -37444,13 +37374,13 @@ window.API_DATEN = {
       "name": "Qwen 3.6 35B A3B",
       "entwickler": "Alibaba",
       "context": 262144,
-      "in": 0.0612,
-      "out": 0.6125,
+      "in": 0.0375,
+      "out": 0.375,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0237
+      "vorher": 0.0612
     },
     "qwen3-coder": {
       "anbieter": "MartLLM",
@@ -37472,13 +37402,13 @@ window.API_DATEN = {
       "name": "Qwen3 Coder 30B A3B Instruct",
       "entwickler": "Qwen",
       "context": 256000,
-      "in": 0.0083,
-      "out": 0.033,
+      "in": 0.0008,
+      "out": 0.0033,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0019
+      "vorher": 0.0083
     },
     "qwen3-coder-next": {
       "anbieter": "MartLLM",
@@ -37486,13 +37416,13 @@ window.API_DATEN = {
       "name": "Qwen3 Coder Next",
       "entwickler": "Qwen",
       "context": 256000,
-      "in": 0.0014,
-      "out": 0.009,
+      "in": 0.0225,
+      "out": 0.15,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0285
+      "vorher": 0.0014
     },
     "qwen3-coder-turbo": {
       "anbieter": "MartLLM",
@@ -37513,14 +37443,14 @@ window.API_DATEN = {
       "roh_id": "qwen/qwen3-next-80b-a3b-instruct",
       "name": "Qwen3 Next 80B A3B",
       "entwickler": "Qwen",
-      "context": 262144,
-      "in": 0.0011,
-      "out": 0.0138,
+      "context": 256000,
+      "in": 0.0059,
+      "out": 0.0688,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0012
+      "vorher": 0.0011
     },
     "qwen3-vl-235b-a22b-instruct": {
       "anbieter": "MartLLM",
@@ -37571,13 +37501,13 @@ window.API_DATEN = {
       "name": "Qwen 3.5 35B A3B",
       "entwickler": "Alibaba",
       "context": 256000,
-      "in": 0.1836,
-      "out": 0.7344,
+      "in": 0.1184,
+      "out": 0.7892,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.1196
+      "vorher": 0.1836
     },
     "qwen3-5-397b-a17b": {
       "anbieter": "MartLLM",
@@ -37585,13 +37515,13 @@ window.API_DATEN = {
       "name": "Qwen 3.5 397B",
       "entwickler": "Alibaba",
       "context": 128000,
-      "in": 0.4097,
-      "out": 2.8462,
+      "in": 0.1781,
+      "out": 1.2375,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.1306
+      "vorher": 0.4097
     },
     "qwen3-5-9b": {
       "anbieter": "MartLLM",
@@ -37599,13 +37529,13 @@ window.API_DATEN = {
       "name": "Qwen 3.5 9B",
       "entwickler": "Alibaba",
       "context": 256000,
-      "in": 0.0375,
-      "out": 0.1125,
+      "in": 0.0531,
+      "out": 0.1594,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0312
+      "vorher": 0.0375
     },
     "qwen3-5-flash": {
       "anbieter": "MartLLM",
@@ -37613,13 +37543,13 @@ window.API_DATEN = {
       "name": "Qwen3.5 Flash",
       "entwickler": "Alibaba Cloud",
       "context": 1000000,
-      "in": 0.1025,
-      "out": 0.41,
+      "in": 0.0375,
+      "out": 0.15,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.168
+      "vorher": 0.1025
     },
     "qwen3-5-plus": {
       "anbieter": "MartLLM",
@@ -37627,13 +37557,13 @@ window.API_DATEN = {
       "name": "Qwen3.5 Plus",
       "entwickler": "Alibaba Cloud",
       "context": 1000000,
-      "in": 0.2665,
-      "out": 1.599,
+      "in": 0.0975,
+      "out": 0.585,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.336
+      "vorher": 0.2665
     },
     "qwen3-6-27b": {
       "anbieter": "MartLLM",
@@ -37683,20 +37613,20 @@ window.API_DATEN = {
       "name": "Qwen3.7 Flash",
       "entwickler": "Alibaba",
       "context": 1000000,
-      "in": 0.0259,
-      "out": 0.1121,
+      "in": 0.0112,
+      "out": 0.0488,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0262
+      "vorher": 0.0259
     },
     "qwen3-7-max": {
       "anbieter": "MartLLM",
       "roh_id": "qwen/qwen3.7-max",
       "name": "Qwen3.7 Max",
       "entwickler": "Qwen",
-      "context": 1000000,
+      "context": 256000,
       "in": 1.25,
       "out": 3.75,
       "typ": [
@@ -37725,13 +37655,13 @@ window.API_DATEN = {
       "name": "Qwen3.8 2.4T A95B",
       "entwickler": "Qwen",
       "context": 1000000,
-      "in": 1.2497,
-      "out": 3.7492,
+      "in": 0.7482,
+      "out": 2.2447,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.4998
+      "vorher": 1.2497
     },
     "qwen3-8-flash": {
       "anbieter": "MartLLM",
@@ -37739,13 +37669,13 @@ window.API_DATEN = {
       "name": "Qwen3.8 Flash",
       "entwickler": "Qwen",
       "context": 1000000,
-      "in": 0.0197,
-      "out": 0.0656,
+      "in": 0.0096,
+      "out": 0.0301,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0214
+      "vorher": 0.0197
     },
     "qwen3-8-max-0902": {
       "anbieter": "MartLLM",
@@ -37753,13 +37683,13 @@ window.API_DATEN = {
       "name": "Qwen3.8 Max (0902)",
       "entwickler": "Qwen",
       "context": 1000000,
-      "in": 0.2548,
-      "out": 0.7643,
+      "in": 0.1305,
+      "out": 0.3915,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.2505
+      "vorher": 0.2548
     },
     "qwen3-8-max-prime": {
       "anbieter": "MartLLM",
@@ -37781,13 +37711,13 @@ window.API_DATEN = {
       "name": "Qwen3.8 Omni Flash",
       "entwickler": "Qwen",
       "context": 1000000,
-      "in": 0.0193,
-      "out": 0.0604,
+      "in": 0.0131,
+      "out": 0.0409,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0199
+      "vorher": 0.0193
     },
     "qwen4-35b-a3b": {
       "anbieter": "MartLLM",
@@ -37795,14 +37725,14 @@ window.API_DATEN = {
       "name": "Qwen 4 35B A3B",
       "entwickler": "Alibaba",
       "context": 1048576,
-      "in": 0.0329,
-      "out": 0.247,
+      "in": 0.015,
+      "out": 0.1125,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
       "seit": "2026-12-08",
-      "vorher": 0.025
+      "vorher": 0.0329
     },
     "qwen4-max": {
       "anbieter": "MartLLM",
@@ -37810,13 +37740,13 @@ window.API_DATEN = {
       "name": "Qwen 4 Max",
       "entwickler": "Alibaba",
       "context": 1000000,
-      "in": 0.605,
-      "out": 1.8151,
+      "in": 0.5344,
+      "out": 1.6031,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.3385
+      "vorher": 0.605
     },
     "beam-1-0-501b-a23b": {
       "anbieter": "MartLLM",
@@ -37893,13 +37823,13 @@ window.API_DATEN = {
       "name": "Step 5 Preview",
       "entwickler": "StepFun",
       "context": 1000000,
-      "in": 0.375,
-      "out": 1.0125,
+      "in": 0.25,
+      "out": 0.675,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.1875
+      "vorher": 0.375
     },
     "hy4": {
       "anbieter": "MartLLM",
@@ -37907,13 +37837,13 @@ window.API_DATEN = {
       "name": "Hy4",
       "entwickler": "Tencent",
       "context": 1048576,
-      "in": 0.2762,
-      "out": 0.8281,
+      "in": 0.1826,
+      "out": 0.5475,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.2068
+      "vorher": 0.2762
     },
     "hy4-flash": {
       "anbieter": "MartLLM",
@@ -37921,13 +37851,13 @@ window.API_DATEN = {
       "name": "Hy4 flash",
       "entwickler": "Tencent",
       "context": 1048576,
-      "in": 0.024,
-      "out": 0.0964,
+      "in": 0.0175,
+      "out": 0.0703,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0262
+      "vorher": 0.024
     },
     "hy4-preview": {
       "anbieter": "MartLLM",
@@ -37935,13 +37865,13 @@ window.API_DATEN = {
       "name": "Hy4 preview",
       "entwickler": "Tencent",
       "context": 1048576,
-      "in": 0.7297,
-      "out": 2.1884,
+      "in": 0.7819,
+      "out": 2.3447,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.5734
+      "vorher": 0.7297
     },
     "inkling": {
       "anbieter": "MartLLM",
@@ -38049,13 +37979,13 @@ window.API_DATEN = {
       "name": "Grok 4.3",
       "entwickler": "xAI",
       "context": 1000000,
-      "in": 0.016,
-      "out": 0.0318,
+      "in": 0.2662,
+      "out": 0.5306,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.2657
+      "vorher": 0.016
     },
     "grok-4-5": {
       "anbieter": "MartLLM",
@@ -38063,13 +37993,13 @@ window.API_DATEN = {
       "name": "Grok 4.5",
       "entwickler": "xAI",
       "context": 500000,
-      "in": 1.2488,
-      "out": 3.7407,
+      "in": 1.25,
+      "out": 3.75,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.2704
+      "vorher": 1.2488
     },
     "grok-4-6": {
       "anbieter": "MartLLM",
@@ -38091,27 +38021,13 @@ window.API_DATEN = {
       "name": "Grok 4.7",
       "entwickler": "SpaceXAI",
       "context": 500000,
-      "in": 1.4101,
-      "out": 4.2303,
+      "in": 1.725,
+      "out": 5.175,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 1.0
-    },
-    "mimo-v2-5": {
-      "anbieter": "MartLLM",
-      "roh_id": "xiaomi/mimo-v2-5",
-      "name": "MiMo-V2.5",
-      "entwickler": "Xiaomi",
-      "context": 1000000,
-      "in": 0.1313,
-      "out": 0.2625,
-      "typ": [
-        "text"
-      ],
-      "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.1114
+      "vorher": 1.4101
     },
     "mimo-v2-5-pro": {
       "anbieter": "MartLLM",
@@ -38132,13 +38048,13 @@ window.API_DATEN = {
       "name": "MiMo-V2.6-Flash",
       "entwickler": "Xiaomi",
       "context": 1048576,
-      "in": 0.0566,
-      "out": 0.1133,
+      "in": 0.0615,
+      "out": 0.123,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0399
+      "vorher": 0.0566
     },
     "mimo-v2-6-flash-mopd": {
       "anbieter": "MartLLM",
@@ -38160,13 +38076,13 @@ window.API_DATEN = {
       "name": "MiMo-V2.6-Pro",
       "entwickler": "Xiaomi",
       "context": 1048576,
-      "in": 0.1344,
-      "out": 0.2688,
+      "in": 0.0272,
+      "out": 0.0544,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0544
+      "vorher": 0.1344
     },
     "mimo-v2-6-pro-ultraspeed": {
       "anbieter": "MartLLM",
@@ -38218,7 +38134,7 @@ window.API_DATEN = {
       "entwickler": "Zhipu AI",
       "context": 128000,
       "in": 0.0016,
-      "out": 0.0106,
+      "out": 0.0094,
       "typ": [
         "text"
       ],
@@ -38230,7 +38146,7 @@ window.API_DATEN = {
       "roh_id": "z-ai/glm-4.6",
       "name": "GLM-4.6",
       "entwickler": "glm",
-      "context": 204800,
+      "context": 198000,
       "in": 0.0048,
       "out": 0.0197,
       "typ": [
@@ -38244,14 +38160,14 @@ window.API_DATEN = {
       "roh_id": "z-ai/glm-4.7",
       "name": "GLM-4.7",
       "entwickler": "glm",
-      "context": 204800,
-      "in": 0.0045,
-      "out": 0.0197,
+      "context": 128000,
+      "in": 0.0395,
+      "out": 0.1728,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0395
+      "vorher": 0.0045
     },
     "glm-4-7-flash": {
       "anbieter": "MartLLM",
@@ -38259,27 +38175,27 @@ window.API_DATEN = {
       "name": "GLM 4.7 Flash",
       "entwickler": "Zhipu AI",
       "context": 198000,
-      "in": 0.0007,
-      "out": 0.0045,
+      "in": 0.0008,
+      "out": 0.005,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0004
+      "vorher": 0.0007
     },
     "glm-5": {
       "anbieter": "MartLLM",
       "roh_id": "z-ai/glm-5",
       "name": "GLM-5",
       "entwickler": "glm",
-      "context": 204800,
-      "in": 0.0107,
-      "out": 0.0287,
+      "context": 198000,
+      "in": 0.0593,
+      "out": 0.1591,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0125
+      "vorher": 0.0107
     },
     "glm-5-turbo": {
       "anbieter": "MartLLM",
@@ -38301,13 +38217,13 @@ window.API_DATEN = {
       "name": "GLM 5.1",
       "entwickler": "Zhipu AI",
       "context": 200000,
-      "in": 0.1617,
-      "out": 0.5082,
+      "in": 0.2685,
+      "out": 0.8438,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.2423
+      "vorher": 0.1617
     },
     "glm-5-2": {
       "anbieter": "MartLLM",
@@ -38315,13 +38231,13 @@ window.API_DATEN = {
       "name": "GLM-5.2",
       "entwickler": "glm",
       "context": 1048576,
-      "in": 0.0733,
-      "out": 0.3206,
+      "in": 0.0837,
+      "out": 0.3531,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0727
+      "vorher": 0.0733
     },
     "glm-5-3": {
       "anbieter": "MartLLM",
@@ -38329,13 +38245,13 @@ window.API_DATEN = {
       "name": "GLM 5.3",
       "entwickler": "Z.ai",
       "context": 1000000,
-      "in": 0.0997,
-      "out": 0.3656,
+      "in": 0.0894,
+      "out": 0.3158,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0115
+      "vorher": 0.0997
     },
     "glm-5-3-flash": {
       "anbieter": "MartLLM",
@@ -38343,13 +38259,13 @@ window.API_DATEN = {
       "name": "GLM 5.3 Flash",
       "entwickler": "Z.ai",
       "context": 1048576,
-      "in": 0.0097,
-      "out": 0.0191,
+      "in": 0.0031,
+      "out": 0.0125,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0029
+      "vorher": 0.0097
     },
     "glm-5-3-flashx": {
       "anbieter": "MartLLM",
@@ -38357,13 +38273,13 @@ window.API_DATEN = {
       "name": "GLM 5.3 FlashX",
       "entwickler": "Z.ai",
       "context": 1048576,
-      "in": 0.1147,
-      "out": 0.3875,
+      "in": 0.1919,
+      "out": 0.6484,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.0925
+      "vorher": 0.1147
     },
     "glm-5-3-flashx-legal": {
       "anbieter": "MartLLM",
@@ -38385,13 +38301,13 @@ window.API_DATEN = {
       "name": "GLM 5.3 Prime",
       "entwickler": "Z.ai",
       "context": 1000000,
-      "in": 1.3089,
-      "out": 4.1138,
+      "in": 0.9221,
+      "out": 2.8981,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 1.3574
+      "vorher": 1.3089
     },
     "glm-5-4": {
       "anbieter": "MartLLM",
@@ -38399,13 +38315,13 @@ window.API_DATEN = {
       "name": "GLM 5.4",
       "entwickler": "Z.ai",
       "context": 1000000,
-      "in": 0.0606,
-      "out": 0.1905,
+      "in": 0.0717,
+      "out": 0.2252,
       "typ": [
         "text"
       ],
       "url": "https://martllm.com/de/llm-api-pricing",
-      "vorher": 0.035
+      "vorher": 0.0606
     },
     "glm-5v-turbo": {
       "anbieter": "MartLLM",
