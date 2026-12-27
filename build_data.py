@@ -687,6 +687,93 @@ try:
 except Exception as e:
     print(f"  FEHLER MartLLM: {e}", flush=True)
 
+
+def _lp_zahl(v):
+    """Zahl aus Feldern wie 9, {"max": 9} oder [..] (Anzahl)."""
+    if isinstance(v, bool) or v is None:
+        return 0
+    if isinstance(v, (int, float)):
+        return v
+    if isinstance(v, dict):
+        for k in ("max", "limit", "count", "total"):
+            x = v.get(k)
+            if isinstance(x, (int, float)) and not isinstance(x, bool):
+                return x
+    if isinstance(v, list):
+        return len(v)
+    return 0
+
+
+def lp_faehigkeiten(kind, c, name):
+    """Fähigkeiten aus dem Feld "constraints" des loopling-Feeds (Frames, Referenzen, Dauer, Auflösungen)."""
+    c = c if isinstance(c, dict) else {}
+    caps, erg = [], {}
+
+    def add(x):
+        if x not in caps:
+            caps.append(x)
+    refs = c.get("references") if isinstance(c.get("references"), dict) else {}
+    n_img = n_vid = n_aud = 0
+    for k, v in refs.items():
+        kl = str(k).lower()
+        if "image" in kl:
+            n_img = max(n_img, _lp_zahl(v))
+        elif "video" in kl:
+            n_vid = max(n_vid, _lp_zahl(v))
+        elif "audio" in kl:
+            n_aud = max(n_aud, _lp_zahl(v))
+    if kind == "video":
+        add("t2v")
+        fr = c.get("frames")
+        if fr:
+            add("start")
+            letzter = c.get("last_frame") is not False
+            if isinstance(fr, dict):
+                letzter = letzter and fr.get("last_frame") is not False and fr.get("last") is not False
+            if letzter:
+                add("ende")
+        if n_img > 0:
+            add("ref")
+        if n_vid > 0:
+            add("v2v")
+        if n_aud > 0:
+            add("audio_in")
+        if any("sound" in str(k).lower() for k in c):
+            add("ton")
+        res = c.get("resolutions") or c.get("resolution") or []
+        res = list(res.keys()) if isinstance(res, dict) else list(res) if isinstance(res, (list, tuple)) else []
+        aufl = None
+        for v in res:
+            v = str(v).lower().replace(" ", "")
+            if v in AUFL_ORDNUNG and (aufl is None or AUFL_ORDNUNG.index(v) > AUFL_ORDNUNG.index(aufl)):
+                aufl = v
+        if aufl == "4k":
+            add("4k")
+        if aufl:
+            erg["aufl"] = aufl.upper() if aufl.endswith("k") else aufl
+        d = c.get("duration_seconds")
+        dmax = _lp_zahl(d.get("max") if isinstance(d, dict) else d)
+        dmin = _lp_zahl(d.get("min")) if isinstance(d, dict) else 0
+        if dmax:
+            erg["dauer"] = dmax
+            if dmin and dmin == dmax:
+                erg["dauer_fix"] = dmax
+        if n_img >= 2:
+            erg["refmax"] = n_img
+    else:
+        add("t2i")
+        bild_ref = n_img
+        if not bild_ref:
+            for k, v in c.items():
+                if "reference" in str(k).lower():
+                    bild_ref = max(bild_ref, _lp_zahl(v))
+        if bild_ref > 0:
+            add("edit")
+        if bild_ref >= 3:
+            add("multiref")
+    erg["faeh"] = caps
+    return erg
+
 print("=== loopling ===", flush=True)
 lp_prices = {}
 try:
@@ -735,7 +822,7 @@ try:
             "hinweis": hinweis,
             "url": "https://loopling.ai/developers/pricing",
         }
-        eintrag.update(faehigkeiten(typ, label + " " + pid))
+        eintrag.update(lp_faehigkeiten(typ, m.get("constraints"), label + " " + pid))
         lp_prices["media-" + kanon(pid)] = eintrag
     print(f"  {len(lp_prices)} Modelle mit Preis", flush=True)
 except Exception as e:
@@ -800,6 +887,27 @@ for k, v in payload.items():
         for e in v.values():
             if "context" in e:
                 e["context"] = ctx_zahl(e["context"])
+
+
+# Gleiche Modelle, die Anbieter unterschiedlich benennen, auf einen Schlüssel zusammenführen,
+# damit sie eine gemeinsame Modellseite und eine Vergleichszeile bekommen.
+MEDIA_ALIAS = {
+    "media-seedance-2": "media-seedance-2-0",
+    "media-doubao-seedance-2-0": "media-seedance-2-0",
+    "media-seedance-2-fast": "media-seedance-2-0-fast",
+    "media-seedance-2-mini": "media-seedance-2-0-mini",
+}
+for _q, _eintr in payload.items():
+    if _q == "meta":
+        continue
+    for _k in list(_eintr):
+        _ziel = MEDIA_ALIAS.get(_k)
+        if not _ziel:
+            continue
+        _e = _eintr.pop(_k)
+        _alt_e = _eintr.get(_ziel)
+        if _alt_e is None or (_e.get("media_preis") or 1e9) < (_alt_e.get("media_preis") or 1e9):
+            _eintr[_ziel] = _e   # bei Doppelung gewinnt das günstigere Angebot desselben Anbieters
 
 gesamt = sum(len(v) for k, v in payload.items() if k != "meta")
 if gesamt == 0:
