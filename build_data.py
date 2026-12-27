@@ -810,8 +810,8 @@ try:
             np_ = pr.get("next_price") or m.get("next_price") or {}
             ab = next((str(v) for k, v in np_.items() if isinstance(v, str) and re.match(r"^\d{4}-\d{2}-\d{2}", v)), "")
             neu = np_.get("usd_payg_per_second") or np_.get("usd_payg_per_image") or {}
-            if ab and isinstance(neu, dict) and neu:
-                hinweis += " · ab " + ab[:10] + ": " + " · ".join(
+            if ab[:10] > time.strftime("%Y-%m-%d", time.gmtime()) and isinstance(neu, dict) and neu:
+                hinweis += " · → " + ab[:10] + ": " + " · ".join(
                     f"{a} ${float(v):.4f}" for a, v in sorted(neu.items(), key=lambda x: float(x[1])))
         except Exception:
             pass

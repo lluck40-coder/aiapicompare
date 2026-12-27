@@ -1270,6 +1270,11 @@ def _quelle_kurz(u):
     x = urllib.parse.urlsplit(u)
     return (x.netloc.replace("www.", "") + x.path).rstrip("/")
 
+def _fakten_stand(lang):
+    """Prüfdatum für die Vergleichstabelle: ältestes bis neuestes Datum der einzelnen Einträge."""
+    tage = sorted({f.get("stand") or ANB_FAKTEN.get("stand", "") for f in (ANB_FAKTEN.get("anbieter") or {}).values()})
+    return " – ".join(ref_datum(x, lang) for x in dict.fromkeys((tage[0], tage[-1])))
+
 def fakten_box(q, lang, rel):
     f = _fakt(q)
     if not f:
@@ -1283,7 +1288,7 @@ def fakten_box(q, lang, rel):
     betreff = urllib.parse.quote(f"Anbieter-Angaben / provider info: {ANBIETER[q][0]}")
     return (f'<h2>{ft["h"]}</h2><div class="tablewrap"><table class="fakten"><tbody>'
             + "".join(f'<tr><th>{k}</th><td>{v}</td></tr>' for k, v in zeilen)
-            + f'</tbody></table></div><p class="refzeile">{esc(ft["hinweis"].format(d=ref_datum(ANB_FAKTEN.get("stand", ""), lang)))} '
+            + f'</tbody></table></div><p class="refzeile">{esc(ft["hinweis"].format(d=ref_datum(f.get("stand") or ANB_FAKTEN.get("stand", ""), lang)))} '
             f'<a href="mailto:kontakt@aiapicompare.com?subject={betreff}">{esc(ft["melden"])}</a></p>\n')
 
 def fakten_vergleich(lang):
@@ -1302,7 +1307,7 @@ def fakten_vergleich(lang):
         h += (f'<tr><td style="white-space:nowrap">{name_html}</td>'
               f'<td>{esc(f["sitz"][lang])}</td><td>{esc(_zahlung_text(f, lang))}</td><td>{esc(f["minimum"][lang])}</td>'
               f'<td>{esc(ft["s"].get(f["speichert"], "—"))}</td><td>{esc(ft["tr"].get(f["training"], "—"))}</td></tr>')
-    return h + (f'</tbody></table></div><p class="refzeile">{esc(ft["hinweis"].format(d=ref_datum(ANB_FAKTEN.get("stand", ""), lang)))} '
+    return h + (f'</tbody></table></div><p class="refzeile">{esc(ft["hinweis"].format(d=_fakten_stand(lang)))} '
                 f'<a href="../{"" if lang == "en" else "../"}methodik.html">{esc(REF_T[lang]["mehr"])}</a></p>\n')
 
 def anbieterindex(lang):

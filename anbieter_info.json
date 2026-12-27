@@ -365,93 +365,95 @@
     "https://kymaapi.com/privacy",
     "https://kymaapi.com/pricing"
    ]
+  },
+  "martllm": {
+   "firma": "MartLLM, Inc.",
+   "sitz": {
+    "de": "Delaware, USA (Wilmington)",
+    "en": "Delaware, USA (Wilmington)",
+    "zh": "美国特拉华州（威尔明顿）",
+    "ru": "Делавэр, США (Уилмингтон)"
+   },
+   "zahlung": [
+    "karte",
+    "PayPal"
+   ],
+   "zahlung_hinweis": {
+    "de": "Karte oder PayPal (laut Anbieter); Zahlungsdienste Stripe, PayPal, Whop",
+    "en": "Card or PayPal (per provider); payment processors Stripe, PayPal, Whop",
+    "zh": "银行卡或 PayPal（据提供商称）；支付服务商 Stripe、PayPal、Whop",
+    "ru": "Карта или PayPal (по данным поставщика); платёжные сервисы Stripe, PayPal, Whop"
+   },
+   "minimum": {
+    "de": "Prepaid ab 5 $ (laut Anbieter), kein Abo",
+    "en": "Prepaid from $5 (per provider), no subscription",
+    "zh": "预付费 5 美元起（据提供商称），无需订阅",
+    "ru": "Предоплата от $5 (по данным поставщика), без подписки"
+   },
+   "gebuehr": {
+    "de": "Kartengebühr 5,5 % + 0,50 $ je Aufladung; kein Aufschlag auf Anfragen",
+    "en": "Card fee 5.5% + $0.50 per top-up; no markup on requests",
+    "zh": "每次充值收取 5.5% + 0.50 美元银行卡手续费；请求不加价",
+    "ru": "Комиссия карты 5,5 % + 0,50 $ за пополнение; без наценки на запросы"
+   },
+   "speichert": "optin",
+   "training": "nein",
+   "daten": {
+    "de": "Neue API-Schlüssel speichern Prompts und Antworten standardmäßig nicht; bei aktivierter Speicherung 90 Tage. Bild-/Video-Prompts und hochgeladene Dateien 90 Tage bzw. 24 Stunden. Kein Training laut Anbieter. Anfragen gehen an Drittanbieter der Modelle; gespeicherte Daten liegen in den USA (Virginia), die Modellanbieter können in anderen Ländern sitzen.",
+    "en": "New API keys do not store prompts and responses by default; 90 days if storage is enabled. Image/video prompts and uploaded files are kept 90 days and 24 hours respectively. No training, per provider. Requests go to third-party model providers; stored data is kept in the US (Virginia); model providers may be in other countries.",
+    "zh": "新 API 密钥默认不保存提示词和回答；开启保存后保留 90 天。图像/视频提示词保留 90 天，上传文件保留 24 小时。据提供商称不用于训练。请求会发送给第三方模型提供商；存储的数据位于美国（弗吉尼亚），模型提供商可能位于其他国家。",
+    "ru": "Новые API-ключи по умолчанию не сохраняют промпты и ответы; при включённом сохранении — 90 дней. Промпты для изображений/видео — 90 дней, загруженные файлы — 24 часа. По данным поставщика, без обучения. Запросы уходят сторонним поставщикам моделей; сохранённые данные находятся в США (Вирджиния), поставщики моделей могут быть в других странах."
+   },
+   "quellen": [
+    "https://martllm.com/de/terms",
+    "https://martllm.com/de/privacy",
+    "https://martllm.com/de/llm-api-pricing"
+   ],
+   "stand": "2026-12-27"
+  },
+  "loopling": {
+   "firma": "Extensium Inc. (loopling)",
+   "sitz": {
+    "de": "Delaware, USA (Newark)",
+    "en": "Delaware, USA (Newark)",
+    "zh": "美国特拉华州（纽瓦克）",
+    "ru": "Делавэр, США (Ньюарк)"
+   },
+   "zahlung": [
+    "karte"
+   ],
+   "zahlung_hinweis": {
+    "de": "Karte über Stripe; in einigen Ländern über Link; laut Anbieter teils Alipay und WeChat Pay",
+    "en": "Card via Stripe; in some countries via Link; per provider also Alipay and WeChat Pay in some countries",
+    "zh": "通过 Stripe 刷卡；部分国家通过 Link；据提供商称部分国家支持支付宝和微信支付",
+    "ru": "Карта через Stripe; в ряде стран через Link; по данным поставщика, местами Alipay и WeChat Pay"
+   },
+   "minimum": {
+    "de": "Prepaid ab 10 $ (laut Anbieter)",
+    "en": "Prepaid from $10 (per provider)",
+    "zh": "预付费 10 美元起（据提供商称）",
+    "ru": "Предоплата от $10 (по данным поставщика)"
+   },
+   "gebuehr": {
+    "de": "Keine Gebühren angegeben; Umsatzsteuer kann hinzukommen. Nicht genutztes Guthaben: Erstattung innerhalb von 7 Tagen nach Kauf",
+    "en": "No fees stated; VAT may be added. Unused credit refundable within 7 days of purchase",
+    "zh": "未列出费用；可能加收增值税。未使用余额可在购买后 7 天内退款",
+    "ru": "Комиссий не указано; может добавляться НДС. Неиспользованный баланс возвращается в течение 7 дней после покупки"
+   },
+   "speichert": "ja",
+   "training": "nein_ausnahmen",
+   "daten": {
+    "de": "Ergebnisse, Anfragen und Prompts bleiben beim Konto, bis sie gelöscht werden; Gelöschtes bleibt bis zu etwa 90 Tage in Wiederherstellungskopien. loopling selbst trainiert laut eigener Angabe nicht damit; einzelne KI-Anbieter dahinter können Eingaben nach eigenen Bedingungen speichern oder zur Verbesserung nutzen. Speicherung hauptsächlich in Japan, Verarbeitung auch in den USA, Singapur und China.",
+    "en": "Results, requests and prompts stay with the account until deleted; deleted data remains in recovery copies for up to about 90 days. loopling says it does not train on them itself; some AI providers behind it may keep inputs or use them for improvement under their own terms. Stored mainly in Japan, processing also in the US, Singapore and China.",
+    "zh": "结果、请求和提示词保留在账户中直到删除；删除的数据在恢复副本中最多保留约 90 天。loopling 称自身不用于训练；其背后的部分 AI 提供商可能依据各自条款保存输入或用于改进服务。数据主要存储在日本，处理地点还包括美国、新加坡和中国。",
+    "ru": "Результаты, запросы и промпты хранятся в аккаунте до удаления; удалённые данные остаются в копиях восстановления до ~90 дней. Сам loopling, по его словам, на них не обучается; отдельные ИИ-поставщики могут хранить ввод или использовать его для улучшений по своим условиям. Хранение в основном в Японии, обработка также в США, Сингапуре и Китае."
+   },
+   "quellen": [
+    "https://loopling.ai/legal/terms",
+    "https://loopling.ai/legal/privacy",
+    "https://loopling.ai/developers/pricing"
+   ],
+   "stand": "2026-12-27"
   }
- },
- "martllm": {
-  "firma": "MartLLM, Inc.",
-  "sitz": {
-   "de": "Delaware, USA (Wilmington)",
-   "en": "Delaware, USA (Wilmington)",
-   "zh": "美国特拉华州（威尔明顿）",
-   "ru": "Делавэр, США (Уилмингтон)"
-  },
-  "zahlung": [
-   "Card",
-   "PayPal"
-  ],
-  "zahlung_hinweis": {
-   "de": "Karte oder PayPal (laut Anbieter); Zahlungsdienste Stripe, PayPal, Whop",
-   "en": "Card or PayPal (per provider); payment processors Stripe, PayPal, Whop",
-   "zh": "银行卡或 PayPal（据提供商称）；支付服务商 Stripe、PayPal、Whop",
-   "ru": "Карта или PayPal (по данным поставщика); платёжные сервисы Stripe, PayPal, Whop"
-  },
-  "minimum": {
-   "de": "Prepaid ab 5 $ (laut Anbieter), kein Abo",
-   "en": "Prepaid from $5 (per provider), no subscription",
-   "zh": "预付费 5 美元起（据提供商称），无需订阅",
-   "ru": "Предоплата от $5 (по данным поставщика), без подписки"
-  },
-  "gebuehr": {
-   "de": "Kartengebühr 5,5 % + 0,50 $ je Aufladung; kein Aufschlag auf Anfragen",
-   "en": "Card fee 5.5% + $0.50 per top-up; no markup on requests",
-   "zh": "每次充值收取 5.5% + 0.50 美元银行卡手续费；请求不加价",
-   "ru": "Комиссия карты 5,5 % + 0,50 $ за пополнение; без наценки на запросы"
-  },
-  "speichert": "optin",
-  "training": "nein",
-  "daten": {
-   "de": "Neue API-Schlüssel speichern Prompts und Antworten standardmäßig nicht; bei aktivierter Speicherung 90 Tage. Bild-/Video-Prompts und hochgeladene Dateien 90 Tage bzw. 24 Stunden. Kein Training laut Anbieter. Anfragen gehen an Drittanbieter der Modelle; Ort der Verarbeitung nicht angegeben.",
-   "en": "New API keys do not store prompts and responses by default; 90 days if storage is enabled. Image/video prompts and uploaded files are kept 90 days and 24 hours respectively. No training, per provider. Requests go to third-party model providers; processing location not stated.",
-   "zh": "新 API 密钥默认不保存提示词和回答；开启保存后保留 90 天。图像/视频提示词保留 90 天，上传文件保留 24 小时。据提供商称不用于训练。请求会发送给第三方模型提供商；未说明处理地点。",
-   "ru": "Новые API-ключи по умолчанию не сохраняют промпты и ответы; при включённом сохранении — 90 дней. Промпты для изображений/видео — 90 дней, загруженные файлы — 24 часа. По данным поставщика, без обучения. Запросы уходят сторонним поставщикам моделей; место обработки не указано."
-  },
-  "quellen": [
-   "https://martllm.com/de/terms",
-   "https://martllm.com/de/privacy",
-   "https://martllm.com/de/llm-api-pricing"
-  ]
- },
- "loopling": {
-  "firma": "Extensium Inc. (loopling)",
-  "sitz": {
-   "de": "Delaware, USA (Newark)",
-   "en": "Delaware, USA (Newark)",
-   "zh": "美国特拉华州（纽瓦克）",
-   "ru": "Делавэр, США (Ньюарк)"
-  },
-  "zahlung": [
-   "Card"
-  ],
-  "zahlung_hinweis": {
-   "de": "Karte über Stripe; in einigen Ländern über Link; laut Anbieter teils Alipay und WeChat Pay",
-   "en": "Card via Stripe; in some countries via Link; per provider also Alipay and WeChat Pay in some countries",
-   "zh": "通过 Stripe 刷卡；部分国家通过 Link；据提供商称部分国家支持支付宝和微信支付",
-   "ru": "Карта через Stripe; в ряде стран через Link; по данным поставщика, местами Alipay и WeChat Pay"
-  },
-  "minimum": {
-   "de": "Prepaid ab 10 $ (laut Anbieter)",
-   "en": "Prepaid from $10 (per provider)",
-   "zh": "预付费 10 美元起（据提供商称）",
-   "ru": "Предоплата от $10 (по данным поставщика)"
-  },
-  "gebuehr": {
-   "de": "Keine Gebühren angegeben; Umsatzsteuer kann hinzukommen. Nicht genutztes Guthaben: Erstattung innerhalb von 7 Tagen nach Kauf",
-   "en": "No fees stated; VAT may be added. Unused credit refundable within 7 days of purchase",
-   "zh": "未列出费用；可能加收增值税。未使用余额可在购买后 7 天内退款",
-   "ru": "Комиссий не указано; может добавляться НДС. Неиспользованный баланс возвращается в течение 7 дней после покупки"
-  },
-  "speichert": "ja",
-  "training": "nein",
-  "daten": {
-   "de": "Ergebnisse, Anfragen und Prompts bleiben beim Konto, bis sie gelöscht werden; gelöschte Daten bis ca. 90 Tage in Wiederherstellungskopien. Kein Training laut Anbieter. Verarbeitung auch in den USA, Singapur und China; KI-Anbieter folgen eigenen Bedingungen.",
-   "en": "Results, requests and prompts stay with the account until deleted; deleted data remains in recovery copies for up to about 90 days. No training, per provider. Processing also in the US, Singapore and China; AI providers follow their own terms.",
-   "zh": "结果、请求和提示词保留在账户中直到删除；删除的数据在恢复副本中最多保留约 90 天。据提供商称不用于训练。处理地点还包括美国、新加坡和中国；AI 提供商遵循各自条款。",
-   "ru": "Результаты, запросы и промпты хранятся в аккаунте до удаления; удалённые данные остаются в копиях восстановления до ~90 дней. По данным поставщика, без обучения. Обработка также в США, Сингапуре и Китае; ИИ-поставщики действуют по своим условиям."
-  },
-  "quellen": [
-   "https://loopling.ai/legal/terms",
-   "https://loopling.ai/legal/privacy",
-   "https://loopling.ai/developers/pricing"
-  ]
  }
 }
