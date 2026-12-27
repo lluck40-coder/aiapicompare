@@ -312,9 +312,14 @@ const ANBIETER = {
     keys:null, docs:"https://martllm.com",
     info:{de:"Reseller mit OpenAI- und Anthropic-kompatiblem Schlüssel für Text-, Bild-, Video-, Musik- und Sprachmodelle. Prepaid, kein Abo.",
           en:"Reseller with an OpenAI- and Anthropic-compatible key for text, image, video, music and voice models. Prepaid, no subscription.",
-          zh:"转售商，提供兼容 OpenAI 和 Anthropic 的密钥，涵盖文本、图像、视频、音乐和语音模型。预付费，无需订阅。"}}
+          zh:"转售商，提供兼容 OpenAI 和 Anthropic 的密钥，涵盖文本、图像、视频、音乐和语音模型。预付费，无需订阅。"}},
+  loopling: {name:"loopling", farbe:"#38bdf8", url:"https://loopling.ai/v1", env:"LOOPLING_API_KEY", key:"sk-…",
+    keys:null, docs:"https://loopling.ai/developers/pricing",
+    info:{de:"Reseller für Video- und Bildmodelle per API, Abrechnung pro Sekunde bzw. Bild, Prepaid. Öffentlicher Preis-Feed.",
+          en:"Reseller for video and image models via API, billed per second or per image, prepaid. Public price feed.",
+          zh:"通过 API 提供视频和图像模型的转售商，按秒或按张计费，预付费。提供公开价格数据。"}}
 };
-const REIHENFOLGE = ["openrouter","nanogpt","deepinfra","novita","chutes","cometapi","uplinkswitch","kyma","martllm","anymodel"];
+const REIHENFOLGE = ["openrouter","nanogpt","deepinfra","novita","chutes","cometapi","uplinkswitch","kyma","martllm","loopling","anymodel"];
 
 /* ================= Zustand ================= */
 function lsGet(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }

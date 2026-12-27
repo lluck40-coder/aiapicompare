@@ -687,6 +687,60 @@ try:
 except Exception as e:
     print(f"  FEHLER MartLLM: {e}", flush=True)
 
+print("=== loopling ===", flush=True)
+lp_prices = {}
+try:
+    lp = json.loads(get("https://loopling.ai/v1/models", timeout=60))   # öffentlicher Preis-Feed (vom Anbieter zum Auslesen genannt)
+    for m in lp.get("data", []):
+        if m.get("available") is False:
+            continue
+        pid = m.get("id", "")
+        kind = str(m.get("type") or "").lower()
+        pr = m.get("pricing") or {}
+        if kind == "video":
+            preise = pr.get("usd_payg_per_second") or {}
+            einheit, typ = "second", "video"
+        elif kind == "image":
+            preise = pr.get("usd_payg_per_image") or {}
+            einheit, typ = "image", "bild"
+        else:
+            continue
+        varianten = []
+        for aufl, v in preise.items():
+            try:
+                v = float(v)
+            except (TypeError, ValueError):
+                continue
+            if v > 0:
+                varianten.append((str(aufl), v))
+        if not varianten:
+            continue
+        varianten.sort(key=lambda x: x[1])
+        label = m.get("label") or pid
+        hinweis = " · ".join(f"{a} ${v:.4f}" + ("/s" if einheit == "second" else "") for a, v in varianten)
+        # Angekündigte Preisänderung (Feld next_price), falls vorhanden
+        try:
+            np_ = pr.get("next_price") or m.get("next_price") or {}
+            ab = next((str(v) for k, v in np_.items() if isinstance(v, str) and re.match(r"^\d{4}-\d{2}-\d{2}", v)), "")
+            neu = np_.get("usd_payg_per_second") or np_.get("usd_payg_per_image") or {}
+            if ab and isinstance(neu, dict) and neu:
+                hinweis += " · ab " + ab[:10] + ": " + " · ".join(
+                    f"{a} ${float(v):.4f}" for a, v in sorted(neu.items(), key=lambda x: float(x[1])))
+        except Exception:
+            pass
+        eintrag = {
+            "anbieter": "loopling", "roh_id": pid, "name": f"{label} ({varianten[0][0]}+)",
+            "entwickler": "", "context": 0, "in": None, "out": None, "typ": [typ],
+            "media_preis": round(varianten[0][1], 5), "einheit": einheit, "media": True,
+            "hinweis": hinweis,
+            "url": "https://loopling.ai/developers/pricing",
+        }
+        eintrag.update(faehigkeiten(typ, label + " " + pid))
+        lp_prices["media-" + kanon(pid)] = eintrag
+    print(f"  {len(lp_prices)} Modelle mit Preis", flush=True)
+except Exception as e:
+    print(f"  FEHLER loopling: {e}", flush=True)
+
 # ---------------- Zusammenbau ----------------
 meta = {
     "erstellt": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()),
@@ -702,12 +756,14 @@ meta = {
         "CometAPI": {"anbieter": "CometAPI", "typ": "Aggregator", "auto": True},
         "Kyma API": {"anbieter": "Kyma API", "typ": "Aggregator", "auto": True},
         "MartLLM": {"anbieter": "MartLLM", "typ": "Reseller", "auto": True},
+        "loopling": {"anbieter": "loopling", "typ": "Reseller", "auto": True,
+                     "hinweis": "Nur Video/Bild, Preis pro Sekunde bzw. Bild (Pay-as-you-go, ohne Mengenrabatt)"},
     },
     "hinweis": "Preise sind $/1M Token, Stand je Anbieter. Runde/Rate-Limits/Zahlungsarten koennen abweichen. Preise aendern sich laufend.",
 }
 payload = {"meta": meta, "openrouter": or_prices, "uplinkswitch": up_prices, "anymodel": am_prices,
            "nanogpt": ng_prices, "chutes": ch_prices, "deepinfra": di_prices,
-           "novita": nv_prices, "cometapi": cm_prices, "kyma": ky_prices, "martllm": ml_prices}
+           "novita": nv_prices, "cometapi": cm_prices, "kyma": ky_prices, "martllm": ml_prices, "loopling": lp_prices}
 
 out_js = OUT / "data.js"
 

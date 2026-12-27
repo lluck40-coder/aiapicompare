@@ -17,7 +17,8 @@ window.SITE_CONFIG = {
     novita:       "https://novita.ai",
     cometapi:     "https://www.cometapi.com",
     kyma:         "https://kymaapi.com",
-    martllm:      "https://martllm.com"
+    martllm:      "https://martllm.com",
+    loopling:     "https://loopling.ai"
   },
 
   // Besucherstatistik mit Umami Cloud (ohne Cookies). Das Skript wird NUR

@@ -410,5 +410,48 @@
    "https://martllm.com/de/privacy",
    "https://martllm.com/de/llm-api-pricing"
   ]
+ },
+ "loopling": {
+  "firma": "Extensium Inc. (loopling)",
+  "sitz": {
+   "de": "Delaware, USA (Newark)",
+   "en": "Delaware, USA (Newark)",
+   "zh": "美国特拉华州（纽瓦克）",
+   "ru": "Делавэр, США (Ньюарк)"
+  },
+  "zahlung": [
+   "Card"
+  ],
+  "zahlung_hinweis": {
+   "de": "Karte über Stripe; in einigen Ländern über Link; laut Anbieter teils Alipay und WeChat Pay",
+   "en": "Card via Stripe; in some countries via Link; per provider also Alipay and WeChat Pay in some countries",
+   "zh": "通过 Stripe 刷卡；部分国家通过 Link；据提供商称部分国家支持支付宝和微信支付",
+   "ru": "Карта через Stripe; в ряде стран через Link; по данным поставщика, местами Alipay и WeChat Pay"
+  },
+  "minimum": {
+   "de": "Prepaid ab 10 $ (laut Anbieter)",
+   "en": "Prepaid from $10 (per provider)",
+   "zh": "预付费 10 美元起（据提供商称）",
+   "ru": "Предоплата от $10 (по данным поставщика)"
+  },
+  "gebuehr": {
+   "de": "Keine Gebühren angegeben; Umsatzsteuer kann hinzukommen. Nicht genutztes Guthaben: Erstattung innerhalb von 7 Tagen nach Kauf",
+   "en": "No fees stated; VAT may be added. Unused credit refundable within 7 days of purchase",
+   "zh": "未列出费用；可能加收增值税。未使用余额可在购买后 7 天内退款",
+   "ru": "Комиссий не указано; может добавляться НДС. Неиспользованный баланс возвращается в течение 7 дней после покупки"
+  },
+  "speichert": "ja",
+  "training": "nein",
+  "daten": {
+   "de": "Ergebnisse, Anfragen und Prompts bleiben beim Konto, bis sie gelöscht werden; gelöschte Daten bis ca. 90 Tage in Wiederherstellungskopien. Kein Training laut Anbieter. Verarbeitung auch in den USA, Singapur und China; KI-Anbieter folgen eigenen Bedingungen.",
+   "en": "Results, requests and prompts stay with the account until deleted; deleted data remains in recovery copies for up to about 90 days. No training, per provider. Processing also in the US, Singapore and China; AI providers follow their own terms.",
+   "zh": "结果、请求和提示词保留在账户中直到删除；删除的数据在恢复副本中最多保留约 90 天。据提供商称不用于训练。处理地点还包括美国、新加坡和中国；AI 提供商遵循各自条款。",
+   "ru": "Результаты, запросы и промпты хранятся в аккаунте до удаления; удалённые данные остаются в копиях восстановления до ~90 дней. По данным поставщика, без обучения. Обработка также в США, Сингапуре и Китае; ИИ-поставщики действуют по своим условиям."
+  },
+  "quellen": [
+   "https://loopling.ai/legal/terms",
+   "https://loopling.ai/legal/privacy",
+   "https://loopling.ai/developers/pricing"
+  ]
  }
 }
